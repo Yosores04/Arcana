@@ -4,6 +4,7 @@ import { Symbol } from './components/ornaments/Symbols'
 import { changeScene } from './lib/motion'
 import { useEdition } from './lib/preferences'
 import Home from './pages/Home'
+import type { InstallPrompt } from './pages/About'
 
 const titles = {
   home: 'The art of looking within',
@@ -42,6 +43,7 @@ export default function App() {
   const [Reading, setReading] = useState<ReadingPage | null>(null)
   const [routeError, setRouteError] = useState(false)
   const [edition, setEdition] = useEdition()
+  const [install, setInstall] = useState<InstallPrompt | null>(null)
   const main = useRef<HTMLElement>(null)
 
   useEffect(() => {
@@ -73,12 +75,21 @@ export default function App() {
     function onVisibility() {
       document.documentElement.classList.toggle('page-paused', document.hidden)
     }
+    function onInstallPrompt(event: Event) {
+      event.preventDefault()
+      setInstall(event as InstallPrompt)
+    }
+    function onInstalled() { setInstall(null) }
     if (getRoute().page !== 'home') void openRoute(false)
     window.addEventListener('hashchange', onRoute)
+    window.addEventListener('beforeinstallprompt', onInstallPrompt)
+    window.addEventListener('appinstalled', onInstalled)
     document.addEventListener('visibilitychange', onVisibility)
     return () => {
       request++
       window.removeEventListener('hashchange', onRoute)
+      window.removeEventListener('beforeinstallprompt', onInstallPrompt)
+      window.removeEventListener('appinstalled', onInstalled)
       document.removeEventListener('visibilitychange', onVisibility)
     }
   }, [])
@@ -93,7 +104,9 @@ export default function App() {
       {Reading && <div hidden={screen?.page !== 'reading'}><Reading edition={edition}/></div>}
       {screen?.page === 'deck' && <screen.Component edition={edition} cardId={screen.cardId}/>}
       {screen?.page === 'journal' && <screen.Component edition={edition}/>}
-      {screen?.page === 'about' && <screen.Component/>}
+      {screen?.page === 'about' && <screen.Component install={install} onInstall={() => {
+        if (install) void install.prompt().catch(() => undefined).finally(() => setInstall(null))
+      }}/>}
     </main>
     <footer className="site-footer"><span><Symbol name="diamond" size={14}/> ARCANA</span><span>A practice in symbolic reflection</span><a href="#/about">About &amp; Artwork Credits</a></footer>
   </div>
