@@ -1,0 +1,74 @@
+:root {
+  --enter: cubic-bezier(.2, .78, .24, 1);
+  --folio-turn: 420ms;
+  --leaf-turn: 310ms;
+}
+
+::view-transition { pointer-events: none; }
+
+:root[data-scene-transition] .site-header { view-transition-name: masthead; }
+:root[data-scene-transition='ceremony'] .ceremony-progress { view-transition-name: reading-progress; }
+:root:is([data-scene-transition='ceremony'], [data-scene-transition='reveal'], [data-scene-transition='card']) .featured-card {
+  view-transition-name: featured-card;
+}
+
+:root[data-scene-transition]::view-transition-group(*) {
+  animation-duration: var(--folio-turn);
+  animation-timing-function: var(--enter);
+}
+
+:root:is([data-scene-transition='reveal'], [data-scene-transition='card'])::view-transition-group(*) {
+  animation-duration: var(--leaf-turn);
+}
+
+:root[data-scene-transition]::view-transition-group(masthead) { animation-duration: 180ms; }
+:root[data-scene-transition]::view-transition-old(root),
+:root[data-scene-transition]::view-transition-new(root) { mix-blend-mode: normal; }
+:root[data-scene-transition]::view-transition-old(root) { animation: folio-out var(--folio-turn) var(--enter) both; }
+:root[data-scene-transition]::view-transition-new(root) { animation: folio-enter var(--folio-turn) var(--enter) both; }
+:root[data-scene-transition='reveal']::view-transition-old(root) { animation: dissolve-out var(--leaf-turn) var(--enter) both; }
+:root[data-scene-transition='reveal']::view-transition-new(root) { animation: dissolve-in var(--leaf-turn) var(--enter) both; }
+:root[data-scene-transition='card'] .interpretation-leaf { view-transition-name: card-copy; }
+:root[data-scene-transition='card']::view-transition-old(root) { display: none; }
+:root[data-scene-transition='card']::view-transition-new(root) { animation: none; }
+:root[data-scene-transition='card']::view-transition-new(card-copy) { animation: ink-enter var(--leaf-turn) var(--enter) both; }
+
+@keyframes folio-out {
+  to { opacity: .88; transform: translateY(-5px); }
+}
+
+@keyframes folio-enter {
+  from { opacity: 0; transform: translateY(9px); }
+  to { opacity: 1; transform: none; }
+}
+
+@keyframes dissolve-out { to { opacity: .85; } }
+@keyframes dissolve-in { from { opacity: 0; } }
+
+@keyframes ink-enter {
+  from { opacity: 0; transform: translateY(7px); }
+  to { opacity: 1; transform: none; }
+}
+
+@keyframes deal-leaf {
+  from { opacity: 0; translate: var(--arrival) 5px; }
+  to { opacity: 1; translate: 0 0; }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .dealing .fan-leaf .tarot-card {
+    animation: deal-leaf var(--leaf-turn) var(--enter) var(--delay) backwards;
+  }
+
+  @supports not (view-transition-name: folio) {
+    :is(.ceremony-heading, .ceremony-content, .reading-overview, .interpretation-leaf, .inspection-art, .deck-plate) {
+      animation: ink-enter var(--medium) var(--enter) both;
+    }
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  ::view-transition-group(*), ::view-transition-old(*), ::view-transition-new(*) {
+    animation: none !important;
+  }
+}
