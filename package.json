@@ -13,6 +13,7 @@
     "typecheck": "tsc --noEmit",
     "lint": "eslint .",
     "test": "vitest run",
+    "test:browser": "node scripts/verify-browser.mjs",
     "art:acquire": "node scripts/acquire-tarot-assets.mjs",
     "art:process": "node scripts/process-tarot-assets.mjs",
     "art:validate": "node scripts/validate-tarot-assets.mjs"
