@@ -1,0 +1,85 @@
+.archive-heading {
+  border-top: 1px solid var(--line-soft);
+  background: radial-gradient(ellipse at 18% 10%, #46322755, transparent 67%);
+  padding-inline: clamp(10px, 2.5vw, 36px);
+}
+.archive-heading .button { margin-top: 15px; }
+.deck-archive-layout { display: grid; grid-template-columns: clamp(158px, 19vw, 240px) minmax(0, 1fr); gap: clamp(13px, 2.5vw, 36px); }
+.deck-index, .journal-index { display: grid; align-content: start; gap: 17px; border-right: 1px solid var(--line-soft); padding: 14px clamp(11px, 2vw, 26px) 14px 0; }
+.deck-index .eyebrow { margin-top: 4px; }
+.deck-index .text-button { justify-self: start; }
+.archive-chapter { margin-bottom: clamp(26px, 3vw, 44px); border-top: 1px solid #725d48; }
+.archive-chapter-title { display: grid; grid-template-columns: auto 1fr auto; align-items: center; gap: 13px; padding: 12px 0 13px; }
+.archive-chapter-title h2 { font: 530 clamp(21px, 3vw, 38px) var(--display); }
+.archive-chapter-title span { color: var(--bronze); font: 11px var(--meta); text-transform: uppercase; letter-spacing: .13em; }
+.archive-chapter-title span:first-child { border: 1px solid var(--line); min-width: 30px; text-align: center; padding: 4px; }
+.archive-plates { margin: 0; padding: 0; list-style: none; display: grid; grid-template-columns: repeat(auto-fill, minmax(108px, 1fr)); gap: clamp(9px, 1.7vw, 24px); }
+.archive-plate { display: grid; align-content: start; grid-template-rows: auto 1fr; gap: 8px; text-decoration: none; width: 100%; height: 100%; padding: 7px 5px 8px; border-top: 1px solid #514437; transition: background var(--fast), border-color var(--fast); }
+.archive-plate:hover, .archive-plate:focus-visible { background: #52353243; border-color: var(--bronze); }
+.archive-plate > span:last-child { font-size: 18px; line-height: 1.04; white-space: normal; }
+.archive-plate .tarot-card { max-width: 140px; justify-self: center; transition: transform var(--medium) var(--enter), box-shadow var(--medium); }
+.archive-plate:is(:hover,:focus-visible) .tarot-card { transform: translateY(-3px); box-shadow: 0 6px 12px #0007; }
+.deck-detail-nav { display: flex; align-items: center; justify-content: space-between; gap: 10px; padding: 9px 0 14px; }
+.deck-plate { display: grid; align-items: center; grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); gap: clamp(14px, 3vw, 43px); padding: clamp(15px, 4vw, 55px); min-height: 520px; background: radial-gradient(ellipse at 23% 50%, #3b2b22, #1c1717 62%); }
+.detail-art { position: relative; display: grid; place-items: center; padding: 14px; color: var(--bronze); }
+.detail-art .astrolabe { position: absolute; inset: auto 0; opacity: .9; }
+.detail-art .tarot-card { width: min(69%, 303px); box-shadow: 0 16px 29px #000a; }
+.deck-plate-text { z-index: 1; }
+.deck-plate-text h1 { font: 530 clamp(34px, 5vw, 73px)/1.04 var(--display); letter-spacing: -.04em; margin: 8px 0 10px; }
+.deck-plate-text h2 { font: 600 15px var(--display); color: #d6bb98; margin: 16px 0 5px; }
+.orientation-toggle { display: flex; gap: 6px; margin-top: 15px; }
+.orientation-toggle .button[aria-pressed='true'] { background: #593437; color: #f0dbc1; border-color: #b37d74; }
+.deck-plate-text .ornament-divider { margin-block: 16px 8px; }
+.journal-empty { display: grid; justify-items: center; text-align: center; gap: 12px; padding: clamp(24px, 6vw, 74px) 15px; background: radial-gradient(ellipse, #362620, #191516 68%); }
+.journal-empty svg { color: var(--bronze); }
+.journal-empty .button { margin-top: 9px; }
+.journal-layout { display: grid; grid-template-columns: clamp(170px, 19vw, 255px) minmax(0, 1fr); gap: clamp(13px, 2.3vw, 34px); }
+.journal-index nav { display: grid; gap: 9px; }
+.journal-link { display: grid; text-align: left; gap: 4px; padding: 9px; border: 1px solid var(--line-soft); background: #241c19; }
+.journal-link:is(:hover,[aria-current]) { border-color: #9e6a5e; background: #462a2c; }
+.journal-link .eyebrow { color: #c6a47e; }
+.journal-link strong { line-height: 1.1; }
+.journal-link small { color: var(--muted); }
+.journal-entry .inspection { grid-template-columns: minmax(98px, .7fr) minmax(0, 1fr) minmax(0, 1.35fr); }
+.journal-entry .inspection-symbol { display: none; }
+.entry-heading { display: flex; align-items: flex-start; gap: 9px 22px; justify-content: space-between; margin: 12px 0 13px; }
+.entry-heading h2 { font: 520 clamp(27px, 4vw, 49px)/1.1 var(--display); margin-top: 6px; }
+.entry-heading .text-button { color: #d2a19b; flex-shrink: 0; }
+.entry-intention { margin-bottom: 12px; font-style: italic; overflow-wrap: anywhere; }
+.entry-reflection { margin-top: 12px; }
+.entry-reflection h3 { margin-bottom: 8px; font-size: 30px; }
+.entry-reflection p { margin-block: 8px; }
+.entry-reflection .ornament-divider { margin-block: 16px; }
+.entry-note { white-space: pre-wrap; overflow-wrap: anywhere; }
+.entry-reflection .button-row { margin-top: 10px; }
+.delete-dialog { width: min(90vw, 490px); color: var(--bone); padding: 25px; background: #241a1b; border: 1px solid var(--bronze); }
+.delete-dialog::backdrop { background: #0b090be0; }
+.delete-dialog p { margin-block: 10px 19px; }
+.about-page { display: grid; grid-template-columns: minmax(0, 1.3fr) minmax(0, .85fr); gap: 26px; padding: 0 clamp(18px, 4vw, 65px) 38px; background: radial-gradient(ellipse at 70% 39%, #362822, #1a1617 65%); }
+.about-copy { max-width: 800px; }
+.about-copy .page-heading { padding-bottom: 17px; }
+.about-copy .page-heading h1 { font-size: clamp(31px, 5.7vw, 83px); }
+.about-copy h2 { font: 530 clamp(18px, 2.7vw, 31px) var(--display); margin-bottom: 8px; }
+.about-copy p + p { margin-top: 9px; }
+.about-copy a { color: #dcc19b; text-underline-offset: .19em; }
+.about-copy .ornament-divider { margin-block: 19px; }
+.about-copy .button { margin-top: 12px; }
+.about-art { color: var(--bronze); align-self: start; position: sticky; top: 10vh; padding-top: 7vh; }
+@media (max-width: 900px) {
+  .journal-entry .inspection { grid-template-columns: minmax(0, 1fr) minmax(0, 1.25fr); }
+  .journal-entry .spread-navigator { grid-column: 1 / -1; display: flex; border: 0; }
+  .journal-entry .spread-thumb { flex: 0 0 128px; }
+}
+@media (max-width: 650px) {
+  .deck-archive-layout, .journal-layout, .deck-plate, .about-page, .journal-entry .inspection { grid-template-columns: 1fr; }
+  .deck-index, .journal-index { grid-template-columns: repeat(2, minmax(0, 1fr)); border-right: 0; border-block: 1px solid var(--line-soft); padding: 11px 0; gap: 8px; margin-bottom: 10px; }
+  .deck-index > :first-child, .journal-index nav { grid-column: 1 / -1; }
+  .deck-index .eyebrow { align-self: center; }
+  .journal-index nav { grid-template-columns: repeat(auto-fit, minmax(125px, 1fr)); }
+  .archive-plates { grid-template-columns: repeat(auto-fill, minmax(85px, 1fr)); }
+  .archive-plate > span:last-child { font-size: 17px; }
+  .detail-art { max-width: 370px; justify-self: center; }
+  .detail-art .tarot-card { width: min(70%, 227px); }
+  .about-art { display: none; }
+  .entry-heading { flex-wrap: wrap; }
+}

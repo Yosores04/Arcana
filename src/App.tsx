@@ -8,6 +8,8 @@ import Home from './pages/Home'
 const titles = {
   home: 'The art of looking within',
   reading: 'The Reading',
+  deck: 'The Deck',
+  about: 'About',
 }
 
 type Page = keyof typeof titles
@@ -15,15 +17,19 @@ type ReadingPage = typeof import('./pages/Reading').default
 type Screen =
   | { page: 'home' }
   | { page: 'reading'; Component: ReadingPage }
+  | { page: 'deck'; Component: typeof import('./pages/Deck').default; cardId?: string }
+  | { page: 'about'; Component: typeof import('./pages/About').default }
 
 function getRoute() {
   const [page, detail] = location.hash.replace(/^#\/?/, '').split('/')
   return { page: (Object.hasOwn(titles, page) ? page : 'home') as Page, detail }
 }
 
-async function loadScreen({ page }: ReturnType<typeof getRoute>): Promise<Screen> {
+async function loadScreen({ page, detail }: ReturnType<typeof getRoute>): Promise<Screen> {
   switch (page) {
     case 'reading': return { page, Component: (await import('./pages/Reading')).default }
+    case 'deck': return { page, Component: (await import('./pages/Deck')).default, cardId: detail }
+    case 'about': return { page, Component: (await import('./pages/About')).default }
     default: return { page: 'home' }
   }
 }
@@ -82,6 +88,8 @@ export default function App() {
       {!screen && !routeError && <p className="route-loading" role="status">Opening the folio…</p>}
       {screen?.page === 'home' && <Home edition={edition}/>}
       {Reading && <div hidden={screen?.page !== 'reading'}><Reading edition={edition}/></div>}
+      {screen?.page === 'deck' && <screen.Component edition={edition} cardId={screen.cardId}/>}
+      {screen?.page === 'about' && <screen.Component/>}
     </main>
     <footer className="site-footer"><span><Symbol name="diamond" size={14}/> ARCANA</span><span>A practice in symbolic reflection</span><a href="#/about">About &amp; Artwork Credits</a></footer>
   </div>
