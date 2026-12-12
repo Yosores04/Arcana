@@ -1,0 +1,153 @@
+.parchment {
+  color-scheme: light;
+  color: #281e19;
+  --line: #76664e;
+  --line-soft: #9b8b70;
+  --tone: #65513a;
+  background: radial-gradient(ellipse at 52% 19%, #f4ead675, #c7b89778), url('/textures/parchment-grain.webp');
+}
+.parchment .eyebrow { color: #674740; }
+.parchment :focus-visible { outline-color: #763c40; }
+.parchment .field :is(input, textarea, select) { background: #f5ecd68c; }
+.parchment .field :is(input, textarea)::placeholder { color: #766251; }
+.parchment .field option { color: var(--ink); background: var(--paper); }
+.parchment .text-button:hover { color: #6e3039; }
+.reading-overview { padding: 0 clamp(17px, 4.4vw, 66px) 32px; }
+.reading-overview .page-heading { padding-bottom: clamp(16px, 3vw, 35px); }
+.reading-overview .page-heading h1 { font-size: clamp(34px, 5.6vw, 76px); }
+.spread-options { border: 0; border-top: 1px solid #a28d72; margin: 0; padding: 16px 0 6px; display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: clamp(7px, 1.25vw, 20px); }
+.spread-option { position: relative; display: flex; flex-direction: column; justify-content: space-between; min-width: 0; border: 1px solid transparent; padding: 8px; background: #b59b7533; transition: transform var(--medium) var(--enter), border-color var(--medium), background var(--medium), box-shadow var(--medium); }
+.spread-option::after { content: ''; pointer-events: none; position: absolute; inset: 3px; border: 1px solid #9b7163; opacity: 0; transform: scale(.96); transition: opacity var(--medium), transform var(--medium) var(--enter); }
+.spread-option:hover { transform: translateY(-3px); background: #e7d9b8; }
+.spread-option.option-chosen { transform: translateY(-5px); background: #e8dcc1; border-color: #987256; box-shadow: 0 8px 17px #47322422; }
+.spread-option.option-chosen::after { opacity: 1; transform: none; }
+.spread-option:has(:focus-visible) { outline: 2px solid #763c40; outline-offset: 4px; }
+.spread-option-art { display: block; padding: 0 3px; filter: grayscale(.65) contrast(.88); opacity: .82; transition: opacity var(--medium), filter var(--medium); }
+.spread-option.option-chosen .spread-option-art, .spread-option:hover .spread-option-art { filter: none; opacity: 1; }
+.spread-option-caption { display: grid; justify-items: center; text-align: center; align-content: space-between; min-height: 61px; gap: 6px; padding: 11px 0 2px; }
+.spread-option-caption strong { font: 630 clamp(10px, 1.12vw, 16px)/1.22 var(--display); }
+.spread-option-caption small, .spread-order { font: 550 10px/1.5 var(--meta); letter-spacing: .08em; text-transform: uppercase; }
+.option-marker { position: absolute; top: 2px; right: 2px; z-index: 1; display: grid; place-items: center; width: 27px; height: 27px; color: #f6e4c7; background: #65383c; }
+.spread-note { display: flex; align-items: center; justify-content: space-between; gap: 20px; margin-top: 20px; padding: 17px 0 0; border-top: 1px solid #8f826c; }
+.spread-note h2, .reflection-layout h2 { font-size: clamp(26px, 3vw, 39px); }
+.spread-note p { margin-top: 6px; }
+.spread-note .spread-order { margin-top: 10px; color: #594239; }
+.spread-note .button { flex-shrink: 0; }
+.ceremony { padding: 18px clamp(12px, 3.3vw, 50px) 23px; border: 1px solid var(--line-soft); }
+.ceremony-progress { display: flex; justify-content: space-between; align-items: center; gap: 10px; border-bottom: 1px solid var(--line-soft); }
+.ceremony-progress ol { display: flex; flex-wrap: wrap; gap: 5px clamp(10px, 2vw, 30px); padding: 8px 0; margin: 0; list-style: none; }
+.ceremony-progress li { display: flex; align-items: center; gap: 6px; padding-block: 4px; border-bottom: 1px solid transparent; color: var(--muted); font: 500 10px/1.4 var(--meta); letter-spacing: .07em; text-transform: uppercase; }
+.ceremony-progress li span { color: var(--bronze); }
+.ceremony-progress li[aria-current] { color: #f1d9b7; font-weight: 750; border-bottom: 1px solid var(--red-light); }
+.ceremony-progress li.complete span { color: var(--red-light); }
+.parchment .ceremony-progress li, .parchment .ceremony-progress li span { color: #66553f; }
+.parchment .ceremony-progress li[aria-current] { color: #5e252d; border-color: #7b3d43; }
+.ceremony-progress .text-button { white-space: nowrap; font-size: 17px; }
+.ceremony-heading { padding-top: clamp(21px, 3vw, 43px); padding-bottom: clamp(16px, 2.5vw, 30px); }
+.ceremony-heading h1 { font-size: clamp(32px, 4.6vw, 65px); }
+.ceremony-heading h1:focus { outline: none; }
+.reading-intention { font-style: italic; overflow-wrap: anywhere; }
+.intention-layout { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, .8fr); align-items: center; gap: 28px; }
+.intention-form { display: grid; gap: 22px; border-block: 1px solid #a89274; padding-block: 21px; }
+.intention-form .button { justify-self: start; }
+.intention-art { width: min(100%, 355px); aspect-ratio: 1; justify-self: center; position: relative; display: grid; place-items: center; color: #816744; }
+.intention-art .astrolabe { position: absolute; inset: 0; }
+.intention-art .tarot-card { width: 31%; transform: rotate(-8deg); box-shadow: 0 9px 16px #4f352a45; }
+.reading-disclaimer { font-size: 17px; margin-top: 24px; color: var(--muted); }
+.parchment .reading-disclaimer { color: #685744; }
+.shuffle-section { display: grid; justify-items: center; }
+.shuffle-table { width: min(100%, 420px); height: clamp(220px, 38vw, 365px); display: grid; place-items: center; position: relative; perspective: 500px; color: var(--bronze); }
+.shuffle-table .astrolabe { width: min(100%, clamp(220px, 38vw, 360px)); position: absolute; opacity: .52; }
+.shuffle-leaf { position: absolute; width: clamp(87px, 20vw, 141px); box-shadow: 0 4px 12px #0009; }
+.selection { display: grid; justify-items: start; gap: 14px; }
+.selection-toolbar { width: 100%; display: flex; align-items: center; justify-content: space-between; gap: 10px; }
+.selection-toolbar p { font-weight: 650; }
+.card-pagination { display: flex; align-items: center; gap: 10px; font: 11px var(--meta); }
+.card-pagination .icon-button:disabled { opacity: .38; }
+.card-pagination .previous svg { transform: rotate(180deg); }
+.card-fan { width: 100%; display: flex; justify-content: safe center; align-items: flex-start; gap: clamp(4px, .6vw, 9px); overflow: auto hidden; padding: 25px 10px 28px; background: radial-gradient(ellipse, #8c694338, transparent 75%); scrollbar-color: #86604a transparent; }
+.fan-leaf { flex: 0 0 clamp(55px, 5.7vw, 97px); transform: translateY(var(--drop)) rotate(var(--angle)); transition: transform var(--medium) var(--ease); }
+.fan-leaf:has(.tarot-card:not(:disabled):is(:hover,:focus-visible)) { transform: translateY(calc(var(--drop) - 10px)) perspective(500px) rotateX(7deg); z-index: 2; }
+.fan-leaf .tarot-card { border: 1px solid #745248; box-shadow: 0 4px 10px #49332d3a; transition: opacity var(--fast); }
+.fan-leaf .tarot-card:disabled { opacity: .53; }
+.fan-leaf .picked { opacity: .28; }
+.fan-leaf .picked { outline: 1px dashed #69373a; outline-offset: 3px; }
+.spread-positions { width: 100%; display: flex; flex-wrap: wrap; gap: 12px; justify-content: center; padding: 16px 2px; border-top: 1px solid var(--line-soft); }
+.position-slot { display: grid; align-content: start; gap: 6px; justify-items: center; width: clamp(61px, 7.4vw, 103px); max-width: 100%; text-align: center; }
+.slot-art { width: min(70px, 100%); aspect-ratio: 320 / 550; transform-origin: 0 0; }
+.slot-empty { width: 100%; height: 100%; display: grid; place-items: center; border: 1px dashed #8e755d; color: #82624c; }
+.position-slot > span { font: 600 9px/1.3 var(--meta); text-transform: uppercase; }
+.undo-hint { color: #604c38; font-size: 17px; margin-top: -10px; }
+.reveal { display: grid; grid-template-columns: minmax(0, 1.03fr) minmax(0, 1fr); gap: 20px; align-items: center; padding: clamp(16px, 3vw, 42px); background: #1b1618; overflow: hidden; isolation: isolate; }
+.reveal::before { content: ''; position: absolute; z-index: -1; inset: 0; background: radial-gradient(ellipse at 21% 48%, #55382d, #241a1a 55%, #181516); opacity: .62; transition: opacity var(--card-turn-time) var(--enter); }
+.reveal.is-open::before { opacity: 1; }
+.reveal-image { position: relative; display: grid; justify-items: center; padding: 16px 0; }
+.reveal-image .astrolabe { color: var(--bronze); position: absolute; width: min(100%, 450px); top: 50%; transform: translateY(-50%); opacity: .72; }
+.reveal-portrait { width: min(58%, 230px); position: relative; box-shadow: 0 12px 27px #0008; }
+.reveal-portrait.revealed::after { content: ''; position: absolute; inset: -8px; border: 1px solid #b08161; pointer-events: none; animation: frame-in var(--slow) var(--ease) both; }
+@keyframes frame-in { from { opacity: 0; transform: scale(1.07); } to { opacity: .8; transform: none; } }
+.reveal-copy h2 { margin: 9px 0; font: 520 clamp(28px, 4vw, 56px)/1.08 var(--display); }
+.reveal-copy p { max-width: 44ch; }
+.reveal-copy .button { margin-top: 17px; }
+.reveal-description { min-height: 7em; padding-top: 1px; overflow: clip; }
+.reveal-caption { animation: ink-enter var(--medium) var(--enter) 225ms both; }
+.reveal-caption .card-meta { margin-bottom: 13px; }
+.preparing-card { position: absolute; visibility: hidden; width: min(230px, 40vw); pointer-events: none; }
+.inspection { display: grid; grid-template-columns: clamp(126px, 14vw, 188px) minmax(0, 1.05fr) minmax(0, .58fr) minmax(0, 1.26fr); gap: clamp(11px, 1.6vw, 25px); align-items: start; padding: clamp(12px, 2vw, 29px); background: radial-gradient(ellipse at 47% 45%, #392a23, #211a1a 55%, #161415); isolation: isolate; }
+.spread-navigator { display: grid; gap: 4px; border-right: 1px solid var(--line-soft); padding-right: 10px; max-height: 530px; overflow: auto; }
+.spread-thumb { display: grid; grid-template-columns: 30px minmax(0, 1fr); gap: 8px; align-items: center; text-align: left; padding: 6px; min-height: 53px; border: 1px solid transparent; background: none; transition: border-color var(--fast), background-color var(--fast); }
+.spread-thumb:hover { background: #59343733; }
+.spread-thumb[aria-current] { border-color: #72504a; border-left-color: #b47b75; background: #59343758; }
+.spread-thumb small { color: #c3a788; display: block; font: 9px/1.3 var(--meta); text-transform: uppercase; }
+.spread-thumb strong { display: block; margin-top: 4px; font-size: 17px; line-height: 1; }
+.inspection-art { position: relative; z-index: 1; width: min(100%, 345px); justify-self: center; box-shadow: 0 15px 30px #0009; }
+.inspection-symbol { color: var(--bronze); width: min(27vw, 425px); align-self: center; transform: translateX(-49%); opacity: .58; }
+.inspection-copy { position: relative; min-width: 0; border-left: 1px solid #6a504044; padding-left: clamp(12px, 1.1vw, 19px); }
+.card-title { font: 530 clamp(27px, 3.4vw, 54px)/1.08 var(--display); margin: 9px 0; }
+.card-meta { color: #c3b199; font: 550 10px/1.55 var(--meta); text-transform: uppercase; letter-spacing: .1em; }
+.card-meta > span { margin-inline: 4px; color: var(--red-light); }
+.keyword-strip { display: flex; flex-wrap: wrap; gap: 7px; margin-block: 14px; }
+.keyword-strip span { padding: 4px 7px; border: 1px solid #765849; color: #e2c6aa; font: 10px/1.4 var(--meta); }
+.inspection-copy h3 { font: 600 13px var(--display); color: #d6bb98; margin-top: 16px; }
+.inspection-copy p + p, .inspection-copy h3 + p { margin-top: 5px; }
+.inspection-copy .ornament-divider { margin-block: 16px 11px; }
+blockquote { color: #ddc19b; font-style: italic; }
+.inspection-copy .card-pagination { margin-bottom: 15px; }
+.reading-actions { display: flex; justify-content: flex-end; margin-top: 16px; }
+.reflection-layout { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); gap: 14px; }
+.reflection-layout :is(h2, p, .field, .button-row) { margin-bottom: 11px; }
+.reflection-cards details { padding: 8px 0; border-top: 1px solid var(--line-soft); }
+.reflection-cards summary small { color: var(--bronze); font: 10px var(--meta); text-transform: uppercase; }
+.reflection-cards p { margin: 10px 0 4px; }
+.reflection-note textarea { min-height: 195px; }
+
+@media (max-width: 1020px) {
+  .inspection { grid-template-columns: minmax(105px, .6fr) minmax(0, 1fr) minmax(0, 1.3fr); }
+  .inspection-symbol { display: none; }
+}
+@media (max-width: 760px) {
+  .spread-options { grid-template-columns: repeat(3, minmax(0, 1fr)); row-gap: 12px; }
+  .spread-option-caption strong { font-size: 12px; }
+  .spread-note { align-items: flex-start; flex-direction: column; }
+  .ceremony-progress { align-items: flex-start; }
+  .ceremony-progress ol { gap: 5px 10px; }
+  .ceremony-progress li { font-size: 9px; }
+  .intention-layout, .reflection-layout { grid-template-columns: 1fr; }
+  .intention-art { width: min(100%, 260px); }
+  .fan-leaf { flex-basis: 65px; }
+  .inspection { grid-template-columns: 1fr; }
+  .spread-navigator { display: flex; flex-wrap: nowrap; max-width: 100%; border: 0; padding: 0 0 6px; }
+  .spread-thumb { flex: 0 0 139px; }
+  .inspection-art { width: min(73%, 268px); }
+  .inspection-copy { padding: 5px 4px; border-left: 0; }
+  .reveal { grid-template-columns: 1fr; gap: 6px; text-align: center; }
+  .reveal-portrait { width: min(56%, 190px); }
+  .reveal-copy p { margin-inline: auto; }
+  .reveal-description { min-height: 0; }
+}
+@media (max-width: 375px) {
+  .spread-options { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .ceremony-progress .text-button { font-size: 15px; }
+  .selection-toolbar p { font-size: 18px; }
+  .fan-pagination { gap: 5px; }
+}
