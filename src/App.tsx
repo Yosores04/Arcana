@@ -9,6 +9,7 @@ const titles = {
   home: 'The art of looking within',
   reading: 'The Reading',
   deck: 'The Deck',
+  journal: 'The Journal',
   about: 'About',
 }
 
@@ -18,6 +19,7 @@ type Screen =
   | { page: 'home' }
   | { page: 'reading'; Component: ReadingPage }
   | { page: 'deck'; Component: typeof import('./pages/Deck').default; cardId?: string }
+  | { page: 'journal'; Component: typeof import('./pages/Journal').default }
   | { page: 'about'; Component: typeof import('./pages/About').default }
 
 function getRoute() {
@@ -29,6 +31,7 @@ async function loadScreen({ page, detail }: ReturnType<typeof getRoute>): Promis
   switch (page) {
     case 'reading': return { page, Component: (await import('./pages/Reading')).default }
     case 'deck': return { page, Component: (await import('./pages/Deck')).default, cardId: detail }
+    case 'journal': return { page, Component: (await import('./pages/Journal')).default }
     case 'about': return { page, Component: (await import('./pages/About')).default }
     default: return { page: 'home' }
   }
@@ -89,6 +92,7 @@ export default function App() {
       {screen?.page === 'home' && <Home edition={edition}/>}
       {Reading && <div hidden={screen?.page !== 'reading'}><Reading edition={edition}/></div>}
       {screen?.page === 'deck' && <screen.Component edition={edition} cardId={screen.cardId}/>}
+      {screen?.page === 'journal' && <screen.Component edition={edition}/>}
       {screen?.page === 'about' && <screen.Component/>}
     </main>
     <footer className="site-footer"><span><Symbol name="diamond" size={14}/> ARCANA</span><span>A practice in symbolic reflection</span><a href="#/about">About &amp; Artwork Credits</a></footer>
