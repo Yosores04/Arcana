@@ -1,0 +1,4370 @@
+{
+  "00-the-fool": {
+    "id": "00-the-fool",
+    "name": "The Fool",
+    "artist": "Pamela Colman Smith",
+    "originalPublication": 1909,
+    "license": "Public domain",
+    "attribution": "Pamela Colman Smith",
+    "credit": "Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:The_Fool_(Rider-Waite_Smith_tarot_deck).png",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/c/c0/The_Fool_%28Rider-Waite_Smith_tarot_deck%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/The_Fool_%28Rider-Waite_Smith_tarot_deck%29.png/960px-The_Fool_%28Rider-Waite_Smith_tarot_deck%29.png",
+    "collection": "https://commons.wikimedia.org/wiki/Category%3ARider-Waite-Smith_tarot_deck_(Geldard)",
+    "sha256": "63dbe69ed062fc9ecdcb375bc97e3923f4bcbdefb514241c57670a29e7fb0be4",
+    "variants": {
+      "classic": {
+        "thumbnails": {
+          "path": "cards/classic/thumbnails/00-the-fool.webp",
+          "width": 160,
+          "height": 274,
+          "bytes": 14688
+        },
+        "standard": {
+          "path": "cards/classic/standard/00-the-fool.webp",
+          "width": 400,
+          "height": 686,
+          "bytes": 76320
+        },
+        "detailed": {
+          "path": "cards/classic/detailed/00-the-fool.webp",
+          "width": 800,
+          "height": 1372,
+          "bytes": 235346
+        }
+      },
+      "noir": {
+        "thumbnails": {
+          "path": "cards/noir/thumbnails/00-the-fool.webp",
+          "width": 160,
+          "height": 274,
+          "bytes": 12840
+        },
+        "standard": {
+          "path": "cards/noir/standard/00-the-fool.webp",
+          "width": 400,
+          "height": 686,
+          "bytes": 66754
+        },
+        "detailed": {
+          "path": "cards/noir/detailed/00-the-fool.webp",
+          "width": 800,
+          "height": 1372,
+          "bytes": 205856
+        }
+      }
+    }
+  },
+  "01-the-magician": {
+    "id": "01-the-magician",
+    "name": "The Magician",
+    "artist": "Pamela Colman Smith",
+    "originalPublication": 1909,
+    "license": "Public domain",
+    "attribution": "Pamela Colman Smith",
+    "credit": "Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:The_Magician_(Rider-Waite_Smith_tarot_deck).png",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/5/57/The_Magician_%28Rider-Waite_Smith_tarot_deck%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/The_Magician_%28Rider-Waite_Smith_tarot_deck%29.png/960px-The_Magician_%28Rider-Waite_Smith_tarot_deck%29.png",
+    "collection": "https://commons.wikimedia.org/wiki/Category%3ARider-Waite-Smith_tarot_deck_(Geldard)",
+    "sha256": "ab61e903a18acf92a275dfb2ae6df93c811f89bfa81eca590790929cb46fe259",
+    "variants": {
+      "classic": {
+        "thumbnails": {
+          "path": "cards/classic/thumbnails/01-the-magician.webp",
+          "width": 160,
+          "height": 274,
+          "bytes": 14884
+        },
+        "standard": {
+          "path": "cards/classic/standard/01-the-magician.webp",
+          "width": 400,
+          "height": 686,
+          "bytes": 75380
+        },
+        "detailed": {
+          "path": "cards/classic/detailed/01-the-magician.webp",
+          "width": 800,
+          "height": 1372,
+          "bytes": 221676
+        }
+      },
+      "noir": {
+        "thumbnails": {
+          "path": "cards/noir/thumbnails/01-the-magician.webp",
+          "width": 160,
+          "height": 274,
+          "bytes": 12938
+        },
+        "standard": {
+          "path": "cards/noir/standard/01-the-magician.webp",
+          "width": 400,
+          "height": 686,
+          "bytes": 65170
+        },
+        "detailed": {
+          "path": "cards/noir/detailed/01-the-magician.webp",
+          "width": 800,
+          "height": 1372,
+          "bytes": 192352
+        }
+      }
+    }
+  },
+  "02-the-high-priestess": {
+    "id": "02-the-high-priestess",
+    "name": "The High Priestess",
+    "artist": "Pamela Colman Smith",
+    "originalPublication": 1909,
+    "license": "Public domain",
+    "attribution": "Pamela Colman Smith",
+    "credit": "Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:The_High_Priestess_(Rider-Waite_Smith_tarot_deck).png",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/0/0d/The_High_Priestess_%28Rider-Waite_Smith_tarot_deck%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/The_High_Priestess_%28Rider-Waite_Smith_tarot_deck%29.png/960px-The_High_Priestess_%28Rider-Waite_Smith_tarot_deck%29.png",
+    "collection": "https://commons.wikimedia.org/wiki/Category%3ARider-Waite-Smith_tarot_deck_(Geldard)",
+    "sha256": "0adac2a56a1feddf6b9792103a5c0b8beedc811a5e5dcdd73f8dfe1d0f58bc40",
+    "variants": {
+      "classic": {
+        "thumbnails": {
+          "path": "cards/classic/thumbnails/02-the-high-priestess.webp",
+          "width": 160,
+          "height": 274,
+          "bytes": 16892
+        },
+        "standard": {
+          "path": "cards/classic/standard/02-the-high-priestess.webp",
+          "width": 400,
+          "height": 686,
+          "bytes": 89094
+        },
+        "detailed": {
+          "path": "cards/classic/detailed/02-the-high-priestess.webp",
+          "width": 800,
+          "height": 1372,
+          "bytes": 279048
+        }
+      },
+      "noir": {
+        "thumbnails": {
+          "path": "cards/noir/thumbnails/02-the-high-priestess.webp",
+          "width": 160,
+          "height": 274,
+          "bytes": 15356
+        },
+        "standard": {
+          "path": "cards/noir/standard/02-the-high-priestess.webp",
+          "width": 400,
+          "height": 686,
+          "bytes": 81816
+        },
+        "detailed": {
+          "path": "cards/noir/detailed/02-the-high-priestess.webp",
+          "width": 800,
+          "height": 1372,
+          "bytes": 260596
+        }
+      }
+    }
+  },
+  "03-the-empress": {
+    "id": "03-the-empress",
+    "name": "The Empress",
+    "artist": "Pamela Colman Smith",
+    "originalPublication": 1909,
+    "license": "Public domain",
+    "attribution": "Pamela Colman Smith",
+    "credit": "Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:The_Empress_(Rider-Waite_Smith_tarot_deck).png",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/f/fb/The_Empress_%28Rider-Waite_Smith_tarot_deck%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/The_Empress_%28Rider-Waite_Smith_tarot_deck%29.png/960px-The_Empress_%28Rider-Waite_Smith_tarot_deck%29.png",
+    "collection": "https://commons.wikimedia.org/wiki/Category%3ARider-Waite-Smith_tarot_deck_(Geldard)",
+    "sha256": "b2f7cc6eece3317f709f05b0c149432303fdecb90be9e43dd45f87db5edbe629",
+    "variants": {
+      "classic": {
+        "thumbnails": {
+          "path": "cards/classic/thumbnails/03-the-empress.webp",
+          "width": 160,
+          "height": 274,
+          "bytes": 18768
+        },
+        "standard": {
+          "path": "cards/classic/standard/03-the-empress.webp",
+          "width": 400,
+          "height": 686,
+          "bytes": 98634
+        },
+        "detailed": {
+          "path": "cards/classic/detailed/03-the-empress.webp",
+          "width": 800,
+          "height": 1372,
+          "bytes": 283014
+        }
+      },
+      "noir": {
+        "thumbnails": {
+          "path": "cards/noir/thumbnails/03-the-empress.webp",
+          "width": 160,
+          "height": 274,
+          "bytes": 17062
+        },
+        "standard": {
+          "path": "cards/noir/standard/03-the-empress.webp",
+          "width": 400,
+          "height": 686,
+          "bytes": 89014
+        },
+        "detailed": {
+          "path": "cards/noir/detailed/03-the-empress.webp",
+          "width": 800,
+          "height": 1372,
+          "bytes": 257244
+        }
+      }
+    }
+  },
+  "04-the-emperor": {
+    "id": "04-the-emperor",
+    "name": "The Emperor",
+    "artist": "Pamela Colman Smith",
+    "originalPublication": 1909,
+    "license": "Public domain",
+    "attribution": "Pamela Colman Smith",
+    "credit": "Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:The_Emperor_(Rider-Waite_Smith_tarot_deck).png",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/f/f8/The_Emperor_%28Rider-Waite_Smith_tarot_deck%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/The_Emperor_%28Rider-Waite_Smith_tarot_deck%29.png/960px-The_Emperor_%28Rider-Waite_Smith_tarot_deck%29.png",
+    "collection": "https://commons.wikimedia.org/wiki/Category%3ARider-Waite-Smith_tarot_deck_(Geldard)",
+    "sha256": "ccda7852880c5f6743d651a0caca29d82169ed6aa57ebcb5a24415d656e097ac",
+    "variants": {
+      "classic": {
+        "thumbnails": {
+          "path": "cards/classic/thumbnails/04-the-emperor.webp",
+          "width": 160,
+          "height": 274,
+          "bytes": 17004
+        },
+        "standard": {
+          "path": "cards/classic/standard/04-the-emperor.webp",
+          "width": 400,
+          "height": 686,
+          "bytes": 97522
+        },
+        "detailed": {
+          "path": "cards/classic/detailed/04-the-emperor.webp",
+          "width": 800,
+          "height": 1372,
+          "bytes": 303284
+        }
+      },
+      "noir": {
+        "thumbnails": {
+          "path": "cards/noir/thumbnails/04-the-emperor.webp",
+          "width": 160,
+          "height": 274,
+          "bytes": 15048
+        },
+        "standard": {
+          "path": "cards/noir/standard/04-the-emperor.webp",
+          "width": 400,
+          "height": 686,
+          "bytes": 85710
+        },
+        "detailed": {
+          "path": "cards/noir/detailed/04-the-emperor.webp",
+          "width": 800,
+          "height": 1372,
+          "bytes": 260900
+        }
+      }
+    }
+  },
+  "05-the-hierophant": {
+    "id": "05-the-hierophant",
+    "name": "The Hierophant",
+    "artist": "Pamela Colman Smith",
+    "originalPublication": 1909,
+    "license": "Public domain",
+    "attribution": "Pamela Colman Smith",
+    "credit": "Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:The_Hierophant_(Rider-Waite_Smith_tarot_deck).png",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/f/fe/The_Hierophant_%28Rider-Waite_Smith_tarot_deck%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/The_Hierophant_%28Rider-Waite_Smith_tarot_deck%29.png/960px-The_Hierophant_%28Rider-Waite_Smith_tarot_deck%29.png",
+    "collection": "https://commons.wikimedia.org/wiki/Category%3ARider-Waite-Smith_tarot_deck_(Geldard)",
+    "sha256": "5927dc59ca3008e73ea6e84ac40919e465ca0d485016027a72f912f38bbc759b",
+    "variants": {
+      "classic": {
+        "thumbnails": {
+          "path": "cards/classic/thumbnails/05-the-hierophant.webp",
+          "width": 160,
+          "height": 274,
+          "bytes": 18098
+        },
+        "standard": {
+          "path": "cards/classic/standard/05-the-hierophant.webp",
+          "width": 400,
+          "height": 686,
+          "bytes": 93664
+        },
+        "detailed": {
+          "path": "cards/classic/detailed/05-the-hierophant.webp",
+          "width": 800,
+          "height": 1372,
+          "bytes": 275910
+        }
+      },
+      "noir": {
+        "thumbnails": {
+          "path": "cards/noir/thumbnails/05-the-hierophant.webp",
+          "width": 160,
+          "height": 274,
+          "bytes": 16374
+        },
+        "standard": {
+          "path": "cards/noir/standard/05-the-hierophant.webp",
+          "width": 400,
+          "height": 686,
+          "bytes": 83498
+        },
+        "detailed": {
+          "path": "cards/noir/detailed/05-the-hierophant.webp",
+          "width": 800,
+          "height": 1372,
+          "bytes": 244916
+        }
+      }
+    }
+  },
+  "06-the-lovers": {
+    "id": "06-the-lovers",
+    "name": "The Lovers",
+    "artist": "Pamela Colman Smith",
+    "originalPublication": 1909,
+    "license": "Public domain",
+    "attribution": "Pamela Colman Smith",
+    "credit": "Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:The_Lovers_(Rider-Waite_Smith_tarot_deck).png",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/1/1b/The_Lovers_%28Rider-Waite_Smith_tarot_deck%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/The_Lovers_%28Rider-Waite_Smith_tarot_deck%29.png/960px-The_Lovers_%28Rider-Waite_Smith_tarot_deck%29.png",
+    "collection": "https://commons.wikimedia.org/wiki/Category%3ARider-Waite-Smith_tarot_deck_(Geldard)",
+    "sha256": "0e593330bf1b0374f4237d2a08fdb2123cb1961e7d32ccc163dadf8c149b861a",
+    "variants": {
+      "classic": {
+        "thumbnails": {
+          "path": "cards/classic/thumbnails/06-the-lovers.webp",
+          "width": 160,
+          "height": 274,
+          "bytes": 18760
+        },
+        "standard": {
+          "path": "cards/classic/standard/06-the-lovers.webp",
+          "width": 400,
+          "height": 686,
+          "bytes": 101356
+        },
+        "detailed": {
+          "path": "cards/classic/detailed/06-the-lovers.webp",
+          "width": 800,
+          "height": 1372,
+          "bytes": 323060
+        }
+      },
+      "noir": {
+        "thumbnails": {
+          "path": "cards/noir/thumbnails/06-the-lovers.webp",
+          "width": 160,
+          "height": 274,
+          "bytes": 16598
+        },
+        "standard": {
+          "path": "cards/noir/standard/06-the-lovers.webp",
+          "width": 400,
+          "height": 686,
+          "bytes": 89894
+        },
+        "detailed": {
+          "path": "cards/noir/detailed/06-the-lovers.webp",
+          "width": 800,
+          "height": 1372,
+          "bytes": 283032
+        }
+      }
+    }
+  },
+  "07-the-chariot": {
+    "id": "07-the-chariot",
+    "name": "The Chariot",
+    "artist": "Pamela Colman Smith",
+    "originalPublication": 1909,
+    "license": "Public domain",
+    "attribution": "Pamela Colman Smith",
+    "credit": "Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:The_Chariot_(Rider-Waite_Smith_tarot_deck).png",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/8/88/The_Chariot_%28Rider-Waite_Smith_tarot_deck%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/The_Chariot_%28Rider-Waite_Smith_tarot_deck%29.png/960px-The_Chariot_%28Rider-Waite_Smith_tarot_deck%29.png",
+    "collection": "https://commons.wikimedia.org/wiki/Category%3ARider-Waite-Smith_tarot_deck_(Geldard)",
+    "sha256": "d4d82670c350765a279c1644865c56133e6ebfb57d22cfa5c12526ee6267d277",
+    "variants": {
+      "classic": {
+        "thumbnails": {
+          "path": "cards/classic/thumbnails/07-the-chariot.webp",
+          "width": 160,
+          "height": 274,
+          "bytes": 17498
+        },
+        "standard": {
+          "path": "cards/classic/standard/07-the-chariot.webp",
+          "width": 400,
+          "height": 686,
+          "bytes": 86456
+        },
+        "detailed": {
+          "path": "cards/classic/detailed/07-the-chariot.webp",
+          "width": 800,
+          "height": 1372,
+          "bytes": 254430
+        }
+      },
+      "noir": {
+        "thumbnails": {
+          "path": "cards/noir/thumbnails/07-the-chariot.webp",
+          "width": 160,
+          "height": 274,
+          "bytes": 16124
+        },
+        "standard": {
+          "path": "cards/noir/standard/07-the-chariot.webp",
+          "width": 400,
+          "height": 686,
+          "bytes": 80764
+        },
+        "detailed": {
+          "path": "cards/noir/detailed/07-the-chariot.webp",
+          "width": 800,
+          "height": 1372,
+          "bytes": 237954
+        }
+      }
+    }
+  },
+  "08-strength": {
+    "id": "08-strength",
+    "name": "Strength",
+    "artist": "Pamela Colman Smith",
+    "originalPublication": 1909,
+    "license": "Public domain",
+    "attribution": "Pamela Colman Smith",
+    "credit": "Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Strength_(Rider-Waite_Smith_tarot_deck).png",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/7/74/Strength_%28Rider-Waite_Smith_tarot_deck%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Strength_%28Rider-Waite_Smith_tarot_deck%29.png/960px-Strength_%28Rider-Waite_Smith_tarot_deck%29.png",
+    "collection": "https://commons.wikimedia.org/wiki/Category%3ARider-Waite-Smith_tarot_deck_(Geldard)",
+    "sha256": "681504c6ec97659305b896285fb296a7155c20792986f7682e06ca20dbfa6b2a",
+    "variants": {
+      "classic": {
+        "thumbnails": {
+          "path": "cards/classic/thumbnails/08-strength.webp",
+          "width": 160,
+          "height": 274,
+          "bytes": 13006
+        },
+        "standard": {
+          "path": "cards/classic/standard/08-strength.webp",
+          "width": 400,
+          "height": 686,
+          "bytes": 71590
+        },
+        "detailed": {
+          "path": "cards/classic/detailed/08-strength.webp",
+          "width": 800,
+          "height": 1372,
+          "bytes": 226752
+        }
+      },
+      "noir": {
+        "thumbnails": {
+          "path": "cards/noir/thumbnails/08-strength.webp",
+          "width": 160,
+          "height": 274,
+          "bytes": 11392
+        },
+        "standard": {
+          "path": "cards/noir/standard/08-strength.webp",
+          "width": 400,
+          "height": 686,
+          "bytes": 63316
+        },
+        "detailed": {
+          "path": "cards/noir/detailed/08-strength.webp",
+          "width": 800,
+          "height": 1372,
+          "bytes": 195762
+        }
+      }
+    }
+  },
+  "09-the-hermit": {
+    "id": "09-the-hermit",
+    "name": "The Hermit",
+    "artist": "Pamela Colman Smith",
+    "originalPublication": 1909,
+    "license": "Public domain",
+    "attribution": "Pamela Colman Smith",
+    "credit": "Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:The_Hermit_(Rider-Waite_Smith_tarot_deck).png",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/1/1a/The_Hermit_%28Rider-Waite_Smith_tarot_deck%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/The_Hermit_%28Rider-Waite_Smith_tarot_deck%29.png/960px-The_Hermit_%28Rider-Waite_Smith_tarot_deck%29.png",
+    "collection": "https://commons.wikimedia.org/wiki/Category%3ARider-Waite-Smith_tarot_deck_(Geldard)",
+    "sha256": "83258b4e9150a5792225b7ae49cd9e1e117068791187daa24be4b5541fcb3425",
+    "variants": {
+      "classic": {
+        "thumbnails": {
+          "path": "cards/classic/thumbnails/09-the-hermit.webp",
+          "width": 160,
+          "height": 274,
+          "bytes": 9970
+        },
+        "standard": {
+          "path": "cards/classic/standard/09-the-hermit.webp",
+          "width": 400,
+          "height": 686,
+          "bytes": 52876
+        },
+        "detailed": {
+          "path": "cards/classic/detailed/09-the-hermit.webp",
+          "width": 800,
+          "height": 1372,
+          "bytes": 164570
+        }
+      },
+      "noir": {
+        "thumbnails": {
+          "path": "cards/noir/thumbnails/09-the-hermit.webp",
+          "width": 160,
+          "height": 274,
+          "bytes": 9418
+        },
+        "standard": {
+          "path": "cards/noir/standard/09-the-hermit.webp",
+          "width": 400,
+          "height": 686,
+          "bytes": 48324
+        },
+        "detailed": {
+          "path": "cards/noir/detailed/09-the-hermit.webp",
+          "width": 800,
+          "height": 1372,
+          "bytes": 151454
+        }
+      }
+    }
+  },
+  "10-wheel-of-fortune": {
+    "id": "10-wheel-of-fortune",
+    "name": "Wheel of Fortune",
+    "artist": "Pamela Colman Smith",
+    "originalPublication": 1909,
+    "license": "Public domain",
+    "attribution": "Pamela Colman Smith",
+    "credit": "Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Wheel_of_Fortune_(Rider-Waite_Smith_tarot_deck).png",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/0/03/Wheel_of_Fortune_%28Rider-Waite_Smith_tarot_deck%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Wheel_of_Fortune_%28Rider-Waite_Smith_tarot_deck%29.png/960px-Wheel_of_Fortune_%28Rider-Waite_Smith_tarot_deck%29.png",
+    "collection": "https://commons.wikimedia.org/wiki/Category%3ARider-Waite-Smith_tarot_deck_(Geldard)",
+    "sha256": "40a2301dd94ac0b1acc0fc1a17112bd2206a1d6bf1e4ec2996deb300d78ecfe3",
+    "variants": {
+      "classic": {
+        "thumbnails": {
+          "path": "cards/classic/thumbnails/10-wheel-of-fortune.webp",
+          "width": 160,
+          "height": 274,
+          "bytes": 16896
+        },
+        "standard": {
+          "path": "cards/classic/standard/10-wheel-of-fortune.webp",
+          "width": 400,
+          "height": 686,
+          "bytes": 90646
+        },
+        "detailed": {
+          "path": "cards/classic/detailed/10-wheel-of-fortune.webp",
+          "width": 800,
+          "height": 1372,
+          "bytes": 284540
+        }
+      },
+      "noir": {
+        "thumbnails": {
+          "path": "cards/noir/thumbnails/10-wheel-of-fortune.webp",
+          "width": 160,
+          "height": 274,
+          "bytes": 14798
+        },
+        "standard": {
+          "path": "cards/noir/standard/10-wheel-of-fortune.webp",
+          "width": 400,
+          "height": 686,
+          "bytes": 80378
+        },
+        "detailed": {
+          "path": "cards/noir/detailed/10-wheel-of-fortune.webp",
+          "width": 800,
+          "height": 1372,
+          "bytes": 251012
+        }
+      }
+    }
+  },
+  "11-justice": {
+    "id": "11-justice",
+    "name": "Justice",
+    "artist": "Pamela Colman Smith",
+    "originalPublication": 1909,
+    "license": "Public domain",
+    "attribution": "Pamela Colman Smith",
+    "credit": "Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Justice_(Rider-Waite_Smith_tarot_deck).png",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/8/85/Justice_%28Rider-Waite_Smith_tarot_deck%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Justice_%28Rider-Waite_Smith_tarot_deck%29.png/960px-Justice_%28Rider-Waite_Smith_tarot_deck%29.png",
+    "collection": "https://commons.wikimedia.org/wiki/Category%3ARider-Waite-Smith_tarot_deck_(Geldard)",
+    "sha256": "3d2159793d54e42759cdc93a70088e0caa9846357c8ec1dad17546129c743979",
+    "variants": {
+      "classic": {
+        "thumbnails": {
+          "path": "cards/classic/thumbnails/11-justice.webp",
+          "width": 160,
+          "height": 274,
+          "bytes": 16992
+        },
+        "standard": {
+          "path": "cards/classic/standard/11-justice.webp",
+          "width": 400,
+          "height": 686,
+          "bytes": 92396
+        },
+        "detailed": {
+          "path": "cards/classic/detailed/11-justice.webp",
+          "width": 800,
+          "height": 1372,
+          "bytes": 274978
+        }
+      },
+      "noir": {
+        "thumbnails": {
+          "path": "cards/noir/thumbnails/11-justice.webp",
+          "width": 160,
+          "height": 274,
+          "bytes": 15356
+        },
+        "standard": {
+          "path": "cards/noir/standard/11-justice.webp",
+          "width": 400,
+          "height": 686,
+          "bytes": 81614
+        },
+        "detailed": {
+          "path": "cards/noir/detailed/11-justice.webp",
+          "width": 800,
+          "height": 1372,
+          "bytes": 240808
+        }
+      }
+    }
+  },
+  "12-the-hanged-man": {
+    "id": "12-the-hanged-man",
+    "name": "The Hanged Man",
+    "artist": "Pamela Colman Smith",
+    "originalPublication": 1909,
+    "license": "Public domain",
+    "attribution": "Pamela Colman Smith",
+    "credit": "Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:The_Hanged_Man_(Rider-Waite_Smith_tarot_deck).png",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/8/8e/The_Hanged_Man_%28Rider-Waite_Smith_tarot_deck%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/The_Hanged_Man_%28Rider-Waite_Smith_tarot_deck%29.png/960px-The_Hanged_Man_%28Rider-Waite_Smith_tarot_deck%29.png",
+    "collection": "https://commons.wikimedia.org/wiki/Category%3ARider-Waite-Smith_tarot_deck_(Geldard)",
+    "sha256": "cb365e3eaa714ee145cf5090eaa3d0aea84e6fb75b6bc6434c9e7dbd65bd61f0",
+    "variants": {
+      "classic": {
+        "thumbnails": {
+          "path": "cards/classic/thumbnails/12-the-hanged-man.webp",
+          "width": 160,
+          "height": 274,
+          "bytes": 11468
+        },
+        "standard": {
+          "path": "cards/classic/standard/12-the-hanged-man.webp",
+          "width": 400,
+          "height": 686,
+          "bytes": 84746
+        },
+        "detailed": {
+          "path": "cards/classic/detailed/12-the-hanged-man.webp",
+          "width": 800,
+          "height": 1372,
+          "bytes": 313090
+        }
+      },
+      "noir": {
+        "thumbnails": {
+          "path": "cards/noir/thumbnails/12-the-hanged-man.webp",
+          "width": 160,
+          "height": 274,
+          "bytes": 10660
+        },
+        "standard": {
+          "path": "cards/noir/standard/12-the-hanged-man.webp",
+          "width": 400,
+          "height": 686,
+          "bytes": 80378
+        },
+        "detailed": {
+          "path": "cards/noir/detailed/12-the-hanged-man.webp",
+          "width": 800,
+          "height": 1372,
+          "bytes": 298964
+        }
+      }
+    }
+  },
+  "13-death": {
+    "id": "13-death",
+    "name": "Death",
+    "artist": "Pamela Colman Smith",
+    "originalPublication": 1909,
+    "license": "Public domain",
+    "attribution": "Pamela Colman Smith",
+    "credit": "Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Death_(Rider-Waite_Smith_tarot_deck).png",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/d/d3/Death_%28Rider-Waite_Smith_tarot_deck%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Death_%28Rider-Waite_Smith_tarot_deck%29.png/960px-Death_%28Rider-Waite_Smith_tarot_deck%29.png",
+    "collection": "https://commons.wikimedia.org/wiki/Category%3ARider-Waite-Smith_tarot_deck_(Geldard)",
+    "sha256": "e4be1f2dfe1c9ed1c51addf25ac396770d85ac91ede7e5e9a5b1515c04e258f0",
+    "variants": {
+      "classic": {
+        "thumbnails": {
+          "path": "cards/classic/thumbnails/13-death.webp",
+          "width": 160,
+          "height": 274,
+          "bytes": 16998
+        },
+        "standard": {
+          "path": "cards/classic/standard/13-death.webp",
+          "width": 400,
+          "height": 686,
+          "bytes": 96166
+        },
+        "detailed": {
+          "path": "cards/classic/detailed/13-death.webp",
+          "width": 800,
+          "height": 1372,
+          "bytes": 298436
+        }
+      },
+      "noir": {
+        "thumbnails": {
+          "path": "cards/noir/thumbnails/13-death.webp",
+          "width": 160,
+          "height": 274,
+          "bytes": 16050
+        },
+        "standard": {
+          "path": "cards/noir/standard/13-death.webp",
+          "width": 400,
+          "height": 686,
+          "bytes": 90534
+        },
+        "detailed": {
+          "path": "cards/noir/detailed/13-death.webp",
+          "width": 800,
+          "height": 1372,
+          "bytes": 286208
+        }
+      }
+    }
+  },
+  "14-temperance": {
+    "id": "14-temperance",
+    "name": "Temperance",
+    "artist": "Pamela Colman Smith",
+    "originalPublication": 1909,
+    "license": "Public domain",
+    "attribution": "Pamela Colman Smith",
+    "credit": "Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Temperance_(Rider-Waite_Smith_tarot_deck).png",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/6/66/Temperance_%28Rider-Waite_Smith_tarot_deck%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Temperance_%28Rider-Waite_Smith_tarot_deck%29.png/960px-Temperance_%28Rider-Waite_Smith_tarot_deck%29.png",
+    "collection": "https://commons.wikimedia.org/wiki/Category%3ARider-Waite-Smith_tarot_deck_(Geldard)",
+    "sha256": "3a8be3c2c2b3986e385adb7d37acd0a4f4aee3d524666ae199cf8c4b6e40de04",
+    "variants": {
+      "classic": {
+        "thumbnails": {
+          "path": "cards/classic/thumbnails/14-temperance.webp",
+          "width": 160,
+          "height": 274,
+          "bytes": 17872
+        },
+        "standard": {
+          "path": "cards/classic/standard/14-temperance.webp",
+          "width": 400,
+          "height": 686,
+          "bytes": 103048
+        },
+        "detailed": {
+          "path": "cards/classic/detailed/14-temperance.webp",
+          "width": 800,
+          "height": 1372,
+          "bytes": 327732
+        }
+      },
+      "noir": {
+        "thumbnails": {
+          "path": "cards/noir/thumbnails/14-temperance.webp",
+          "width": 160,
+          "height": 274,
+          "bytes": 16390
+        },
+        "standard": {
+          "path": "cards/noir/standard/14-temperance.webp",
+          "width": 400,
+          "height": 686,
+          "bytes": 94004
+        },
+        "detailed": {
+          "path": "cards/noir/detailed/14-temperance.webp",
+          "width": 800,
+          "height": 1372,
+          "bytes": 300748
+        }
+      }
+    }
+  },
+  "15-the-devil": {
+    "id": "15-the-devil",
+    "name": "The Devil",
+    "artist": "Pamela Colman Smith",
+    "originalPublication": 1909,
+    "license": "Public domain",
+    "attribution": "Pamela Colman Smith",
+    "credit": "This file was derived from:  RWS Tarot 15 Devil.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:The_Devil_(Rider-Waite_Smith_tarot_deck).png",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/b/b5/The_Devil_%28Rider-Waite_Smith_tarot_deck%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/The_Devil_%28Rider-Waite_Smith_tarot_deck%29.png/960px-The_Devil_%28Rider-Waite_Smith_tarot_deck%29.png",
+    "collection": "https://commons.wikimedia.org/wiki/Category%3ARider-Waite-Smith_tarot_deck_(Geldard)",
+    "sha256": "c191532127a5608b45513c582a4f8069c0edc0b6912c24636064c6e5b2919cf0",
+    "variants": {
+      "classic": {
+        "thumbnails": {
+          "path": "cards/classic/thumbnails/15-the-devil.webp",
+          "width": 160,
+          "height": 274,
+          "bytes": 14302
+        },
+        "standard": {
+          "path": "cards/classic/standard/15-the-devil.webp",
+          "width": 400,
+          "height": 686,
+          "bytes": 73490
+        },
+        "detailed": {
+          "path": "cards/classic/detailed/15-the-devil.webp",
+          "width": 800,
+          "height": 1372,
+          "bytes": 233486
+        }
+      },
+      "noir": {
+        "thumbnails": {
+          "path": "cards/noir/thumbnails/15-the-devil.webp",
+          "width": 160,
+          "height": 274,
+          "bytes": 12612
+        },
+        "standard": {
+          "path": "cards/noir/standard/15-the-devil.webp",
+          "width": 400,
+          "height": 686,
+          "bytes": 65656
+        },
+        "detailed": {
+          "path": "cards/noir/detailed/15-the-devil.webp",
+          "width": 800,
+          "height": 1372,
+          "bytes": 205508
+        }
+      }
+    }
+  },
+  "16-the-tower": {
+    "id": "16-the-tower",
+    "name": "The Tower",
+    "artist": "Pamela Colman Smith",
+    "originalPublication": 1909,
+    "license": "Public domain",
+    "attribution": "Pamela Colman Smith",
+    "credit": "Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:The_Tower_(Rider-Waite_Smith_tarot_deck).png",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/8/8c/The_Tower_%28Rider-Waite_Smith_tarot_deck%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/The_Tower_%28Rider-Waite_Smith_tarot_deck%29.png/960px-The_Tower_%28Rider-Waite_Smith_tarot_deck%29.png",
+    "collection": "https://commons.wikimedia.org/wiki/Category%3ARider-Waite-Smith_tarot_deck_(Geldard)",
+    "sha256": "5b843a30e6dec420f99ddd911d37b7ca8b43b383d42f5c8795aa5dda57703ee0",
+    "variants": {
+      "classic": {
+        "thumbnails": {
+          "path": "cards/classic/thumbnails/16-the-tower.webp",
+          "width": 160,
+          "height": 274,
+          "bytes": 14772
+        },
+        "standard": {
+          "path": "cards/classic/standard/16-the-tower.webp",
+          "width": 400,
+          "height": 686,
+          "bytes": 71234
+        },
+        "detailed": {
+          "path": "cards/classic/detailed/16-the-tower.webp",
+          "width": 800,
+          "height": 1372,
+          "bytes": 211054
+        }
+      },
+      "noir": {
+        "thumbnails": {
+          "path": "cards/noir/thumbnails/16-the-tower.webp",
+          "width": 160,
+          "height": 274,
+          "bytes": 13458
+        },
+        "standard": {
+          "path": "cards/noir/standard/16-the-tower.webp",
+          "width": 400,
+          "height": 686,
+          "bytes": 66550
+        },
+        "detailed": {
+          "path": "cards/noir/detailed/16-the-tower.webp",
+          "width": 800,
+          "height": 1372,
+          "bytes": 201244
+        }
+      }
+    }
+  },
+  "17-the-star": {
+    "id": "17-the-star",
+    "name": "The Star",
+    "artist": "Pamela Colman Smith",
+    "originalPublication": 1909,
+    "license": "Public domain",
+    "attribution": "Pamela Colman Smith",
+    "credit": "Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:The_Star_(Rider-Waite_Smith_tarot_deck).png",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/0/09/The_Star_%28Rider-Waite_Smith_tarot_deck%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/The_Star_%28Rider-Waite_Smith_tarot_deck%29.png/960px-The_Star_%28Rider-Waite_Smith_tarot_deck%29.png",
+    "collection": "https://commons.wikimedia.org/wiki/Category%3ARider-Waite-Smith_tarot_deck_(Geldard)",
+    "sha256": "036f14fc92607348553d0d63135137404a892b4d274f3700c62d4442ec55b685",
+    "variants": {
+      "classic": {
+        "thumbnails": {
+          "path": "cards/classic/thumbnails/17-the-star.webp",
+          "width": 160,
+          "height": 274,
+          "bytes": 15252
+        },
+        "standard": {
+          "path": "cards/classic/standard/17-the-star.webp",
+          "width": 400,
+          "height": 686,
+          "bytes": 76770
+        },
+        "detailed": {
+          "path": "cards/classic/detailed/17-the-star.webp",
+          "width": 800,
+          "height": 1372,
+          "bytes": 238744
+        }
+      },
+      "noir": {
+        "thumbnails": {
+          "path": "cards/noir/thumbnails/17-the-star.webp",
+          "width": 160,
+          "height": 274,
+          "bytes": 13656
+        },
+        "standard": {
+          "path": "cards/noir/standard/17-the-star.webp",
+          "width": 400,
+          "height": 686,
+          "bytes": 69158
+        },
+        "detailed": {
+          "path": "cards/noir/detailed/17-the-star.webp",
+          "width": 800,
+          "height": 1372,
+          "bytes": 213772
+        }
+      }
+    }
+  },
+  "18-the-moon": {
+    "id": "18-the-moon",
+    "name": "The Moon",
+    "artist": "Pamela Colman Smith",
+    "originalPublication": 1909,
+    "license": "Public domain",
+    "attribution": "Pamela Colman Smith",
+    "credit": "Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:The_Moon_(Rider-Waite_Smith_tarot_deck).png",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/1/18/The_Moon_%28Rider-Waite_Smith_tarot_deck%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/The_Moon_%28Rider-Waite_Smith_tarot_deck%29.png/960px-The_Moon_%28Rider-Waite_Smith_tarot_deck%29.png",
+    "collection": "https://commons.wikimedia.org/wiki/Category%3ARider-Waite-Smith_tarot_deck_(Geldard)",
+    "sha256": "78685804b773d3434b2cceb0b1055c9a3b1f8e2cc946a136e1bca9325b0678a7",
+    "variants": {
+      "classic": {
+        "thumbnails": {
+          "path": "cards/classic/thumbnails/18-the-moon.webp",
+          "width": 160,
+          "height": 274,
+          "bytes": 15670
+        },
+        "standard": {
+          "path": "cards/classic/standard/18-the-moon.webp",
+          "width": 400,
+          "height": 686,
+          "bytes": 79616
+        },
+        "detailed": {
+          "path": "cards/classic/detailed/18-the-moon.webp",
+          "width": 800,
+          "height": 1372,
+          "bytes": 250536
+        }
+      },
+      "noir": {
+        "thumbnails": {
+          "path": "cards/noir/thumbnails/18-the-moon.webp",
+          "width": 160,
+          "height": 274,
+          "bytes": 14008
+        },
+        "standard": {
+          "path": "cards/noir/standard/18-the-moon.webp",
+          "width": 400,
+          "height": 686,
+          "bytes": 71634
+        },
+        "detailed": {
+          "path": "cards/noir/detailed/18-the-moon.webp",
+          "width": 800,
+          "height": 1372,
+          "bytes": 230272
+        }
+      }
+    }
+  },
+  "19-the-sun": {
+    "id": "19-the-sun",
+    "name": "The Sun",
+    "artist": "Pamela Colman Smith",
+    "originalPublication": 1909,
+    "license": "Public domain",
+    "attribution": "Pamela Colman Smith",
+    "credit": "Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:The_Sun_(Rider-Waite_Smith_tarot_deck).png",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/0/0a/The_Sun_%28Rider-Waite_Smith_tarot_deck%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/The_Sun_%28Rider-Waite_Smith_tarot_deck%29.png/960px-The_Sun_%28Rider-Waite_Smith_tarot_deck%29.png",
+    "collection": "https://commons.wikimedia.org/wiki/Category%3ARider-Waite-Smith_tarot_deck_(Geldard)",
+    "sha256": "d15685c9eec8f6abb3da8db1b22c2e3f243a5fdc73f5e747b10a2f60591cf958",
+    "variants": {
+      "classic": {
+        "thumbnails": {
+          "path": "cards/classic/thumbnails/19-the-sun.webp",
+          "width": 160,
+          "height": 274,
+          "bytes": 18930
+        },
+        "standard": {
+          "path": "cards/classic/standard/19-the-sun.webp",
+          "width": 400,
+          "height": 686,
+          "bytes": 96680
+        },
+        "detailed": {
+          "path": "cards/classic/detailed/19-the-sun.webp",
+          "width": 800,
+          "height": 1372,
+          "bytes": 296896
+        }
+      },
+      "noir": {
+        "thumbnails": {
+          "path": "cards/noir/thumbnails/19-the-sun.webp",
+          "width": 160,
+          "height": 274,
+          "bytes": 16564
+        },
+        "standard": {
+          "path": "cards/noir/standard/19-the-sun.webp",
+          "width": 400,
+          "height": 686,
+          "bytes": 85802
+        },
+        "detailed": {
+          "path": "cards/noir/detailed/19-the-sun.webp",
+          "width": 800,
+          "height": 1372,
+          "bytes": 257846
+        }
+      }
+    }
+  },
+  "20-judgement": {
+    "id": "20-judgement",
+    "name": "Judgement",
+    "artist": "Pamela Colman Smith",
+    "originalPublication": 1909,
+    "license": "Public domain",
+    "attribution": "Pamela Colman Smith",
+    "credit": "Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Judgement_(Rider-Waite_Smith_tarot_deck).png",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/2/2e/Judgement_%28Rider-Waite_Smith_tarot_deck%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Judgement_%28Rider-Waite_Smith_tarot_deck%29.png/960px-Judgement_%28Rider-Waite_Smith_tarot_deck%29.png",
+    "collection": "https://commons.wikimedia.org/wiki/Category%3ARider-Waite-Smith_tarot_deck_(Geldard)",
+    "sha256": "e9abf3e637b424099ac20ae5b55d38a01fd0ca84d4b394e3b4d7e1a2350bf255",
+    "variants": {
+      "classic": {
+        "thumbnails": {
+          "path": "cards/classic/thumbnails/20-judgement.webp",
+          "width": 160,
+          "height": 274,
+          "bytes": 18192
+        },
+        "standard": {
+          "path": "cards/classic/standard/20-judgement.webp",
+          "width": 400,
+          "height": 686,
+          "bytes": 92244
+        },
+        "detailed": {
+          "path": "cards/classic/detailed/20-judgement.webp",
+          "width": 800,
+          "height": 1372,
+          "bytes": 288384
+        }
+      },
+      "noir": {
+        "thumbnails": {
+          "path": "cards/noir/thumbnails/20-judgement.webp",
+          "width": 160,
+          "height": 274,
+          "bytes": 16370
+        },
+        "standard": {
+          "path": "cards/noir/standard/20-judgement.webp",
+          "width": 400,
+          "height": 686,
+          "bytes": 85150
+        },
+        "detailed": {
+          "path": "cards/noir/detailed/20-judgement.webp",
+          "width": 800,
+          "height": 1372,
+          "bytes": 265426
+        }
+      }
+    }
+  },
+  "21-the-world": {
+    "id": "21-the-world",
+    "name": "The World",
+    "artist": "Pamela Colman Smith",
+    "originalPublication": 1909,
+    "license": "Public domain",
+    "attribution": "Pamela Colman Smith",
+    "credit": "Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:The_World_(Rider-Waite_Smith_tarot_deck).png",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/9/95/The_World_%28Rider-Waite_Smith_tarot_deck%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/The_World_%28Rider-Waite_Smith_tarot_deck%29.png/960px-The_World_%28Rider-Waite_Smith_tarot_deck%29.png",
+    "collection": "https://commons.wikimedia.org/wiki/Category%3ARider-Waite-Smith_tarot_deck_(Geldard)",
+    "sha256": "5b7515e688e44b13841f2c56a48624b9b1154b93cba56a01c5b06742b23c5bbf",
+    "variants": {
+      "classic": {
+        "thumbnails": {
+          "path": "cards/classic/thumbnails/21-the-world.webp",
+          "width": 160,
+          "height": 274,
+          "bytes": 17658
+        },
+        "standard": {
+          "path": "cards/classic/standard/21-the-world.webp",
+          "width": 400,
+          "height": 686,
+          "bytes": 90850
+        },
+        "detailed": {
+          "path": "cards/classic/detailed/21-the-world.webp",
+          "width": 800,
+          "height": 1372,
+          "bytes": 288412
+        }
+      },
+      "noir": {
+        "thumbnails": {
+          "path": "cards/noir/thumbnails/21-the-world.webp",
+          "width": 160,
+          "height": 274,
+          "bytes": 15532
+        },
+        "standard": {
+          "path": "cards/noir/standard/21-the-world.webp",
+          "width": 400,
+          "height": 686,
+          "bytes": 81892
+        },
+        "detailed": {
+          "path": "cards/noir/detailed/21-the-world.webp",
+          "width": 800,
+          "height": 1372,
+          "bytes": 252912
+        }
+      }
+    }
+  },
+  "wands-ace": {
+    "id": "wands-ace",
+    "name": "Ace of Wands",
+    "artist": "Pamela Colman Smith",
+    "originalPublication": 1909,
+    "license": "Public domain",
+    "attribution": "Pamela Colman Smith",
+    "credit": "Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Ace_of_Wands_(Rider-Waite_Smith_tarot_deck).png",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Ace_of_Wands_%28Rider-Waite_Smith_tarot_deck%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Ace_of_Wands_%28Rider-Waite_Smith_tarot_deck%29.png/960px-Ace_of_Wands_%28Rider-Waite_Smith_tarot_deck%29.png",
+    "collection": "https://commons.wikimedia.org/wiki/Category%3ARider-Waite-Smith_tarot_deck_(Geldard)",
+    "sha256": "a2c979d37f7a6b6d7b87bdd760fdc378882865f31799d4b0cc99c57974d1b827",
+    "variants": {
+      "classic": {
+        "thumbnails": {
+          "path": "cards/classic/thumbnails/wands-ace.webp",
+          "width": 160,
+          "height": 274,
+          "bytes": 10926
+        },
+        "standard": {
+          "path": "cards/classic/standard/wands-ace.webp",
+          "width": 400,
+          "height": 686,
+          "bytes": 77934
+        },
+        "detailed": {
+          "path": "cards/classic/detailed/wands-ace.webp",
+          "width": 800,
+          "height": 1372,
+          "bytes": 295100
+        }
+      },
+      "noir": {
+        "thumbnails": {
+          "path": "cards/noir/thumbnails/wands-ace.webp",
+          "width": 160,
+          "height": 274,
+          "bytes": 10474
+        },
+        "standard": {
+          "path": "cards/noir/standard/wands-ace.webp",
+          "width": 400,
+          "height": 686,
+          "bytes": 75628
+        },
+        "detailed": {
+          "path": "cards/noir/detailed/wands-ace.webp",
+          "width": 800,
+          "height": 1372,
+          "bytes": 287778
+        }
+      }
+    }
+  },
+  "wands-02": {
+    "id": "wands-02",
+    "name": "Two of Wands",
+    "artist": "Pamela Colman Smith",
+    "originalPublication": 1909,
+    "license": "Public domain",
+    "attribution": "Pamela Colman Smith",
+    "credit": "Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Two_of_Wands_(Rider-Waite_Smith_tarot_deck).png",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/9/97/Two_of_Wands_%28Rider-Waite_Smith_tarot_deck%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Two_of_Wands_%28Rider-Waite_Smith_tarot_deck%29.png/960px-Two_of_Wands_%28Rider-Waite_Smith_tarot_deck%29.png",
+    "collection": "https://commons.wikimedia.org/wiki/Category%3ARider-Waite-Smith_tarot_deck_(Geldard)",
+    "sha256": "568fb5de8f689ef28cef96b02a0e05795383b3691571f7950c84c6905b0609a5",
+    "variants": {
+      "classic": {
+        "thumbnails": {
+          "path": "cards/classic/thumbnails/wands-02.webp",
+          "width": 160,
+          "height": 274,
+          "bytes": 12008
+        },
+        "standard": {
+          "path": "cards/classic/standard/wands-02.webp",
+          "width": 400,
+          "height": 686,
+          "bytes": 79884
+        },
+        "detailed": {
+          "path": "cards/classic/detailed/wands-02.webp",
+          "width": 800,
+          "height": 1372,
+          "bytes": 277982
+        }
+      },
+      "noir": {
+        "thumbnails": {
+          "path": "cards/noir/thumbnails/wands-02.webp",
+          "width": 160,
+          "height": 274,
+          "bytes": 10756
+        },
+        "standard": {
+          "path": "cards/noir/standard/wands-02.webp",
+          "width": 400,
+          "height": 686,
+          "bytes": 73718
+        },
+        "detailed": {
+          "path": "cards/noir/detailed/wands-02.webp",
+          "width": 800,
+          "height": 1372,
+          "bytes": 256730
+        }
+      }
+    }
+  },
+  "wands-03": {
+    "id": "wands-03",
+    "name": "Three of Wands",
+    "artist": "Pamela Colman Smith",
+    "originalPublication": 1909,
+    "license": "Public domain",
+    "attribution": "Pamela Colman Smith",
+    "credit": "Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Three_of_Wands_(Rider-Waite_Smith_tarot_deck).png",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/3/31/Three_of_Wands_%28Rider-Waite_Smith_tarot_deck%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Three_of_Wands_%28Rider-Waite_Smith_tarot_deck%29.png/960px-Three_of_Wands_%28Rider-Waite_Smith_tarot_deck%29.png",
+    "collection": "https://commons.wikimedia.org/wiki/Category%3ARider-Waite-Smith_tarot_deck_(Geldard)",
+    "sha256": "14d5e2d227119423a0b7247f3d978e18c6cd5475fefab705d35fb221b764b0c9",
+    "variants": {
+      "classic": {
+        "thumbnails": {
+          "path": "cards/classic/thumbnails/wands-03.webp",
+          "width": 160,
+          "height": 274,
+          "bytes": 12484
+        },
+        "standard": {
+          "path": "cards/classic/standard/wands-03.webp",
+          "width": 400,
+          "height": 686,
+          "bytes": 88874
+        },
+        "detailed": {
+          "path": "cards/classic/detailed/wands-03.webp",
+          "width": 800,
+          "height": 1372,
+          "bytes": 313120
+        }
+      },
+      "noir": {
+        "thumbnails": {
+          "path": "cards/noir/thumbnails/wands-03.webp",
+          "width": 160,
+          "height": 274,
+          "bytes": 10712
+        },
+        "standard": {
+          "path": "cards/noir/standard/wands-03.webp",
+          "width": 400,
+          "height": 686,
+          "bytes": 78002
+        },
+        "detailed": {
+          "path": "cards/noir/detailed/wands-03.webp",
+          "width": 800,
+          "height": 1372,
+          "bytes": 262190
+        }
+      }
+    }
+  },
+  "wands-04": {
+    "id": "wands-04",
+    "name": "Four of Wands",
+    "artist": "Pamela Colman Smith",
+    "originalPublication": 1909,
+    "license": "Public domain",
+    "attribution": "Pamela Colman Smith",
+    "credit": "Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Four_of_Wands_(Rider-Waite_Smith_tarot_deck).png",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/0/0c/Four_of_Wands_%28Rider-Waite_Smith_tarot_deck%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Four_of_Wands_%28Rider-Waite_Smith_tarot_deck%29.png/960px-Four_of_Wands_%28Rider-Waite_Smith_tarot_deck%29.png",
+    "collection": "https://commons.wikimedia.org/wiki/Category%3ARider-Waite-Smith_tarot_deck_(Geldard)",
+    "sha256": "67beaf34ca5598c65e62139a287d7fac429f808b6f7ef3846bb56229f7e98ac8",
+    "variants": {
+      "classic": {
+        "thumbnails": {
+          "path": "cards/classic/thumbnails/wands-04.webp",
+          "width": 160,
+          "height": 274,
+          "bytes": 12862
+        },
+        "standard": {
+          "path": "cards/classic/standard/wands-04.webp",
+          "width": 400,
+          "height": 686,
+          "bytes": 72262
+        },
+        "detailed": {
+          "path": "cards/classic/detailed/wands-04.webp",
+          "width": 800,
+          "height": 1372,
+          "bytes": 227572
+        }
+      },
+      "noir": {
+        "thumbnails": {
+          "path": "cards/noir/thumbnails/wands-04.webp",
+          "width": 160,
+          "height": 274,
+          "bytes": 11474
+        },
+        "standard": {
+          "path": "cards/noir/standard/wands-04.webp",
+          "width": 400,
+          "height": 686,
+          "bytes": 63842
+        },
+        "detailed": {
+          "path": "cards/noir/detailed/wands-04.webp",
+          "width": 800,
+          "height": 1372,
+          "bytes": 196356
+        }
+      }
+    }
+  },
+  "wands-05": {
+    "id": "wands-05",
+    "name": "Five of Wands",
+    "artist": "Pamela Colman Smith",
+    "originalPublication": 1909,
+    "license": "Public domain",
+    "attribution": "Pamela Colman Smith",
+    "credit": "Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Five_of_Wands_(Rider-Waite_Smith_tarot_deck).png",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/4/42/Five_of_Wands_%28Rider-Waite_Smith_tarot_deck%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Five_of_Wands_%28Rider-Waite_Smith_tarot_deck%29.png/960px-Five_of_Wands_%28Rider-Waite_Smith_tarot_deck%29.png",
+    "collection": "https://commons.wikimedia.org/wiki/Category%3ARider-Waite-Smith_tarot_deck_(Geldard)",
+    "sha256": "40d6f5d749165d084b9d1da104fead3f9430570f1d3344c312ba72440d3d303a",
+    "variants": {
+      "classic": {
+        "thumbnails": {
+          "path": "cards/classic/thumbnails/wands-05.webp",
+          "width": 160,
+          "height": 274,
+          "bytes": 14304
+        },
+        "standard": {
+          "path": "cards/classic/standard/wands-05.webp",
+          "width": 400,
+          "height": 686,
+          "bytes": 76782
+        },
+        "detailed": {
+          "path": "cards/classic/detailed/wands-05.webp",
+          "width": 800,
+          "height": 1372,
+          "bytes": 246050
+        }
+      },
+      "noir": {
+        "thumbnails": {
+          "path": "cards/noir/thumbnails/wands-05.webp",
+          "width": 160,
+          "height": 274,
+          "bytes": 12118
+        },
+        "standard": {
+          "path": "cards/noir/standard/wands-05.webp",
+          "width": 400,
+          "height": 686,
+          "bytes": 66506
+        },
+        "detailed": {
+          "path": "cards/noir/detailed/wands-05.webp",
+          "width": 800,
+          "height": 1372,
+          "bytes": 216490
+        }
+      }
+    }
+  },
+  "wands-06": {
+    "id": "wands-06",
+    "name": "Six of Wands",
+    "artist": "Pamela Colman Smith",
+    "originalPublication": 1909,
+    "license": "Public domain",
+    "attribution": "Pamela Colman Smith",
+    "credit": "Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Six_of_Wands_(Rider-Waite_Smith_tarot_deck).png",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/0/0e/Six_of_Wands_%28Rider-Waite_Smith_tarot_deck%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Six_of_Wands_%28Rider-Waite_Smith_tarot_deck%29.png/960px-Six_of_Wands_%28Rider-Waite_Smith_tarot_deck%29.png",
+    "collection": "https://commons.wikimedia.org/wiki/Category%3ARider-Waite-Smith_tarot_deck_(Geldard)",
+    "sha256": "c66fd39175ff6f6102e423d220297059abe342b8ad19fd8a013dfa5564b90e8c",
+    "variants": {
+      "classic": {
+        "thumbnails": {
+          "path": "cards/classic/thumbnails/wands-06.webp",
+          "width": 160,
+          "height": 274,
+          "bytes": 14522
+        },
+        "standard": {
+          "path": "cards/classic/standard/wands-06.webp",
+          "width": 400,
+          "height": 686,
+          "bytes": 82520
+        },
+        "detailed": {
+          "path": "cards/classic/detailed/wands-06.webp",
+          "width": 800,
+          "height": 1372,
+          "bytes": 271978
+        }
+      },
+      "noir": {
+        "thumbnails": {
+          "path": "cards/noir/thumbnails/wands-06.webp",
+          "width": 160,
+          "height": 274,
+          "bytes": 12696
+        },
+        "standard": {
+          "path": "cards/noir/standard/wands-06.webp",
+          "width": 400,
+          "height": 686,
+          "bytes": 73088
+        },
+        "detailed": {
+          "path": "cards/noir/detailed/wands-06.webp",
+          "width": 800,
+          "height": 1372,
+          "bytes": 242934
+        }
+      }
+    }
+  },
+  "wands-07": {
+    "id": "wands-07",
+    "name": "Seven of Wands",
+    "artist": "Pamela Colman Smith",
+    "originalPublication": 1909,
+    "license": "Public domain",
+    "attribution": "Pamela Colman Smith",
+    "credit": "Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Seven_of_Wands_(Rider-Waite_Smith_tarot_deck).png",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/7/7f/Seven_of_Wands_%28Rider-Waite_Smith_tarot_deck%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Seven_of_Wands_%28Rider-Waite_Smith_tarot_deck%29.png/960px-Seven_of_Wands_%28Rider-Waite_Smith_tarot_deck%29.png",
+    "collection": "https://commons.wikimedia.org/wiki/Category%3ARider-Waite-Smith_tarot_deck_(Geldard)",
+    "sha256": "25c7b542e4632b2296c080741db7f5c8660ab437bed09529a9d6f4358a248c21",
+    "variants": {
+      "classic": {
+        "thumbnails": {
+          "path": "cards/classic/thumbnails/wands-07.webp",
+          "width": 160,
+          "height": 274,
+          "bytes": 11646
+        },
+        "standard": {
+          "path": "cards/classic/standard/wands-07.webp",
+          "width": 400,
+          "height": 686,
+          "bytes": 60114
+        },
+        "detailed": {
+          "path": "cards/classic/detailed/wands-07.webp",
+          "width": 800,
+          "height": 1372,
+          "bytes": 187966
+        }
+      },
+      "noir": {
+        "thumbnails": {
+          "path": "cards/noir/thumbnails/wands-07.webp",
+          "width": 160,
+          "height": 274,
+          "bytes": 10138
+        },
+        "standard": {
+          "path": "cards/noir/standard/wands-07.webp",
+          "width": 400,
+          "height": 686,
+          "bytes": 51698
+        },
+        "detailed": {
+          "path": "cards/noir/detailed/wands-07.webp",
+          "width": 800,
+          "height": 1372,
+          "bytes": 165258
+        }
+      }
+    }
+  },
+  "wands-08": {
+    "id": "wands-08",
+    "name": "Eight of Wands",
+    "artist": "Pamela Colman Smith",
+    "originalPublication": 1909,
+    "license": "Public domain",
+    "attribution": "Pamela Colman Smith",
+    "credit": "Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Eight_of_Wands_(Rider-Waite_Smith_tarot_deck).png",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/0/0a/Eight_of_Wands_%28Rider-Waite_Smith_tarot_deck%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Eight_of_Wands_%28Rider-Waite_Smith_tarot_deck%29.png/960px-Eight_of_Wands_%28Rider-Waite_Smith_tarot_deck%29.png",
+    "collection": "https://commons.wikimedia.org/wiki/Category%3ARider-Waite-Smith_tarot_deck_(Geldard)",
+    "sha256": "9314d9f2de410f4d2118642eeae20cb5b03cbdd158e8fdeed69d1d25bb499cb1",
+    "variants": {
+      "classic": {
+        "thumbnails": {
+          "path": "cards/classic/thumbnails/wands-08.webp",
+          "width": 160,
+          "height": 274,
+          "bytes": 11424
+        },
+        "standard": {
+          "path": "cards/classic/standard/wands-08.webp",
+          "width": 400,
+          "height": 686,
+          "bytes": 60522
+        },
+        "detailed": {
+          "path": "cards/classic/detailed/wands-08.webp",
+          "width": 800,
+          "height": 1372,
+          "bytes": 185902
+        }
+      },
+      "noir": {
+        "thumbnails": {
+          "path": "cards/noir/thumbnails/wands-08.webp",
+          "width": 160,
+          "height": 274,
+          "bytes": 9820
+        },
+        "standard": {
+          "path": "cards/noir/standard/wands-08.webp",
+          "width": 400,
+          "height": 686,
+          "bytes": 50574
+        },
+        "detailed": {
+          "path": "cards/noir/detailed/wands-08.webp",
+          "width": 800,
+          "height": 1372,
+          "bytes": 157712
+        }
+      }
+    }
+  },
+  "wands-09": {
+    "id": "wands-09",
+    "name": "Nine of Wands",
+    "artist": "Pamela Colman Smith",
+    "originalPublication": 1909,
+    "license": "Public domain",
+    "attribution": "Pamela Colman Smith",
+    "credit": "Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Nine_of_Wands_(Rider-Waite_Smith_tarot_deck).png",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Nine_of_Wands_%28Rider-Waite_Smith_tarot_deck%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Nine_of_Wands_%28Rider-Waite_Smith_tarot_deck%29.png/960px-Nine_of_Wands_%28Rider-Waite_Smith_tarot_deck%29.png",
+    "collection": "https://commons.wikimedia.org/wiki/Category%3ARider-Waite-Smith_tarot_deck_(Geldard)",
+    "sha256": "0c521b546028f7a494a9475d88eb3c73b0ae1244d663ec0dbddd0e6732c3caf5",
+    "variants": {
+      "classic": {
+        "thumbnails": {
+          "path": "cards/classic/thumbnails/wands-09.webp",
+          "width": 160,
+          "height": 274,
+          "bytes": 14008
+        },
+        "standard": {
+          "path": "cards/classic/standard/wands-09.webp",
+          "width": 400,
+          "height": 686,
+          "bytes": 82882
+        },
+        "detailed": {
+          "path": "cards/classic/detailed/wands-09.webp",
+          "width": 800,
+          "height": 1372,
+          "bytes": 268448
+        }
+      },
+      "noir": {
+        "thumbnails": {
+          "path": "cards/noir/thumbnails/wands-09.webp",
+          "width": 160,
+          "height": 274,
+          "bytes": 12314
+        },
+        "standard": {
+          "path": "cards/noir/standard/wands-09.webp",
+          "width": 400,
+          "height": 686,
+          "bytes": 73032
+        },
+        "detailed": {
+          "path": "cards/noir/detailed/wands-09.webp",
+          "width": 800,
+          "height": 1372,
+          "bytes": 241672
+        }
+      }
+    }
+  },
+  "wands-10": {
+    "id": "wands-10",
+    "name": "Ten of Wands",
+    "artist": "Pamela Colman Smith",
+    "originalPublication": 1909,
+    "license": "Public domain",
+    "attribution": "Pamela Colman Smith",
+    "credit": "Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Ten_of_Wands_(Rider-Waite_Smith_tarot_deck).png",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/7/7c/Ten_of_Wands_%28Rider-Waite_Smith_tarot_deck%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Ten_of_Wands_%28Rider-Waite_Smith_tarot_deck%29.png/960px-Ten_of_Wands_%28Rider-Waite_Smith_tarot_deck%29.png",
+    "collection": "https://commons.wikimedia.org/wiki/Category%3ARider-Waite-Smith_tarot_deck_(Geldard)",
+    "sha256": "d98801a1f776cb6e537bfbe28a84cbef77e67d14d73a8ae75b5fe71052073870",
+    "variants": {
+      "classic": {
+        "thumbnails": {
+          "path": "cards/classic/thumbnails/wands-10.webp",
+          "width": 160,
+          "height": 274,
+          "bytes": 12522
+        },
+        "standard": {
+          "path": "cards/classic/standard/wands-10.webp",
+          "width": 400,
+          "height": 686,
+          "bytes": 72926
+        },
+        "detailed": {
+          "path": "cards/classic/detailed/wands-10.webp",
+          "width": 800,
+          "height": 1372,
+          "bytes": 249852
+        }
+      },
+      "noir": {
+        "thumbnails": {
+          "path": "cards/noir/thumbnails/wands-10.webp",
+          "width": 160,
+          "height": 274,
+          "bytes": 10852
+        },
+        "standard": {
+          "path": "cards/noir/standard/wands-10.webp",
+          "width": 400,
+          "height": 686,
+          "bytes": 65038
+        },
+        "detailed": {
+          "path": "cards/noir/detailed/wands-10.webp",
+          "width": 800,
+          "height": 1372,
+          "bytes": 217408
+        }
+      }
+    }
+  },
+  "wands-page": {
+    "id": "wands-page",
+    "name": "Page of Wands",
+    "artist": "Pamela Colman Smith",
+    "originalPublication": 1909,
+    "license": "Public domain",
+    "attribution": "Pamela Colman Smith",
+    "credit": "Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Page_of_Wands_(Rider-Waite_Smith_tarot_deck).png",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/3/34/Page_of_Wands_%28Rider-Waite_Smith_tarot_deck%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Page_of_Wands_%28Rider-Waite_Smith_tarot_deck%29.png/960px-Page_of_Wands_%28Rider-Waite_Smith_tarot_deck%29.png",
+    "collection": "https://commons.wikimedia.org/wiki/Category%3ARider-Waite-Smith_tarot_deck_(Geldard)",
+    "sha256": "e93c9a011bfab8c48de7f54e93c1ee306a806014d610152c5e57ad6996ad20e3",
+    "variants": {
+      "classic": {
+        "thumbnails": {
+          "path": "cards/classic/thumbnails/wands-page.webp",
+          "width": 160,
+          "height": 274,
+          "bytes": 12582
+        },
+        "standard": {
+          "path": "cards/classic/standard/wands-page.webp",
+          "width": 400,
+          "height": 686,
+          "bytes": 87476
+        },
+        "detailed": {
+          "path": "cards/classic/detailed/wands-page.webp",
+          "width": 800,
+          "height": 1372,
+          "bytes": 303382
+        }
+      },
+      "noir": {
+        "thumbnails": {
+          "path": "cards/noir/thumbnails/wands-page.webp",
+          "width": 160,
+          "height": 274,
+          "bytes": 10908
+        },
+        "standard": {
+          "path": "cards/noir/standard/wands-page.webp",
+          "width": 400,
+          "height": 686,
+          "bytes": 79080
+        },
+        "detailed": {
+          "path": "cards/noir/detailed/wands-page.webp",
+          "width": 800,
+          "height": 1372,
+          "bytes": 267548
+        }
+      }
+    }
+  },
+  "wands-knight": {
+    "id": "wands-knight",
+    "name": "Knight of Wands",
+    "artist": "Pamela Colman Smith",
+    "originalPublication": 1909,
+    "license": "Public domain",
+    "attribution": "Pamela Colman Smith",
+    "credit": "Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Knight_of_Wands_(Rider-Waite_Smith_tarot_deck).png",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/2/2a/Knight_of_Wands_%28Rider-Waite_Smith_tarot_deck%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Knight_of_Wands_%28Rider-Waite_Smith_tarot_deck%29.png/960px-Knight_of_Wands_%28Rider-Waite_Smith_tarot_deck%29.png",
+    "collection": "https://commons.wikimedia.org/wiki/Category%3ARider-Waite-Smith_tarot_deck_(Geldard)",
+    "sha256": "8ac4ef15d4c2201a198f2045eeec607bfa2524c703c7d98a1f9694d8c5dad08f",
+    "variants": {
+      "classic": {
+        "thumbnails": {
+          "path": "cards/classic/thumbnails/wands-knight.webp",
+          "width": 160,
+          "height": 274,
+          "bytes": 14894
+        },
+        "standard": {
+          "path": "cards/classic/standard/wands-knight.webp",
+          "width": 400,
+          "height": 686,
+          "bytes": 97344
+        },
+        "detailed": {
+          "path": "cards/classic/detailed/wands-knight.webp",
+          "width": 800,
+          "height": 1372,
+          "bytes": 336130
+        }
+      },
+      "noir": {
+        "thumbnails": {
+          "path": "cards/noir/thumbnails/wands-knight.webp",
+          "width": 160,
+          "height": 274,
+          "bytes": 12796
+        },
+        "standard": {
+          "path": "cards/noir/standard/wands-knight.webp",
+          "width": 400,
+          "height": 686,
+          "bytes": 86438
+        },
+        "detailed": {
+          "path": "cards/noir/detailed/wands-knight.webp",
+          "width": 800,
+          "height": 1372,
+          "bytes": 299098
+        }
+      }
+    }
+  },
+  "wands-queen": {
+    "id": "wands-queen",
+    "name": "Queen of Wands",
+    "artist": "Pamela Colman Smith",
+    "originalPublication": 1909,
+    "license": "Public domain",
+    "attribution": "Pamela Colman Smith",
+    "credit": "Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Queen_of_Wands_(Rider-Waite_Smith_tarot_deck).png",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/8/8b/Queen_of_Wands_%28Rider-Waite_Smith_tarot_deck%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Queen_of_Wands_%28Rider-Waite_Smith_tarot_deck%29.png/960px-Queen_of_Wands_%28Rider-Waite_Smith_tarot_deck%29.png",
+    "collection": "https://commons.wikimedia.org/wiki/Category%3ARider-Waite-Smith_tarot_deck_(Geldard)",
+    "sha256": "641a45bb8b7f5f7c017718a278fea5efa6a51a79c636be91d090606b6679c8cb",
+    "variants": {
+      "classic": {
+        "thumbnails": {
+          "path": "cards/classic/thumbnails/wands-queen.webp",
+          "width": 160,
+          "height": 274,
+          "bytes": 16518
+        },
+        "standard": {
+          "path": "cards/classic/standard/wands-queen.webp",
+          "width": 400,
+          "height": 686,
+          "bytes": 100390
+        },
+        "detailed": {
+          "path": "cards/classic/detailed/wands-queen.webp",
+          "width": 800,
+          "height": 1372,
+          "bytes": 322330
+        }
+      },
+      "noir": {
+        "thumbnails": {
+          "path": "cards/noir/thumbnails/wands-queen.webp",
+          "width": 160,
+          "height": 274,
+          "bytes": 14946
+        },
+        "standard": {
+          "path": "cards/noir/standard/wands-queen.webp",
+          "width": 400,
+          "height": 686,
+          "bytes": 91010
+        },
+        "detailed": {
+          "path": "cards/noir/detailed/wands-queen.webp",
+          "width": 800,
+          "height": 1372,
+          "bytes": 293452
+        }
+      }
+    }
+  },
+  "wands-king": {
+    "id": "wands-king",
+    "name": "King of Wands",
+    "artist": "Pamela Colman Smith",
+    "originalPublication": 1909,
+    "license": "Public domain",
+    "attribution": "Pamela Colman Smith",
+    "credit": "Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:King_of_Wands_(Rider-Waite_Smith_tarot_deck).png",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/e/e1/King_of_Wands_%28Rider-Waite_Smith_tarot_deck%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/King_of_Wands_%28Rider-Waite_Smith_tarot_deck%29.png/960px-King_of_Wands_%28Rider-Waite_Smith_tarot_deck%29.png",
+    "collection": "https://commons.wikimedia.org/wiki/Category%3ARider-Waite-Smith_tarot_deck_(Geldard)",
+    "sha256": "55e5390a5a645374545b18c09bd137edc6be8de92307c8e078d622c5f919ae1c",
+    "variants": {
+      "classic": {
+        "thumbnails": {
+          "path": "cards/classic/thumbnails/wands-king.webp",
+          "width": 160,
+          "height": 274,
+          "bytes": 16088
+        },
+        "standard": {
+          "path": "cards/classic/standard/wands-king.webp",
+          "width": 400,
+          "height": 686,
+          "bytes": 99088
+        },
+        "detailed": {
+          "path": "cards/classic/detailed/wands-king.webp",
+          "width": 800,
+          "height": 1372,
+          "bytes": 333178
+        }
+      },
+      "noir": {
+        "thumbnails": {
+          "path": "cards/noir/thumbnails/wands-king.webp",
+          "width": 160,
+          "height": 274,
+          "bytes": 14424
+        },
+        "standard": {
+          "path": "cards/noir/standard/wands-king.webp",
+          "width": 400,
+          "height": 686,
+          "bytes": 88148
+        },
+        "detailed": {
+          "path": "cards/noir/detailed/wands-king.webp",
+          "width": 800,
+          "height": 1372,
+          "bytes": 299382
+        }
+      }
+    }
+  },
+  "cups-ace": {
+    "id": "cups-ace",
+    "name": "Ace of Cups",
+    "artist": "Pamela Colman Smith",
+    "originalPublication": 1909,
+    "license": "Public domain",
+    "attribution": "Pamela Colman Smith",
+    "credit": "Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Ace_of_Cups_(Rider-Waite_Smith_tarot_deck).png",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/8/86/Ace_of_Cups_%28Rider-Waite_Smith_tarot_deck%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Ace_of_Cups_%28Rider-Waite_Smith_tarot_deck%29.png/960px-Ace_of_Cups_%28Rider-Waite_Smith_tarot_deck%29.png",
+    "collection": "https://commons.wikimedia.org/wiki/Category%3ARider-Waite-Smith_tarot_deck_(Geldard)",
+    "sha256": "aadbf64bda6540b7cb4674e4d2c63bdd52be8ff0735b8a8612d63f6bb16b9f27",
+    "variants": {
+      "classic": {
+        "thumbnails": {
+          "path": "cards/classic/thumbnails/cups-ace.webp",
+          "width": 160,
+          "height": 274,
+          "bytes": 13020
+        },
+        "standard": {
+          "path": "cards/classic/standard/cups-ace.webp",
+          "width": 400,
+          "height": 686,
+          "bytes": 87492
+        },
+        "detailed": {
+          "path": "cards/classic/detailed/cups-ace.webp",
+          "width": 800,
+          "height": 1372,
+          "bytes": 305264
+        }
+      },
+      "noir": {
+        "thumbnails": {
+          "path": "cards/noir/thumbnails/cups-ace.webp",
+          "width": 160,
+          "height": 274,
+          "bytes": 12250
+        },
+        "standard": {
+          "path": "cards/noir/standard/cups-ace.webp",
+          "width": 400,
+          "height": 686,
+          "bytes": 82852
+        },
+        "detailed": {
+          "path": "cards/noir/detailed/cups-ace.webp",
+          "width": 800,
+          "height": 1372,
+          "bytes": 296192
+        }
+      }
+    }
+  },
+  "cups-02": {
+    "id": "cups-02",
+    "name": "Two of Cups",
+    "artist": "Pamela Colman Smith",
+    "originalPublication": 1909,
+    "license": "Public domain",
+    "attribution": "Pamela Colman Smith",
+    "credit": "Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Two_of_Cups_(Rider-Waite_Smith_tarot_deck).png",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Two_of_Cups_%28Rider-Waite_Smith_tarot_deck%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Two_of_Cups_%28Rider-Waite_Smith_tarot_deck%29.png/960px-Two_of_Cups_%28Rider-Waite_Smith_tarot_deck%29.png",
+    "collection": "https://commons.wikimedia.org/wiki/Category%3ARider-Waite-Smith_tarot_deck_(Geldard)",
+    "sha256": "f9f010dfcd052f627322df12e3454e46fffdbc6ab21316be165cfbe0a3ac0ec8",
+    "variants": {
+      "classic": {
+        "thumbnails": {
+          "path": "cards/classic/thumbnails/cups-02.webp",
+          "width": 160,
+          "height": 274,
+          "bytes": 13268
+        },
+        "standard": {
+          "path": "cards/classic/standard/cups-02.webp",
+          "width": 400,
+          "height": 686,
+          "bytes": 85080
+        },
+        "detailed": {
+          "path": "cards/classic/detailed/cups-02.webp",
+          "width": 800,
+          "height": 1372,
+          "bytes": 286014
+        }
+      },
+      "noir": {
+        "thumbnails": {
+          "path": "cards/noir/thumbnails/cups-02.webp",
+          "width": 160,
+          "height": 274,
+          "bytes": 11784
+        },
+        "standard": {
+          "path": "cards/noir/standard/cups-02.webp",
+          "width": 400,
+          "height": 686,
+          "bytes": 76740
+        },
+        "detailed": {
+          "path": "cards/noir/detailed/cups-02.webp",
+          "width": 800,
+          "height": 1372,
+          "bytes": 258062
+        }
+      }
+    }
+  },
+  "cups-03": {
+    "id": "cups-03",
+    "name": "Three of Cups",
+    "artist": "Pamela Colman Smith",
+    "originalPublication": 1909,
+    "license": "Public domain",
+    "attribution": "Pamela Colman Smith",
+    "credit": "Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Three_of_Cups_(Rider-Waite_Smith_tarot_deck).png",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/9/9e/Three_of_Cups_%28Rider-Waite_Smith_tarot_deck%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Three_of_Cups_%28Rider-Waite_Smith_tarot_deck%29.png/960px-Three_of_Cups_%28Rider-Waite_Smith_tarot_deck%29.png",
+    "collection": "https://commons.wikimedia.org/wiki/Category%3ARider-Waite-Smith_tarot_deck_(Geldard)",
+    "sha256": "3519f35238bfcc00ba06c5739ec579c96883cd65ba10b7590111de5eebf98e38",
+    "variants": {
+      "classic": {
+        "thumbnails": {
+          "path": "cards/classic/thumbnails/cups-03.webp",
+          "width": 160,
+          "height": 274,
+          "bytes": 15394
+        },
+        "standard": {
+          "path": "cards/classic/standard/cups-03.webp",
+          "width": 400,
+          "height": 686,
+          "bytes": 89250
+        },
+        "detailed": {
+          "path": "cards/classic/detailed/cups-03.webp",
+          "width": 800,
+          "height": 1372,
+          "bytes": 282216
+        }
+      },
+      "noir": {
+        "thumbnails": {
+          "path": "cards/noir/thumbnails/cups-03.webp",
+          "width": 160,
+          "height": 274,
+          "bytes": 13526
+        },
+        "standard": {
+          "path": "cards/noir/standard/cups-03.webp",
+          "width": 400,
+          "height": 686,
+          "bytes": 77256
+        },
+        "detailed": {
+          "path": "cards/noir/detailed/cups-03.webp",
+          "width": 800,
+          "height": 1372,
+          "bytes": 238766
+        }
+      }
+    }
+  },
+  "cups-04": {
+    "id": "cups-04",
+    "name": "Four of Cups",
+    "artist": "Pamela Colman Smith",
+    "originalPublication": 1909,
+    "license": "Public domain",
+    "attribution": "Pamela Colman Smith",
+    "credit": "Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Four_of_Cups_(Rider-Waite_Smith_tarot_deck).png",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/c/cd/Four_of_Cups_%28Rider-Waite_Smith_tarot_deck%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Four_of_Cups_%28Rider-Waite_Smith_tarot_deck%29.png/960px-Four_of_Cups_%28Rider-Waite_Smith_tarot_deck%29.png",
+    "collection": "https://commons.wikimedia.org/wiki/Category%3ARider-Waite-Smith_tarot_deck_(Geldard)",
+    "sha256": "487dfc2b129daef7ad677cdad33fb17c60a0329e92058121e4f12b12920e6093",
+    "variants": {
+      "classic": {
+        "thumbnails": {
+          "path": "cards/classic/thumbnails/cups-04.webp",
+          "width": 160,
+          "height": 274,
+          "bytes": 13710
+        },
+        "standard": {
+          "path": "cards/classic/standard/cups-04.webp",
+          "width": 400,
+          "height": 686,
+          "bytes": 69112
+        },
+        "detailed": {
+          "path": "cards/classic/detailed/cups-04.webp",
+          "width": 800,
+          "height": 1372,
+          "bytes": 213014
+        }
+      },
+      "noir": {
+        "thumbnails": {
+          "path": "cards/noir/thumbnails/cups-04.webp",
+          "width": 160,
+          "height": 274,
+          "bytes": 12328
+        },
+        "standard": {
+          "path": "cards/noir/standard/cups-04.webp",
+          "width": 400,
+          "height": 686,
+          "bytes": 61684
+        },
+        "detailed": {
+          "path": "cards/noir/detailed/cups-04.webp",
+          "width": 800,
+          "height": 1372,
+          "bytes": 194432
+        }
+      }
+    }
+  },
+  "cups-05": {
+    "id": "cups-05",
+    "name": "Five of Cups",
+    "artist": "Pamela Colman Smith",
+    "originalPublication": 1909,
+    "license": "Public domain",
+    "attribution": "Pamela Colman Smith",
+    "credit": "Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Five_of_Cups_(Rider-Waite_Smith_tarot_deck).png",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/3/34/Five_of_Cups_%28Rider-Waite_Smith_tarot_deck%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Five_of_Cups_%28Rider-Waite_Smith_tarot_deck%29.png/960px-Five_of_Cups_%28Rider-Waite_Smith_tarot_deck%29.png",
+    "collection": "https://commons.wikimedia.org/wiki/Category%3ARider-Waite-Smith_tarot_deck_(Geldard)",
+    "sha256": "6b52cb39f90b7033a62c93b31d9d69f18afe0792e42ebfbab6ab0e31a74f2f20",
+    "variants": {
+      "classic": {
+        "thumbnails": {
+          "path": "cards/classic/thumbnails/cups-05.webp",
+          "width": 160,
+          "height": 274,
+          "bytes": 8574
+        },
+        "standard": {
+          "path": "cards/classic/standard/cups-05.webp",
+          "width": 400,
+          "height": 686,
+          "bytes": 48622
+        },
+        "detailed": {
+          "path": "cards/classic/detailed/cups-05.webp",
+          "width": 800,
+          "height": 1372,
+          "bytes": 171346
+        }
+      },
+      "noir": {
+        "thumbnails": {
+          "path": "cards/noir/thumbnails/cups-05.webp",
+          "width": 160,
+          "height": 274,
+          "bytes": 7666
+        },
+        "standard": {
+          "path": "cards/noir/standard/cups-05.webp",
+          "width": 400,
+          "height": 686,
+          "bytes": 44778
+        },
+        "detailed": {
+          "path": "cards/noir/detailed/cups-05.webp",
+          "width": 800,
+          "height": 1372,
+          "bytes": 159136
+        }
+      }
+    }
+  },
+  "cups-06": {
+    "id": "cups-06",
+    "name": "Six of Cups",
+    "artist": "Pamela Colman Smith",
+    "originalPublication": 1909,
+    "license": "Public domain",
+    "attribution": "Pamela Colman Smith",
+    "credit": "Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Six_of_Cups_(Rider-Waite_Smith_tarot_deck).png",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/f/f7/Six_of_Cups_%28Rider-Waite_Smith_tarot_deck%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Six_of_Cups_%28Rider-Waite_Smith_tarot_deck%29.png/960px-Six_of_Cups_%28Rider-Waite_Smith_tarot_deck%29.png",
+    "collection": "https://commons.wikimedia.org/wiki/Category%3ARider-Waite-Smith_tarot_deck_(Geldard)",
+    "sha256": "a0431678327b65b65b98274a087c33c62e7a9e4208efb7e8573d181f2c901835",
+    "variants": {
+      "classic": {
+        "thumbnails": {
+          "path": "cards/classic/thumbnails/cups-06.webp",
+          "width": 160,
+          "height": 274,
+          "bytes": 16766
+        },
+        "standard": {
+          "path": "cards/classic/standard/cups-06.webp",
+          "width": 400,
+          "height": 686,
+          "bytes": 101344
+        },
+        "detailed": {
+          "path": "cards/classic/detailed/cups-06.webp",
+          "width": 800,
+          "height": 1372,
+          "bytes": 331436
+        }
+      },
+      "noir": {
+        "thumbnails": {
+          "path": "cards/noir/thumbnails/cups-06.webp",
+          "width": 160,
+          "height": 274,
+          "bytes": 15452
+        },
+        "standard": {
+          "path": "cards/noir/standard/cups-06.webp",
+          "width": 400,
+          "height": 686,
+          "bytes": 90870
+        },
+        "detailed": {
+          "path": "cards/noir/detailed/cups-06.webp",
+          "width": 800,
+          "height": 1372,
+          "bytes": 304622
+        }
+      }
+    }
+  },
+  "cups-07": {
+    "id": "cups-07",
+    "name": "Seven of Cups",
+    "artist": "Pamela Colman Smith",
+    "originalPublication": 1909,
+    "license": "Public domain",
+    "attribution": "Pamela Colman Smith",
+    "credit": "Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Seven_of_Cups_(Rider-Waite_Smith_tarot_deck).png",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/5/5e/Seven_of_Cups_%28Rider-Waite_Smith_tarot_deck%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Seven_of_Cups_%28Rider-Waite_Smith_tarot_deck%29.png/960px-Seven_of_Cups_%28Rider-Waite_Smith_tarot_deck%29.png",
+    "collection": "https://commons.wikimedia.org/wiki/Category%3ARider-Waite-Smith_tarot_deck_(Geldard)",
+    "sha256": "a44b31409add50967b2b728cfe713a4365e767b7cc91cb31aaf99f1d7e31a87d",
+    "variants": {
+      "classic": {
+        "thumbnails": {
+          "path": "cards/classic/thumbnails/cups-07.webp",
+          "width": 160,
+          "height": 274,
+          "bytes": 15400
+        },
+        "standard": {
+          "path": "cards/classic/standard/cups-07.webp",
+          "width": 400,
+          "height": 686,
+          "bytes": 75468
+        },
+        "detailed": {
+          "path": "cards/classic/detailed/cups-07.webp",
+          "width": 800,
+          "height": 1372,
+          "bytes": 218098
+        }
+      },
+      "noir": {
+        "thumbnails": {
+          "path": "cards/noir/thumbnails/cups-07.webp",
+          "width": 160,
+          "height": 274,
+          "bytes": 13858
+        },
+        "standard": {
+          "path": "cards/noir/standard/cups-07.webp",
+          "width": 400,
+          "height": 686,
+          "bytes": 67656
+        },
+        "detailed": {
+          "path": "cards/noir/detailed/cups-07.webp",
+          "width": 800,
+          "height": 1372,
+          "bytes": 193074
+        }
+      }
+    }
+  },
+  "cups-08": {
+    "id": "cups-08",
+    "name": "Eight of Cups",
+    "artist": "Pamela Colman Smith",
+    "originalPublication": 1909,
+    "license": "Public domain",
+    "attribution": "Pamela Colman Smith",
+    "credit": "Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Eight_of_Cups_(Rider-Waite_Smith_tarot_deck).png",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Eight_of_Cups_%28Rider-Waite_Smith_tarot_deck%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Eight_of_Cups_%28Rider-Waite_Smith_tarot_deck%29.png/960px-Eight_of_Cups_%28Rider-Waite_Smith_tarot_deck%29.png",
+    "collection": "https://commons.wikimedia.org/wiki/Category%3ARider-Waite-Smith_tarot_deck_(Geldard)",
+    "sha256": "575dcb900715c76736672f706efe21efafa35dfe3dc33aad8bc612468593b854",
+    "variants": {
+      "classic": {
+        "thumbnails": {
+          "path": "cards/classic/thumbnails/cups-08.webp",
+          "width": 160,
+          "height": 274,
+          "bytes": 12136
+        },
+        "standard": {
+          "path": "cards/classic/standard/cups-08.webp",
+          "width": 400,
+          "height": 686,
+          "bytes": 77800
+        },
+        "detailed": {
+          "path": "cards/classic/detailed/cups-08.webp",
+          "width": 800,
+          "height": 1372,
+          "bytes": 246496
+        }
+      },
+      "noir": {
+        "thumbnails": {
+          "path": "cards/noir/thumbnails/cups-08.webp",
+          "width": 160,
+          "height": 274,
+          "bytes": 10972
+        },
+        "standard": {
+          "path": "cards/noir/standard/cups-08.webp",
+          "width": 400,
+          "height": 686,
+          "bytes": 72086
+        },
+        "detailed": {
+          "path": "cards/noir/detailed/cups-08.webp",
+          "width": 800,
+          "height": 1372,
+          "bytes": 225714
+        }
+      }
+    }
+  },
+  "cups-09": {
+    "id": "cups-09",
+    "name": "Nine of Cups",
+    "artist": "Pamela Colman Smith",
+    "originalPublication": 1909,
+    "license": "Public domain",
+    "attribution": "Pamela Colman Smith",
+    "credit": "Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Nine_of_Cups_(Rider-Waite_Smith_tarot_deck).png",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/8/86/Nine_of_Cups_%28Rider-Waite_Smith_tarot_deck%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Nine_of_Cups_%28Rider-Waite_Smith_tarot_deck%29.png/960px-Nine_of_Cups_%28Rider-Waite_Smith_tarot_deck%29.png",
+    "collection": "https://commons.wikimedia.org/wiki/Category%3ARider-Waite-Smith_tarot_deck_(Geldard)",
+    "sha256": "764db263bbc5f99e5ae1d56f9b37cedd4f4a164b25cadf9843b486687a3ab3b4",
+    "variants": {
+      "classic": {
+        "thumbnails": {
+          "path": "cards/classic/thumbnails/cups-09.webp",
+          "width": 160,
+          "height": 274,
+          "bytes": 16134
+        },
+        "standard": {
+          "path": "cards/classic/standard/cups-09.webp",
+          "width": 400,
+          "height": 686,
+          "bytes": 79334
+        },
+        "detailed": {
+          "path": "cards/classic/detailed/cups-09.webp",
+          "width": 800,
+          "height": 1372,
+          "bytes": 210408
+        }
+      },
+      "noir": {
+        "thumbnails": {
+          "path": "cards/noir/thumbnails/cups-09.webp",
+          "width": 160,
+          "height": 274,
+          "bytes": 14864
+        },
+        "standard": {
+          "path": "cards/noir/standard/cups-09.webp",
+          "width": 400,
+          "height": 686,
+          "bytes": 72624
+        },
+        "detailed": {
+          "path": "cards/noir/detailed/cups-09.webp",
+          "width": 800,
+          "height": 1372,
+          "bytes": 189342
+        }
+      }
+    }
+  },
+  "cups-10": {
+    "id": "cups-10",
+    "name": "Ten of Cups",
+    "artist": "Pamela Colman Smith",
+    "originalPublication": 1909,
+    "license": "Public domain",
+    "attribution": "Pamela Colman Smith",
+    "credit": "Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Ten_of_Cups_(Rider-Waite_Smith_tarot_deck).png",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/9/9c/Ten_of_Cups_%28Rider-Waite_Smith_tarot_deck%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Ten_of_Cups_%28Rider-Waite_Smith_tarot_deck%29.png/960px-Ten_of_Cups_%28Rider-Waite_Smith_tarot_deck%29.png",
+    "collection": "https://commons.wikimedia.org/wiki/Category%3ARider-Waite-Smith_tarot_deck_(Geldard)",
+    "sha256": "d3a26e44e2945ad1e93a21c6f1e16fbca6bfe1a39d685e32c8f503401cf88967",
+    "variants": {
+      "classic": {
+        "thumbnails": {
+          "path": "cards/classic/thumbnails/cups-10.webp",
+          "width": 160,
+          "height": 274,
+          "bytes": 12930
+        },
+        "standard": {
+          "path": "cards/classic/standard/cups-10.webp",
+          "width": 400,
+          "height": 686,
+          "bytes": 90372
+        },
+        "detailed": {
+          "path": "cards/classic/detailed/cups-10.webp",
+          "width": 800,
+          "height": 1372,
+          "bytes": 324574
+        }
+      },
+      "noir": {
+        "thumbnails": {
+          "path": "cards/noir/thumbnails/cups-10.webp",
+          "width": 160,
+          "height": 274,
+          "bytes": 11406
+        },
+        "standard": {
+          "path": "cards/noir/standard/cups-10.webp",
+          "width": 400,
+          "height": 686,
+          "bytes": 81520
+        },
+        "detailed": {
+          "path": "cards/noir/detailed/cups-10.webp",
+          "width": 800,
+          "height": 1372,
+          "bytes": 294722
+        }
+      }
+    }
+  },
+  "cups-page": {
+    "id": "cups-page",
+    "name": "Page of Cups",
+    "artist": "Pamela Colman Smith",
+    "originalPublication": 1909,
+    "license": "Public domain",
+    "attribution": "Pamela Colman Smith",
+    "credit": "Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Page_of_Cups_(Rider-Waite_Smith_tarot_deck).png",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/5/5e/Page_of_Cups_%28Rider-Waite_Smith_tarot_deck%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Page_of_Cups_%28Rider-Waite_Smith_tarot_deck%29.png/960px-Page_of_Cups_%28Rider-Waite_Smith_tarot_deck%29.png",
+    "collection": "https://commons.wikimedia.org/wiki/Category%3ARider-Waite-Smith_tarot_deck_(Geldard)",
+    "sha256": "92bbdc0578610be72523e6d972fa988e65e71c0dc9e9ef9c9ae8a15b25f8a826",
+    "variants": {
+      "classic": {
+        "thumbnails": {
+          "path": "cards/classic/thumbnails/cups-page.webp",
+          "width": 160,
+          "height": 274,
+          "bytes": 11664
+        },
+        "standard": {
+          "path": "cards/classic/standard/cups-page.webp",
+          "width": 400,
+          "height": 686,
+          "bytes": 91258
+        },
+        "detailed": {
+          "path": "cards/classic/detailed/cups-page.webp",
+          "width": 800,
+          "height": 1372,
+          "bytes": 347110
+        }
+      },
+      "noir": {
+        "thumbnails": {
+          "path": "cards/noir/thumbnails/cups-page.webp",
+          "width": 160,
+          "height": 274,
+          "bytes": 10438
+        },
+        "standard": {
+          "path": "cards/noir/standard/cups-page.webp",
+          "width": 400,
+          "height": 686,
+          "bytes": 83400
+        },
+        "detailed": {
+          "path": "cards/noir/detailed/cups-page.webp",
+          "width": 800,
+          "height": 1372,
+          "bytes": 318304
+        }
+      }
+    }
+  },
+  "cups-knight": {
+    "id": "cups-knight",
+    "name": "Knight of Cups",
+    "artist": "Pamela Colman Smith",
+    "originalPublication": 1909,
+    "license": "Public domain",
+    "attribution": "Pamela Colman Smith",
+    "credit": "Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Knight_of_Cups_(Rider-Waite_Smith_tarot_deck).png",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/1/16/Knight_of_Cups_%28Rider-Waite_Smith_tarot_deck%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Knight_of_Cups_%28Rider-Waite_Smith_tarot_deck%29.png/960px-Knight_of_Cups_%28Rider-Waite_Smith_tarot_deck%29.png",
+    "collection": "https://commons.wikimedia.org/wiki/Category%3ARider-Waite-Smith_tarot_deck_(Geldard)",
+    "sha256": "7d8f06c5ab8a866b71426996016fa81219bf9dae736ed0f505fcdb21d025d869",
+    "variants": {
+      "classic": {
+        "thumbnails": {
+          "path": "cards/classic/thumbnails/cups-knight.webp",
+          "width": 160,
+          "height": 274,
+          "bytes": 13440
+        },
+        "standard": {
+          "path": "cards/classic/standard/cups-knight.webp",
+          "width": 400,
+          "height": 686,
+          "bytes": 85904
+        },
+        "detailed": {
+          "path": "cards/classic/detailed/cups-knight.webp",
+          "width": 800,
+          "height": 1372,
+          "bytes": 299848
+        }
+      },
+      "noir": {
+        "thumbnails": {
+          "path": "cards/noir/thumbnails/cups-knight.webp",
+          "width": 160,
+          "height": 274,
+          "bytes": 12430
+        },
+        "standard": {
+          "path": "cards/noir/standard/cups-knight.webp",
+          "width": 400,
+          "height": 686,
+          "bytes": 80828
+        },
+        "detailed": {
+          "path": "cards/noir/detailed/cups-knight.webp",
+          "width": 800,
+          "height": 1372,
+          "bytes": 278008
+        }
+      }
+    }
+  },
+  "cups-queen": {
+    "id": "cups-queen",
+    "name": "Queen of Cups",
+    "artist": "Pamela Colman Smith",
+    "originalPublication": 1909,
+    "license": "Public domain",
+    "attribution": "Pamela Colman Smith",
+    "credit": "Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Queen_of_Cups_(Rider-Waite_Smith_tarot_deck).png",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Queen_of_Cups_%28Rider-Waite_Smith_tarot_deck%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Queen_of_Cups_%28Rider-Waite_Smith_tarot_deck%29.png/960px-Queen_of_Cups_%28Rider-Waite_Smith_tarot_deck%29.png",
+    "collection": "https://commons.wikimedia.org/wiki/Category%3ARider-Waite-Smith_tarot_deck_(Geldard)",
+    "sha256": "2d8255be78a5b7262a71235e9006c809675a429dfb7f74c3e5d8724ac42df694",
+    "variants": {
+      "classic": {
+        "thumbnails": {
+          "path": "cards/classic/thumbnails/cups-queen.webp",
+          "width": 160,
+          "height": 274,
+          "bytes": 15842
+        },
+        "standard": {
+          "path": "cards/classic/standard/cups-queen.webp",
+          "width": 400,
+          "height": 686,
+          "bytes": 82694
+        },
+        "detailed": {
+          "path": "cards/classic/detailed/cups-queen.webp",
+          "width": 800,
+          "height": 1372,
+          "bytes": 230624
+        }
+      },
+      "noir": {
+        "thumbnails": {
+          "path": "cards/noir/thumbnails/cups-queen.webp",
+          "width": 160,
+          "height": 274,
+          "bytes": 14340
+        },
+        "standard": {
+          "path": "cards/noir/standard/cups-queen.webp",
+          "width": 400,
+          "height": 686,
+          "bytes": 74926
+        },
+        "detailed": {
+          "path": "cards/noir/detailed/cups-queen.webp",
+          "width": 800,
+          "height": 1372,
+          "bytes": 205754
+        }
+      }
+    }
+  },
+  "cups-king": {
+    "id": "cups-king",
+    "name": "King of Cups",
+    "artist": "Pamela Colman Smith",
+    "originalPublication": 1909,
+    "license": "Public domain",
+    "attribution": "Pamela Colman Smith",
+    "credit": "Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:King_of_Cups_(Rider-Waite_Smith_tarot_deck).png",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/4/4e/King_of_Cups_%28Rider-Waite_Smith_tarot_deck%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/King_of_Cups_%28Rider-Waite_Smith_tarot_deck%29.png/960px-King_of_Cups_%28Rider-Waite_Smith_tarot_deck%29.png",
+    "collection": "https://commons.wikimedia.org/wiki/Category%3ARider-Waite-Smith_tarot_deck_(Geldard)",
+    "sha256": "72705957f65e787f65d86311332c9a1afddac657de224eb04edfd8d65288e969",
+    "variants": {
+      "classic": {
+        "thumbnails": {
+          "path": "cards/classic/thumbnails/cups-king.webp",
+          "width": 160,
+          "height": 274,
+          "bytes": 14074
+        },
+        "standard": {
+          "path": "cards/classic/standard/cups-king.webp",
+          "width": 400,
+          "height": 686,
+          "bytes": 88298
+        },
+        "detailed": {
+          "path": "cards/classic/detailed/cups-king.webp",
+          "width": 800,
+          "height": 1372,
+          "bytes": 294922
+        }
+      },
+      "noir": {
+        "thumbnails": {
+          "path": "cards/noir/thumbnails/cups-king.webp",
+          "width": 160,
+          "height": 274,
+          "bytes": 13154
+        },
+        "standard": {
+          "path": "cards/noir/standard/cups-king.webp",
+          "width": 400,
+          "height": 686,
+          "bytes": 83216
+        },
+        "detailed": {
+          "path": "cards/noir/detailed/cups-king.webp",
+          "width": 800,
+          "height": 1372,
+          "bytes": 277096
+        }
+      }
+    }
+  },
+  "swords-ace": {
+    "id": "swords-ace",
+    "name": "Ace of Swords",
+    "artist": "Pamela Colman Smith",
+    "originalPublication": 1909,
+    "license": "Public domain",
+    "attribution": "Pamela Colman Smith",
+    "credit": "Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:One_of_Swords_(Rider-Waite_Smith_tarot_deck).png",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/f/fd/One_of_Swords_%28Rider-Waite_Smith_tarot_deck%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/One_of_Swords_%28Rider-Waite_Smith_tarot_deck%29.png/960px-One_of_Swords_%28Rider-Waite_Smith_tarot_deck%29.png",
+    "collection": "https://commons.wikimedia.org/wiki/Category%3ARider-Waite-Smith_tarot_deck_(Geldard)",
+    "sha256": "a1abc24045c5c943c475d342bc83cce4768928d5ae9c4dd4e53b9eea73f5970b",
+    "variants": {
+      "classic": {
+        "thumbnails": {
+          "path": "cards/classic/thumbnails/swords-ace.webp",
+          "width": 160,
+          "height": 274,
+          "bytes": 11208
+        },
+        "standard": {
+          "path": "cards/classic/standard/swords-ace.webp",
+          "width": 400,
+          "height": 686,
+          "bytes": 78634
+        },
+        "detailed": {
+          "path": "cards/classic/detailed/swords-ace.webp",
+          "width": 800,
+          "height": 1372,
+          "bytes": 289286
+        }
+      },
+      "noir": {
+        "thumbnails": {
+          "path": "cards/noir/thumbnails/swords-ace.webp",
+          "width": 160,
+          "height": 274,
+          "bytes": 10862
+        },
+        "standard": {
+          "path": "cards/noir/standard/swords-ace.webp",
+          "width": 400,
+          "height": 686,
+          "bytes": 76448
+        },
+        "detailed": {
+          "path": "cards/noir/detailed/swords-ace.webp",
+          "width": 800,
+          "height": 1372,
+          "bytes": 280354
+        }
+      }
+    }
+  },
+  "swords-02": {
+    "id": "swords-02",
+    "name": "Two of Swords",
+    "artist": "Pamela Colman Smith",
+    "originalPublication": 1909,
+    "license": "Public domain",
+    "attribution": "Pamela Colman Smith",
+    "credit": "Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Two_of_Swords_(Rider-Waite_Smith_tarot_deck).png",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/7/7d/Two_of_Swords_%28Rider-Waite_Smith_tarot_deck%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Two_of_Swords_%28Rider-Waite_Smith_tarot_deck%29.png/960px-Two_of_Swords_%28Rider-Waite_Smith_tarot_deck%29.png",
+    "collection": "https://commons.wikimedia.org/wiki/Category%3ARider-Waite-Smith_tarot_deck_(Geldard)",
+    "sha256": "6b0f7b6a5c2625d0b77fd349330e2957277070b6af62e5c9807d7d9028bd40e9",
+    "variants": {
+      "classic": {
+        "thumbnails": {
+          "path": "cards/classic/thumbnails/swords-02.webp",
+          "width": 160,
+          "height": 274,
+          "bytes": 10252
+        },
+        "standard": {
+          "path": "cards/classic/standard/swords-02.webp",
+          "width": 400,
+          "height": 686,
+          "bytes": 69250
+        },
+        "detailed": {
+          "path": "cards/classic/detailed/swords-02.webp",
+          "width": 800,
+          "height": 1372,
+          "bytes": 241500
+        }
+      },
+      "noir": {
+        "thumbnails": {
+          "path": "cards/noir/thumbnails/swords-02.webp",
+          "width": 160,
+          "height": 274,
+          "bytes": 9664
+        },
+        "standard": {
+          "path": "cards/noir/standard/swords-02.webp",
+          "width": 400,
+          "height": 686,
+          "bytes": 67544
+        },
+        "detailed": {
+          "path": "cards/noir/detailed/swords-02.webp",
+          "width": 800,
+          "height": 1372,
+          "bytes": 232132
+        }
+      }
+    }
+  },
+  "swords-03": {
+    "id": "swords-03",
+    "name": "Three of Swords",
+    "artist": "Pamela Colman Smith",
+    "originalPublication": 1909,
+    "license": "Public domain",
+    "attribution": "Pamela Colman Smith",
+    "credit": "Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Three_of_Swords_(Rider-Waite_Smith_tarot_deck).png",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Three_of_Swords_%28Rider-Waite_Smith_tarot_deck%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Three_of_Swords_%28Rider-Waite_Smith_tarot_deck%29.png/960px-Three_of_Swords_%28Rider-Waite_Smith_tarot_deck%29.png",
+    "collection": "https://commons.wikimedia.org/wiki/Category%3ARider-Waite-Smith_tarot_deck_(Geldard)",
+    "sha256": "51a1e4ed834dae245d2160429dd411bf3c9871916045542778a9f51a3618586c",
+    "variants": {
+      "classic": {
+        "thumbnails": {
+          "path": "cards/classic/thumbnails/swords-03.webp",
+          "width": 160,
+          "height": 274,
+          "bytes": 10024
+        },
+        "standard": {
+          "path": "cards/classic/standard/swords-03.webp",
+          "width": 400,
+          "height": 686,
+          "bytes": 58096
+        },
+        "detailed": {
+          "path": "cards/classic/detailed/swords-03.webp",
+          "width": 800,
+          "height": 1372,
+          "bytes": 204540
+        }
+      },
+      "noir": {
+        "thumbnails": {
+          "path": "cards/noir/thumbnails/swords-03.webp",
+          "width": 160,
+          "height": 274,
+          "bytes": 9080
+        },
+        "standard": {
+          "path": "cards/noir/standard/swords-03.webp",
+          "width": 400,
+          "height": 686,
+          "bytes": 54016
+        },
+        "detailed": {
+          "path": "cards/noir/detailed/swords-03.webp",
+          "width": 800,
+          "height": 1372,
+          "bytes": 193814
+        }
+      }
+    }
+  },
+  "swords-04": {
+    "id": "swords-04",
+    "name": "Four of Swords",
+    "artist": "Pamela Colman Smith",
+    "originalPublication": 1909,
+    "license": "Public domain",
+    "attribution": "Pamela Colman Smith",
+    "credit": "Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Four_of_Swords_(Rider-Waite_Smith_tarot_deck).png",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/6/61/Four_of_Swords_%28Rider-Waite_Smith_tarot_deck%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Four_of_Swords_%28Rider-Waite_Smith_tarot_deck%29.png/960px-Four_of_Swords_%28Rider-Waite_Smith_tarot_deck%29.png",
+    "collection": "https://commons.wikimedia.org/wiki/Category%3ARider-Waite-Smith_tarot_deck_(Geldard)",
+    "sha256": "6b0bd2b741c24838df2c3991ede8433d345c7e26a62cec42bdbfe6141c6eabbe",
+    "variants": {
+      "classic": {
+        "thumbnails": {
+          "path": "cards/classic/thumbnails/swords-04.webp",
+          "width": 160,
+          "height": 274,
+          "bytes": 11896
+        },
+        "standard": {
+          "path": "cards/classic/standard/swords-04.webp",
+          "width": 400,
+          "height": 686,
+          "bytes": 75680
+        },
+        "detailed": {
+          "path": "cards/classic/detailed/swords-04.webp",
+          "width": 800,
+          "height": 1372,
+          "bytes": 247928
+        }
+      },
+      "noir": {
+        "thumbnails": {
+          "path": "cards/noir/thumbnails/swords-04.webp",
+          "width": 160,
+          "height": 274,
+          "bytes": 10934
+        },
+        "standard": {
+          "path": "cards/noir/standard/swords-04.webp",
+          "width": 400,
+          "height": 686,
+          "bytes": 71778
+        },
+        "detailed": {
+          "path": "cards/noir/detailed/swords-04.webp",
+          "width": 800,
+          "height": 1372,
+          "bytes": 228342
+        }
+      }
+    }
+  },
+  "swords-05": {
+    "id": "swords-05",
+    "name": "Five of Swords",
+    "artist": "Pamela Colman Smith",
+    "originalPublication": 1909,
+    "license": "Public domain",
+    "attribution": "Pamela Colman Smith",
+    "credit": "Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Five_of_Swords_(Rider-Waite_Smith_tarot_deck).png",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/4/42/Five_of_Swords_%28Rider-Waite_Smith_tarot_deck%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Five_of_Swords_%28Rider-Waite_Smith_tarot_deck%29.png/960px-Five_of_Swords_%28Rider-Waite_Smith_tarot_deck%29.png",
+    "collection": "https://commons.wikimedia.org/wiki/Category%3ARider-Waite-Smith_tarot_deck_(Geldard)",
+    "sha256": "a999ecd65893f214d6e42ff6f0c1771a38ed9dc2911f89564e84b3d0a03fc751",
+    "variants": {
+      "classic": {
+        "thumbnails": {
+          "path": "cards/classic/thumbnails/swords-05.webp",
+          "width": 160,
+          "height": 274,
+          "bytes": 14486
+        },
+        "standard": {
+          "path": "cards/classic/standard/swords-05.webp",
+          "width": 400,
+          "height": 686,
+          "bytes": 80210
+        },
+        "detailed": {
+          "path": "cards/classic/detailed/swords-05.webp",
+          "width": 800,
+          "height": 1372,
+          "bytes": 253786
+        }
+      },
+      "noir": {
+        "thumbnails": {
+          "path": "cards/noir/thumbnails/swords-05.webp",
+          "width": 160,
+          "height": 274,
+          "bytes": 12906
+        },
+        "standard": {
+          "path": "cards/noir/standard/swords-05.webp",
+          "width": 400,
+          "height": 686,
+          "bytes": 72676
+        },
+        "detailed": {
+          "path": "cards/noir/detailed/swords-05.webp",
+          "width": 800,
+          "height": 1372,
+          "bytes": 216150
+        }
+      }
+    }
+  },
+  "swords-06": {
+    "id": "swords-06",
+    "name": "Six of Swords",
+    "artist": "Pamela Colman Smith",
+    "originalPublication": 1909,
+    "license": "Public domain",
+    "attribution": "Pamela Colman Smith",
+    "credit": "Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Six_of_Swords_(Rider-Waite_Smith_tarot_deck).png",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Six_of_Swords_%28Rider-Waite_Smith_tarot_deck%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Six_of_Swords_%28Rider-Waite_Smith_tarot_deck%29.png/960px-Six_of_Swords_%28Rider-Waite_Smith_tarot_deck%29.png",
+    "collection": "https://commons.wikimedia.org/wiki/Category%3ARider-Waite-Smith_tarot_deck_(Geldard)",
+    "sha256": "96d610a81607d9b0c18ebf85068caa20d102d4cd0bca8f37a33c212af0ad5b9a",
+    "variants": {
+      "classic": {
+        "thumbnails": {
+          "path": "cards/classic/thumbnails/swords-06.webp",
+          "width": 160,
+          "height": 274,
+          "bytes": 12290
+        },
+        "standard": {
+          "path": "cards/classic/standard/swords-06.webp",
+          "width": 400,
+          "height": 686,
+          "bytes": 88062
+        },
+        "detailed": {
+          "path": "cards/classic/detailed/swords-06.webp",
+          "width": 800,
+          "height": 1372,
+          "bytes": 324640
+        }
+      },
+      "noir": {
+        "thumbnails": {
+          "path": "cards/noir/thumbnails/swords-06.webp",
+          "width": 160,
+          "height": 274,
+          "bytes": 10976
+        },
+        "standard": {
+          "path": "cards/noir/standard/swords-06.webp",
+          "width": 400,
+          "height": 686,
+          "bytes": 81266
+        },
+        "detailed": {
+          "path": "cards/noir/detailed/swords-06.webp",
+          "width": 800,
+          "height": 1372,
+          "bytes": 296322
+        }
+      }
+    }
+  },
+  "swords-07": {
+    "id": "swords-07",
+    "name": "Seven of Swords",
+    "artist": "Pamela Colman Smith",
+    "originalPublication": 1909,
+    "license": "Public domain",
+    "attribution": "Pamela Colman Smith",
+    "credit": "Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Seven_of_Swords_(Rider-Waite_Smith_tarot_deck).png",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/0/04/Seven_of_Swords_%28Rider-Waite_Smith_tarot_deck%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Seven_of_Swords_%28Rider-Waite_Smith_tarot_deck%29.png/960px-Seven_of_Swords_%28Rider-Waite_Smith_tarot_deck%29.png",
+    "collection": "https://commons.wikimedia.org/wiki/Category%3ARider-Waite-Smith_tarot_deck_(Geldard)",
+    "sha256": "007c6dff15d9c30bc7c4ab79af3b4048c3bed80ca23a476147664f61d254bbf7",
+    "variants": {
+      "classic": {
+        "thumbnails": {
+          "path": "cards/classic/thumbnails/swords-07.webp",
+          "width": 160,
+          "height": 274,
+          "bytes": 11940
+        },
+        "standard": {
+          "path": "cards/classic/standard/swords-07.webp",
+          "width": 400,
+          "height": 686,
+          "bytes": 67434
+        },
+        "detailed": {
+          "path": "cards/classic/detailed/swords-07.webp",
+          "width": 800,
+          "height": 1372,
+          "bytes": 224336
+        }
+      },
+      "noir": {
+        "thumbnails": {
+          "path": "cards/noir/thumbnails/swords-07.webp",
+          "width": 160,
+          "height": 274,
+          "bytes": 10490
+        },
+        "standard": {
+          "path": "cards/noir/standard/swords-07.webp",
+          "width": 400,
+          "height": 686,
+          "bytes": 59952
+        },
+        "detailed": {
+          "path": "cards/noir/detailed/swords-07.webp",
+          "width": 800,
+          "height": 1372,
+          "bytes": 197126
+        }
+      }
+    }
+  },
+  "swords-08": {
+    "id": "swords-08",
+    "name": "Eight of Swords",
+    "artist": "Pamela Colman Smith",
+    "originalPublication": 1909,
+    "license": "Public domain",
+    "attribution": "Pamela Colman Smith",
+    "credit": "Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Eight_of_Swords_(Rider-Waite_Smith_tarot_deck).png",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/b/be/Eight_of_Swords_%28Rider-Waite_Smith_tarot_deck%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Eight_of_Swords_%28Rider-Waite_Smith_tarot_deck%29.png/960px-Eight_of_Swords_%28Rider-Waite_Smith_tarot_deck%29.png",
+    "collection": "https://commons.wikimedia.org/wiki/Category%3ARider-Waite-Smith_tarot_deck_(Geldard)",
+    "sha256": "1da38423291acfc112d8e559b70201a4d70647e10dc14feadd8f74728a2e4f4e",
+    "variants": {
+      "classic": {
+        "thumbnails": {
+          "path": "cards/classic/thumbnails/swords-08.webp",
+          "width": 160,
+          "height": 274,
+          "bytes": 13268
+        },
+        "standard": {
+          "path": "cards/classic/standard/swords-08.webp",
+          "width": 400,
+          "height": 686,
+          "bytes": 84326
+        },
+        "detailed": {
+          "path": "cards/classic/detailed/swords-08.webp",
+          "width": 800,
+          "height": 1372,
+          "bytes": 275316
+        }
+      },
+      "noir": {
+        "thumbnails": {
+          "path": "cards/noir/thumbnails/swords-08.webp",
+          "width": 160,
+          "height": 274,
+          "bytes": 11954
+        },
+        "standard": {
+          "path": "cards/noir/standard/swords-08.webp",
+          "width": 400,
+          "height": 686,
+          "bytes": 77902
+        },
+        "detailed": {
+          "path": "cards/noir/detailed/swords-08.webp",
+          "width": 800,
+          "height": 1372,
+          "bytes": 255114
+        }
+      }
+    }
+  },
+  "swords-09": {
+    "id": "swords-09",
+    "name": "Nine of Swords",
+    "artist": "Pamela Colman Smith",
+    "originalPublication": 1909,
+    "license": "Public domain",
+    "attribution": "Pamela Colman Smith",
+    "credit": "Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Nine_of_Swords_(Rider-Waite_Smith_tarot_deck).png",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/1/1f/Nine_of_Swords_%28Rider-Waite_Smith_tarot_deck%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Nine_of_Swords_%28Rider-Waite_Smith_tarot_deck%29.png/960px-Nine_of_Swords_%28Rider-Waite_Smith_tarot_deck%29.png",
+    "collection": "https://commons.wikimedia.org/wiki/Category%3ARider-Waite-Smith_tarot_deck_(Geldard)",
+    "sha256": "9d8ff1431e358d969a42dbf524d3f5411bacc392d070ba3696b0637834f95379",
+    "variants": {
+      "classic": {
+        "thumbnails": {
+          "path": "cards/classic/thumbnails/swords-09.webp",
+          "width": 160,
+          "height": 274,
+          "bytes": 12926
+        },
+        "standard": {
+          "path": "cards/classic/standard/swords-09.webp",
+          "width": 400,
+          "height": 686,
+          "bytes": 70366
+        },
+        "detailed": {
+          "path": "cards/classic/detailed/swords-09.webp",
+          "width": 800,
+          "height": 1372,
+          "bytes": 219026
+        }
+      },
+      "noir": {
+        "thumbnails": {
+          "path": "cards/noir/thumbnails/swords-09.webp",
+          "width": 160,
+          "height": 274,
+          "bytes": 11478
+        },
+        "standard": {
+          "path": "cards/noir/standard/swords-09.webp",
+          "width": 400,
+          "height": 686,
+          "bytes": 65812
+        },
+        "detailed": {
+          "path": "cards/noir/detailed/swords-09.webp",
+          "width": 800,
+          "height": 1372,
+          "bytes": 201018
+        }
+      }
+    }
+  },
+  "swords-10": {
+    "id": "swords-10",
+    "name": "Ten of Swords",
+    "artist": "Pamela Colman Smith",
+    "originalPublication": 1909,
+    "license": "Public domain",
+    "attribution": "Pamela Colman Smith",
+    "credit": "Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Ten_of_Swords_(Rider-Waite_Smith_tarot_deck).png",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/6/62/Ten_of_Swords_%28Rider-Waite_Smith_tarot_deck%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Ten_of_Swords_%28Rider-Waite_Smith_tarot_deck%29.png/960px-Ten_of_Swords_%28Rider-Waite_Smith_tarot_deck%29.png",
+    "collection": "https://commons.wikimedia.org/wiki/Category%3ARider-Waite-Smith_tarot_deck_(Geldard)",
+    "sha256": "dfa30d8e46b4568d8cff28e11ca94f55f530bc9404ded0c5a49302e3fab1fce1",
+    "variants": {
+      "classic": {
+        "thumbnails": {
+          "path": "cards/classic/thumbnails/swords-10.webp",
+          "width": 160,
+          "height": 274,
+          "bytes": 12990
+        },
+        "standard": {
+          "path": "cards/classic/standard/swords-10.webp",
+          "width": 400,
+          "height": 686,
+          "bytes": 65570
+        },
+        "detailed": {
+          "path": "cards/classic/detailed/swords-10.webp",
+          "width": 800,
+          "height": 1372,
+          "bytes": 187612
+        }
+      },
+      "noir": {
+        "thumbnails": {
+          "path": "cards/noir/thumbnails/swords-10.webp",
+          "width": 160,
+          "height": 274,
+          "bytes": 11550
+        },
+        "standard": {
+          "path": "cards/noir/standard/swords-10.webp",
+          "width": 400,
+          "height": 686,
+          "bytes": 59916
+        },
+        "detailed": {
+          "path": "cards/noir/detailed/swords-10.webp",
+          "width": 800,
+          "height": 1372,
+          "bytes": 167746
+        }
+      }
+    }
+  },
+  "swords-page": {
+    "id": "swords-page",
+    "name": "Page of Swords",
+    "artist": "Pamela Colman Smith",
+    "originalPublication": 1909,
+    "license": "Public domain",
+    "attribution": "Pamela Colman Smith",
+    "credit": "Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Page_of_Swords_(Rider-Waite_Smith_tarot_deck).png",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/e/ef/Page_of_Swords_%28Rider-Waite_Smith_tarot_deck%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Page_of_Swords_%28Rider-Waite_Smith_tarot_deck%29.png/960px-Page_of_Swords_%28Rider-Waite_Smith_tarot_deck%29.png",
+    "collection": "https://commons.wikimedia.org/wiki/Category%3ARider-Waite-Smith_tarot_deck_(Geldard)",
+    "sha256": "3c235baab5ca5639827134668129d2aeea949b5450b1543d6d8557ec003d00b7",
+    "variants": {
+      "classic": {
+        "thumbnails": {
+          "path": "cards/classic/thumbnails/swords-page.webp",
+          "width": 160,
+          "height": 274,
+          "bytes": 13674
+        },
+        "standard": {
+          "path": "cards/classic/standard/swords-page.webp",
+          "width": 400,
+          "height": 686,
+          "bytes": 76872
+        },
+        "detailed": {
+          "path": "cards/classic/detailed/swords-page.webp",
+          "width": 800,
+          "height": 1372,
+          "bytes": 264034
+        }
+      },
+      "noir": {
+        "thumbnails": {
+          "path": "cards/noir/thumbnails/swords-page.webp",
+          "width": 160,
+          "height": 274,
+          "bytes": 12240
+        },
+        "standard": {
+          "path": "cards/noir/standard/swords-page.webp",
+          "width": 400,
+          "height": 686,
+          "bytes": 71386
+        },
+        "detailed": {
+          "path": "cards/noir/detailed/swords-page.webp",
+          "width": 800,
+          "height": 1372,
+          "bytes": 247720
+        }
+      }
+    }
+  },
+  "swords-knight": {
+    "id": "swords-knight",
+    "name": "Knight of Swords",
+    "artist": "Pamela Colman Smith",
+    "originalPublication": 1909,
+    "license": "Public domain",
+    "attribution": "Pamela Colman Smith",
+    "credit": "Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Knight_of_Swords_(Rider-Waite_Smith_tarot_deck).png",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/f/f1/Knight_of_Swords_%28Rider-Waite_Smith_tarot_deck%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Knight_of_Swords_%28Rider-Waite_Smith_tarot_deck%29.png/960px-Knight_of_Swords_%28Rider-Waite_Smith_tarot_deck%29.png",
+    "collection": "https://commons.wikimedia.org/wiki/Category%3ARider-Waite-Smith_tarot_deck_(Geldard)",
+    "sha256": "5b27ce62240a7200c0f5900763a7ed14c96ebfd71da652fed5fe019d5a494a91",
+    "variants": {
+      "classic": {
+        "thumbnails": {
+          "path": "cards/classic/thumbnails/swords-knight.webp",
+          "width": 160,
+          "height": 274,
+          "bytes": 15720
+        },
+        "standard": {
+          "path": "cards/classic/standard/swords-knight.webp",
+          "width": 400,
+          "height": 686,
+          "bytes": 81310
+        },
+        "detailed": {
+          "path": "cards/classic/detailed/swords-knight.webp",
+          "width": 800,
+          "height": 1372,
+          "bytes": 254962
+        }
+      },
+      "noir": {
+        "thumbnails": {
+          "path": "cards/noir/thumbnails/swords-knight.webp",
+          "width": 160,
+          "height": 274,
+          "bytes": 14462
+        },
+        "standard": {
+          "path": "cards/noir/standard/swords-knight.webp",
+          "width": 400,
+          "height": 686,
+          "bytes": 75168
+        },
+        "detailed": {
+          "path": "cards/noir/detailed/swords-knight.webp",
+          "width": 800,
+          "height": 1372,
+          "bytes": 239218
+        }
+      }
+    }
+  },
+  "swords-queen": {
+    "id": "swords-queen",
+    "name": "Queen of Swords",
+    "artist": "Pamela Colman Smith",
+    "originalPublication": 1909,
+    "license": "Public domain",
+    "attribution": "Pamela Colman Smith",
+    "credit": "Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Queen_of_Swords_(Rider-Waite_Smith_tarot_deck).png",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/b/b1/Queen_of_Swords_%28Rider-Waite_Smith_tarot_deck%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Queen_of_Swords_%28Rider-Waite_Smith_tarot_deck%29.png/960px-Queen_of_Swords_%28Rider-Waite_Smith_tarot_deck%29.png",
+    "collection": "https://commons.wikimedia.org/wiki/Category%3ARider-Waite-Smith_tarot_deck_(Geldard)",
+    "sha256": "3d9ddfff92a6f34cd0bdce9de9dfdde999f61356ba2e39b25fd949d3e00af8f2",
+    "variants": {
+      "classic": {
+        "thumbnails": {
+          "path": "cards/classic/thumbnails/swords-queen.webp",
+          "width": 160,
+          "height": 274,
+          "bytes": 13460
+        },
+        "standard": {
+          "path": "cards/classic/standard/swords-queen.webp",
+          "width": 400,
+          "height": 686,
+          "bytes": 71630
+        },
+        "detailed": {
+          "path": "cards/classic/detailed/swords-queen.webp",
+          "width": 800,
+          "height": 1372,
+          "bytes": 230888
+        }
+      },
+      "noir": {
+        "thumbnails": {
+          "path": "cards/noir/thumbnails/swords-queen.webp",
+          "width": 160,
+          "height": 274,
+          "bytes": 12542
+        },
+        "standard": {
+          "path": "cards/noir/standard/swords-queen.webp",
+          "width": 400,
+          "height": 686,
+          "bytes": 67724
+        },
+        "detailed": {
+          "path": "cards/noir/detailed/swords-queen.webp",
+          "width": 800,
+          "height": 1372,
+          "bytes": 216338
+        }
+      }
+    }
+  },
+  "swords-king": {
+    "id": "swords-king",
+    "name": "King of Swords",
+    "artist": "Pamela Colman Smith",
+    "originalPublication": 1909,
+    "license": "Public domain",
+    "attribution": "Pamela Colman Smith",
+    "credit": "Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:King_of_Swords_(Rider-Waite_Smith_tarot_deck).png",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/8/85/King_of_Swords_%28Rider-Waite_Smith_tarot_deck%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/King_of_Swords_%28Rider-Waite_Smith_tarot_deck%29.png/960px-King_of_Swords_%28Rider-Waite_Smith_tarot_deck%29.png",
+    "collection": "https://commons.wikimedia.org/wiki/Category%3ARider-Waite-Smith_tarot_deck_(Geldard)",
+    "sha256": "eecbeb2237e03bb16219d163dc806885430aeda5dd36041c9b22b41c2ba9ceeb",
+    "variants": {
+      "classic": {
+        "thumbnails": {
+          "path": "cards/classic/thumbnails/swords-king.webp",
+          "width": 160,
+          "height": 274,
+          "bytes": 14642
+        },
+        "standard": {
+          "path": "cards/classic/standard/swords-king.webp",
+          "width": 400,
+          "height": 686,
+          "bytes": 86302
+        },
+        "detailed": {
+          "path": "cards/classic/detailed/swords-king.webp",
+          "width": 800,
+          "height": 1372,
+          "bytes": 285112
+        }
+      },
+      "noir": {
+        "thumbnails": {
+          "path": "cards/noir/thumbnails/swords-king.webp",
+          "width": 160,
+          "height": 274,
+          "bytes": 13358
+        },
+        "standard": {
+          "path": "cards/noir/standard/swords-king.webp",
+          "width": 400,
+          "height": 686,
+          "bytes": 79808
+        },
+        "detailed": {
+          "path": "cards/noir/detailed/swords-king.webp",
+          "width": 800,
+          "height": 1372,
+          "bytes": 263222
+        }
+      }
+    }
+  },
+  "pentacles-ace": {
+    "id": "pentacles-ace",
+    "name": "Ace of Pentacles",
+    "artist": "Pamela Colman Smith",
+    "originalPublication": 1909,
+    "license": "Public domain",
+    "attribution": "Pamela Colman Smith",
+    "credit": "Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:One_of_Pentacles_(Rider-Waite_Smith_tarot_deck).png",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/5/54/One_of_Pentacles_%28Rider-Waite_Smith_tarot_deck%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/One_of_Pentacles_%28Rider-Waite_Smith_tarot_deck%29.png/960px-One_of_Pentacles_%28Rider-Waite_Smith_tarot_deck%29.png",
+    "collection": "https://commons.wikimedia.org/wiki/Category%3ARider-Waite-Smith_tarot_deck_(Geldard)",
+    "sha256": "eb94bd07f49ce50bb760968b080a35c85ee1ed8ab2dc0098b3f5c75cbcc793e1",
+    "variants": {
+      "classic": {
+        "thumbnails": {
+          "path": "cards/classic/thumbnails/pentacles-ace.webp",
+          "width": 160,
+          "height": 274,
+          "bytes": 12202
+        },
+        "standard": {
+          "path": "cards/classic/standard/pentacles-ace.webp",
+          "width": 400,
+          "height": 686,
+          "bytes": 82514
+        },
+        "detailed": {
+          "path": "cards/classic/detailed/pentacles-ace.webp",
+          "width": 800,
+          "height": 1372,
+          "bytes": 291074
+        }
+      },
+      "noir": {
+        "thumbnails": {
+          "path": "cards/noir/thumbnails/pentacles-ace.webp",
+          "width": 160,
+          "height": 274,
+          "bytes": 11542
+        },
+        "standard": {
+          "path": "cards/noir/standard/pentacles-ace.webp",
+          "width": 400,
+          "height": 686,
+          "bytes": 79254
+        },
+        "detailed": {
+          "path": "cards/noir/detailed/pentacles-ace.webp",
+          "width": 800,
+          "height": 1372,
+          "bytes": 276732
+        }
+      }
+    }
+  },
+  "pentacles-02": {
+    "id": "pentacles-02",
+    "name": "Two of Pentacles",
+    "artist": "Pamela Colman Smith",
+    "originalPublication": 1909,
+    "license": "Public domain",
+    "attribution": "Pamela Colman Smith",
+    "credit": "Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Two_of_Pentacles_(Rider-Waite_Smith_tarot_deck).png",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/1/14/Two_of_Pentacles_%28Rider-Waite_Smith_tarot_deck%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Two_of_Pentacles_%28Rider-Waite_Smith_tarot_deck%29.png/960px-Two_of_Pentacles_%28Rider-Waite_Smith_tarot_deck%29.png",
+    "collection": "https://commons.wikimedia.org/wiki/Category%3ARider-Waite-Smith_tarot_deck_(Geldard)",
+    "sha256": "1beb0619d45bfd9fe94a6c11807091396d1f0cf2cc283cac62f73278b589fd81",
+    "variants": {
+      "classic": {
+        "thumbnails": {
+          "path": "cards/classic/thumbnails/pentacles-02.webp",
+          "width": 160,
+          "height": 274,
+          "bytes": 10638
+        },
+        "standard": {
+          "path": "cards/classic/standard/pentacles-02.webp",
+          "width": 400,
+          "height": 686,
+          "bytes": 79692
+        },
+        "detailed": {
+          "path": "cards/classic/detailed/pentacles-02.webp",
+          "width": 800,
+          "height": 1372,
+          "bytes": 297558
+        }
+      },
+      "noir": {
+        "thumbnails": {
+          "path": "cards/noir/thumbnails/pentacles-02.webp",
+          "width": 160,
+          "height": 274,
+          "bytes": 9228
+        },
+        "standard": {
+          "path": "cards/noir/standard/pentacles-02.webp",
+          "width": 400,
+          "height": 686,
+          "bytes": 74584
+        },
+        "detailed": {
+          "path": "cards/noir/detailed/pentacles-02.webp",
+          "width": 800,
+          "height": 1372,
+          "bytes": 272560
+        }
+      }
+    }
+  },
+  "pentacles-03": {
+    "id": "pentacles-03",
+    "name": "Three of Pentacles",
+    "artist": "Pamela Colman Smith",
+    "originalPublication": 1909,
+    "license": "Public domain",
+    "attribution": "Pamela Colman Smith",
+    "credit": "Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Three_of_Pentacles_(Rider-Waite_Smith_tarot_deck).png",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Three_of_Pentacles_%28Rider-Waite_Smith_tarot_deck%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Three_of_Pentacles_%28Rider-Waite_Smith_tarot_deck%29.png/960px-Three_of_Pentacles_%28Rider-Waite_Smith_tarot_deck%29.png",
+    "collection": "https://commons.wikimedia.org/wiki/Category%3ARider-Waite-Smith_tarot_deck_(Geldard)",
+    "sha256": "0505562d43c6afe033a9f847cd5cea1a71abbfb82865a1fa1660b6e85ea76433",
+    "variants": {
+      "classic": {
+        "thumbnails": {
+          "path": "cards/classic/thumbnails/pentacles-03.webp",
+          "width": 160,
+          "height": 274,
+          "bytes": 17376
+        },
+        "standard": {
+          "path": "cards/classic/standard/pentacles-03.webp",
+          "width": 400,
+          "height": 686,
+          "bytes": 88800
+        },
+        "detailed": {
+          "path": "cards/classic/detailed/pentacles-03.webp",
+          "width": 800,
+          "height": 1372,
+          "bytes": 272710
+        }
+      },
+      "noir": {
+        "thumbnails": {
+          "path": "cards/noir/thumbnails/pentacles-03.webp",
+          "width": 160,
+          "height": 274,
+          "bytes": 15950
+        },
+        "standard": {
+          "path": "cards/noir/standard/pentacles-03.webp",
+          "width": 400,
+          "height": 686,
+          "bytes": 83654
+        },
+        "detailed": {
+          "path": "cards/noir/detailed/pentacles-03.webp",
+          "width": 800,
+          "height": 1372,
+          "bytes": 254258
+        }
+      }
+    }
+  },
+  "pentacles-04": {
+    "id": "pentacles-04",
+    "name": "Four of Pentacles",
+    "artist": "Pamela Colman Smith",
+    "originalPublication": 1909,
+    "license": "Public domain",
+    "attribution": "Pamela Colman Smith",
+    "credit": "Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Four_of_Pentacles_(Rider-Waite_Smith_tarot_deck).png",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/c/c9/Four_of_Pentacles_%28Rider-Waite_Smith_tarot_deck%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Four_of_Pentacles_%28Rider-Waite_Smith_tarot_deck%29.png/960px-Four_of_Pentacles_%28Rider-Waite_Smith_tarot_deck%29.png",
+    "collection": "https://commons.wikimedia.org/wiki/Category%3ARider-Waite-Smith_tarot_deck_(Geldard)",
+    "sha256": "50d23400b9871d97b81b459299c222cb20c6dc208fc01d6c024cb0c7c6b2db77",
+    "variants": {
+      "classic": {
+        "thumbnails": {
+          "path": "cards/classic/thumbnails/pentacles-04.webp",
+          "width": 160,
+          "height": 274,
+          "bytes": 8926
+        },
+        "standard": {
+          "path": "cards/classic/standard/pentacles-04.webp",
+          "width": 400,
+          "height": 686,
+          "bytes": 71566
+        },
+        "detailed": {
+          "path": "cards/classic/detailed/pentacles-04.webp",
+          "width": 800,
+          "height": 1372,
+          "bytes": 271738
+        }
+      },
+      "noir": {
+        "thumbnails": {
+          "path": "cards/noir/thumbnails/pentacles-04.webp",
+          "width": 160,
+          "height": 274,
+          "bytes": 7964
+        },
+        "standard": {
+          "path": "cards/noir/standard/pentacles-04.webp",
+          "width": 400,
+          "height": 686,
+          "bytes": 67464
+        },
+        "detailed": {
+          "path": "cards/noir/detailed/pentacles-04.webp",
+          "width": 800,
+          "height": 1372,
+          "bytes": 257286
+        }
+      }
+    }
+  },
+  "pentacles-05": {
+    "id": "pentacles-05",
+    "name": "Five of Pentacles",
+    "artist": "Pamela Colman Smith",
+    "originalPublication": 1909,
+    "license": "Public domain",
+    "attribution": "Pamela Colman Smith",
+    "credit": "Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Five_of_Pentacles_(Rider-Waite_Smith_tarot_deck).png",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/e/e7/Five_of_Pentacles_%28Rider-Waite_Smith_tarot_deck%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Five_of_Pentacles_%28Rider-Waite_Smith_tarot_deck%29.png/960px-Five_of_Pentacles_%28Rider-Waite_Smith_tarot_deck%29.png",
+    "collection": "https://commons.wikimedia.org/wiki/Category%3ARider-Waite-Smith_tarot_deck_(Geldard)",
+    "sha256": "e229ad2bd7fa16c61704b21accc60a0a2b08ab7b512a405fae27897ad44aac7c",
+    "variants": {
+      "classic": {
+        "thumbnails": {
+          "path": "cards/classic/thumbnails/pentacles-05.webp",
+          "width": 160,
+          "height": 274,
+          "bytes": 19330
+        },
+        "standard": {
+          "path": "cards/classic/standard/pentacles-05.webp",
+          "width": 400,
+          "height": 686,
+          "bytes": 95434
+        },
+        "detailed": {
+          "path": "cards/classic/detailed/pentacles-05.webp",
+          "width": 800,
+          "height": 1372,
+          "bytes": 266498
+        }
+      },
+      "noir": {
+        "thumbnails": {
+          "path": "cards/noir/thumbnails/pentacles-05.webp",
+          "width": 160,
+          "height": 274,
+          "bytes": 17788
+        },
+        "standard": {
+          "path": "cards/noir/standard/pentacles-05.webp",
+          "width": 400,
+          "height": 686,
+          "bytes": 88248
+        },
+        "detailed": {
+          "path": "cards/noir/detailed/pentacles-05.webp",
+          "width": 800,
+          "height": 1372,
+          "bytes": 250034
+        }
+      }
+    }
+  },
+  "pentacles-06": {
+    "id": "pentacles-06",
+    "name": "Six of Pentacles",
+    "artist": "Pamela Colman Smith",
+    "originalPublication": 1909,
+    "license": "Public domain",
+    "attribution": "Pamela Colman Smith",
+    "credit": "Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Six_of_Pentacles_(Rider-Waite_Smith_tarot_deck).png",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/c/cf/Six_of_Pentacles_%28Rider-Waite_Smith_tarot_deck%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Six_of_Pentacles_%28Rider-Waite_Smith_tarot_deck%29.png/960px-Six_of_Pentacles_%28Rider-Waite_Smith_tarot_deck%29.png",
+    "collection": "https://commons.wikimedia.org/wiki/Category%3ARider-Waite-Smith_tarot_deck_(Geldard)",
+    "sha256": "f6a2ce26100be2a08319a01f674dc1e9741faf4fc2c5f56b092d1aebab77bb4a",
+    "variants": {
+      "classic": {
+        "thumbnails": {
+          "path": "cards/classic/thumbnails/pentacles-06.webp",
+          "width": 160,
+          "height": 274,
+          "bytes": 12736
+        },
+        "standard": {
+          "path": "cards/classic/standard/pentacles-06.webp",
+          "width": 400,
+          "height": 686,
+          "bytes": 83566
+        },
+        "detailed": {
+          "path": "cards/classic/detailed/pentacles-06.webp",
+          "width": 800,
+          "height": 1372,
+          "bytes": 295662
+        }
+      },
+      "noir": {
+        "thumbnails": {
+          "path": "cards/noir/thumbnails/pentacles-06.webp",
+          "width": 160,
+          "height": 274,
+          "bytes": 11384
+        },
+        "standard": {
+          "path": "cards/noir/standard/pentacles-06.webp",
+          "width": 400,
+          "height": 686,
+          "bytes": 75424
+        },
+        "detailed": {
+          "path": "cards/noir/detailed/pentacles-06.webp",
+          "width": 800,
+          "height": 1372,
+          "bytes": 271012
+        }
+      }
+    }
+  },
+  "pentacles-07": {
+    "id": "pentacles-07",
+    "name": "Seven of Pentacles",
+    "artist": "Pamela Colman Smith",
+    "originalPublication": 1909,
+    "license": "Public domain",
+    "attribution": "Pamela Colman Smith",
+    "credit": "Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Seven_of_Pentacles_(Rider-Waite_Smith_tarot_deck).png",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/1/10/Seven_of_Pentacles_%28Rider-Waite_Smith_tarot_deck%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Seven_of_Pentacles_%28Rider-Waite_Smith_tarot_deck%29.png/960px-Seven_of_Pentacles_%28Rider-Waite_Smith_tarot_deck%29.png",
+    "collection": "https://commons.wikimedia.org/wiki/Category%3ARider-Waite-Smith_tarot_deck_(Geldard)",
+    "sha256": "52006178af09fab03b0e0b572a77427ff71e80067c22117d424848d8d3dc21e0",
+    "variants": {
+      "classic": {
+        "thumbnails": {
+          "path": "cards/classic/thumbnails/pentacles-07.webp",
+          "width": 160,
+          "height": 274,
+          "bytes": 14252
+        },
+        "standard": {
+          "path": "cards/classic/standard/pentacles-07.webp",
+          "width": 400,
+          "height": 686,
+          "bytes": 93320
+        },
+        "detailed": {
+          "path": "cards/classic/detailed/pentacles-07.webp",
+          "width": 800,
+          "height": 1372,
+          "bytes": 323490
+        }
+      },
+      "noir": {
+        "thumbnails": {
+          "path": "cards/noir/thumbnails/pentacles-07.webp",
+          "width": 160,
+          "height": 274,
+          "bytes": 12716
+        },
+        "standard": {
+          "path": "cards/noir/standard/pentacles-07.webp",
+          "width": 400,
+          "height": 686,
+          "bytes": 84194
+        },
+        "detailed": {
+          "path": "cards/noir/detailed/pentacles-07.webp",
+          "width": 800,
+          "height": 1372,
+          "bytes": 295040
+        }
+      }
+    }
+  },
+  "pentacles-08": {
+    "id": "pentacles-08",
+    "name": "Eight of Pentacles",
+    "artist": "Pamela Colman Smith",
+    "originalPublication": 1909,
+    "license": "Public domain",
+    "attribution": "Pamela Colman Smith",
+    "credit": "Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Eight_of_Pentacles_(Rider-Waite_Smith_tarot_deck).png",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/4/45/Eight_of_Pentacles_%28Rider-Waite_Smith_tarot_deck%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Eight_of_Pentacles_%28Rider-Waite_Smith_tarot_deck%29.png/960px-Eight_of_Pentacles_%28Rider-Waite_Smith_tarot_deck%29.png",
+    "collection": "https://commons.wikimedia.org/wiki/Category%3ARider-Waite-Smith_tarot_deck_(Geldard)",
+    "sha256": "ea49a2f55f1db6793d6e9e1f67fa1ab86aa3699664fd5d1e1e7148af37b10243",
+    "variants": {
+      "classic": {
+        "thumbnails": {
+          "path": "cards/classic/thumbnails/pentacles-08.webp",
+          "width": 160,
+          "height": 274,
+          "bytes": 11368
+        },
+        "standard": {
+          "path": "cards/classic/standard/pentacles-08.webp",
+          "width": 400,
+          "height": 686,
+          "bytes": 80480
+        },
+        "detailed": {
+          "path": "cards/classic/detailed/pentacles-08.webp",
+          "width": 800,
+          "height": 1372,
+          "bytes": 284900
+        }
+      },
+      "noir": {
+        "thumbnails": {
+          "path": "cards/noir/thumbnails/pentacles-08.webp",
+          "width": 160,
+          "height": 274,
+          "bytes": 10218
+        },
+        "standard": {
+          "path": "cards/noir/standard/pentacles-08.webp",
+          "width": 400,
+          "height": 686,
+          "bytes": 72984
+        },
+        "detailed": {
+          "path": "cards/noir/detailed/pentacles-08.webp",
+          "width": 800,
+          "height": 1372,
+          "bytes": 261406
+        }
+      }
+    }
+  },
+  "pentacles-09": {
+    "id": "pentacles-09",
+    "name": "Nine of Pentacles",
+    "artist": "Pamela Colman Smith",
+    "originalPublication": 1909,
+    "license": "Public domain",
+    "attribution": "Pamela Colman Smith",
+    "credit": "Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Nine_of_Pentacles_(Rider-Waite_Smith_tarot_deck).png",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/5/55/Nine_of_Pentacles_%28Rider-Waite_Smith_tarot_deck%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Nine_of_Pentacles_%28Rider-Waite_Smith_tarot_deck%29.png/960px-Nine_of_Pentacles_%28Rider-Waite_Smith_tarot_deck%29.png",
+    "collection": "https://commons.wikimedia.org/wiki/Category%3ARider-Waite-Smith_tarot_deck_(Geldard)",
+    "sha256": "5105531aad210a9c8c048d903d0b489cc0bab5893710c8c76701db61cc2c3f6f",
+    "variants": {
+      "classic": {
+        "thumbnails": {
+          "path": "cards/classic/thumbnails/pentacles-09.webp",
+          "width": 160,
+          "height": 274,
+          "bytes": 16650
+        },
+        "standard": {
+          "path": "cards/classic/standard/pentacles-09.webp",
+          "width": 400,
+          "height": 686,
+          "bytes": 80870
+        },
+        "detailed": {
+          "path": "cards/classic/detailed/pentacles-09.webp",
+          "width": 800,
+          "height": 1372,
+          "bytes": 236676
+        }
+      },
+      "noir": {
+        "thumbnails": {
+          "path": "cards/noir/thumbnails/pentacles-09.webp",
+          "width": 160,
+          "height": 274,
+          "bytes": 14514
+        },
+        "standard": {
+          "path": "cards/noir/standard/pentacles-09.webp",
+          "width": 400,
+          "height": 686,
+          "bytes": 69268
+        },
+        "detailed": {
+          "path": "cards/noir/detailed/pentacles-09.webp",
+          "width": 800,
+          "height": 1372,
+          "bytes": 199966
+        }
+      }
+    }
+  },
+  "pentacles-10": {
+    "id": "pentacles-10",
+    "name": "Ten of Pentacles",
+    "artist": "Pamela Colman Smith",
+    "originalPublication": 1909,
+    "license": "Public domain",
+    "attribution": "Pamela Colman Smith",
+    "credit": "Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Ten_of_Pentacles_(Rider-Waite_Smith_tarot_deck).png",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/f/f3/Ten_of_Pentacles_%28Rider-Waite_Smith_tarot_deck%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Ten_of_Pentacles_%28Rider-Waite_Smith_tarot_deck%29.png/960px-Ten_of_Pentacles_%28Rider-Waite_Smith_tarot_deck%29.png",
+    "collection": "https://commons.wikimedia.org/wiki/Category%3ARider-Waite-Smith_tarot_deck_(Geldard)",
+    "sha256": "9e8a615c8f463e6b3731087095197df439c5559550b43fb7d99f2aef3367cc36",
+    "variants": {
+      "classic": {
+        "thumbnails": {
+          "path": "cards/classic/thumbnails/pentacles-10.webp",
+          "width": 160,
+          "height": 274,
+          "bytes": 19158
+        },
+        "standard": {
+          "path": "cards/classic/standard/pentacles-10.webp",
+          "width": 400,
+          "height": 686,
+          "bytes": 99762
+        },
+        "detailed": {
+          "path": "cards/classic/detailed/pentacles-10.webp",
+          "width": 800,
+          "height": 1372,
+          "bytes": 280262
+        }
+      },
+      "noir": {
+        "thumbnails": {
+          "path": "cards/noir/thumbnails/pentacles-10.webp",
+          "width": 160,
+          "height": 274,
+          "bytes": 16836
+        },
+        "standard": {
+          "path": "cards/noir/standard/pentacles-10.webp",
+          "width": 400,
+          "height": 686,
+          "bytes": 87928
+        },
+        "detailed": {
+          "path": "cards/noir/detailed/pentacles-10.webp",
+          "width": 800,
+          "height": 1372,
+          "bytes": 245560
+        }
+      }
+    }
+  },
+  "pentacles-page": {
+    "id": "pentacles-page",
+    "name": "Page of Pentacles",
+    "artist": "Pamela Colman Smith",
+    "originalPublication": 1909,
+    "license": "Public domain",
+    "attribution": "Pamela Colman Smith",
+    "credit": "Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Page_of_Pentacles_(Rider-Waite_Smith_tarot_deck).png",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/8/86/Page_of_Pentacles_%28Rider-Waite_Smith_tarot_deck%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Page_of_Pentacles_%28Rider-Waite_Smith_tarot_deck%29.png/960px-Page_of_Pentacles_%28Rider-Waite_Smith_tarot_deck%29.png",
+    "collection": "https://commons.wikimedia.org/wiki/Category%3ARider-Waite-Smith_tarot_deck_(Geldard)",
+    "sha256": "b2e798c79c7f9b24287e99feeaa0e3c668a273d1bd20cba69c7fcd516042b78b",
+    "variants": {
+      "classic": {
+        "thumbnails": {
+          "path": "cards/classic/thumbnails/pentacles-page.webp",
+          "width": 160,
+          "height": 274,
+          "bytes": 12162
+        },
+        "standard": {
+          "path": "cards/classic/standard/pentacles-page.webp",
+          "width": 400,
+          "height": 686,
+          "bytes": 64140
+        },
+        "detailed": {
+          "path": "cards/classic/detailed/pentacles-page.webp",
+          "width": 800,
+          "height": 1372,
+          "bytes": 197162
+        }
+      },
+      "noir": {
+        "thumbnails": {
+          "path": "cards/noir/thumbnails/pentacles-page.webp",
+          "width": 160,
+          "height": 274,
+          "bytes": 10902
+        },
+        "standard": {
+          "path": "cards/noir/standard/pentacles-page.webp",
+          "width": 400,
+          "height": 686,
+          "bytes": 57588
+        },
+        "detailed": {
+          "path": "cards/noir/detailed/pentacles-page.webp",
+          "width": 800,
+          "height": 1372,
+          "bytes": 175052
+        }
+      }
+    }
+  },
+  "pentacles-knight": {
+    "id": "pentacles-knight",
+    "name": "Knight of Pentacles",
+    "artist": "Pamela Colman Smith",
+    "originalPublication": 1909,
+    "license": "Public domain",
+    "attribution": "Pamela Colman Smith",
+    "credit": "Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Knight_of_Pentacles_(Rider-Waite_Smith_tarot_deck).png",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/d/d8/Knight_of_Pentacles_%28Rider-Waite_Smith_tarot_deck%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Knight_of_Pentacles_%28Rider-Waite_Smith_tarot_deck%29.png/960px-Knight_of_Pentacles_%28Rider-Waite_Smith_tarot_deck%29.png",
+    "collection": "https://commons.wikimedia.org/wiki/Category%3ARider-Waite-Smith_tarot_deck_(Geldard)",
+    "sha256": "67bf46b18110c082dbe37c83cf8233667e6ae57bcd4db2974739fd30ccfb99b4",
+    "variants": {
+      "classic": {
+        "thumbnails": {
+          "path": "cards/classic/thumbnails/pentacles-knight.webp",
+          "width": 160,
+          "height": 274,
+          "bytes": 12114
+        },
+        "standard": {
+          "path": "cards/classic/standard/pentacles-knight.webp",
+          "width": 400,
+          "height": 686,
+          "bytes": 61212
+        },
+        "detailed": {
+          "path": "cards/classic/detailed/pentacles-knight.webp",
+          "width": 800,
+          "height": 1372,
+          "bytes": 188562
+        }
+      },
+      "noir": {
+        "thumbnails": {
+          "path": "cards/noir/thumbnails/pentacles-knight.webp",
+          "width": 160,
+          "height": 274,
+          "bytes": 10778
+        },
+        "standard": {
+          "path": "cards/noir/standard/pentacles-knight.webp",
+          "width": 400,
+          "height": 686,
+          "bytes": 54968
+        },
+        "detailed": {
+          "path": "cards/noir/detailed/pentacles-knight.webp",
+          "width": 800,
+          "height": 1372,
+          "bytes": 170310
+        }
+      }
+    }
+  },
+  "pentacles-queen": {
+    "id": "pentacles-queen",
+    "name": "Queen of Pentacles",
+    "artist": "Pamela Colman Smith",
+    "originalPublication": 1909,
+    "license": "Public domain",
+    "attribution": "Pamela Colman Smith",
+    "credit": "Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Queen_of_Pentacles_(Rider-Waite_Smith_tarot_deck).png",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/1/1d/Queen_of_Pentacles_%28Rider-Waite_Smith_tarot_deck%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Queen_of_Pentacles_%28Rider-Waite_Smith_tarot_deck%29.png/960px-Queen_of_Pentacles_%28Rider-Waite_Smith_tarot_deck%29.png",
+    "collection": "https://commons.wikimedia.org/wiki/Category%3ARider-Waite-Smith_tarot_deck_(Geldard)",
+    "sha256": "f3d3691b6979739bc555c9208c6ada1225b0108f6b922646f8e21d42eee3ee76",
+    "variants": {
+      "classic": {
+        "thumbnails": {
+          "path": "cards/classic/thumbnails/pentacles-queen.webp",
+          "width": 160,
+          "height": 274,
+          "bytes": 20224
+        },
+        "standard": {
+          "path": "cards/classic/standard/pentacles-queen.webp",
+          "width": 400,
+          "height": 686,
+          "bytes": 104774
+        },
+        "detailed": {
+          "path": "cards/classic/detailed/pentacles-queen.webp",
+          "width": 800,
+          "height": 1372,
+          "bytes": 302342
+        }
+      },
+      "noir": {
+        "thumbnails": {
+          "path": "cards/noir/thumbnails/pentacles-queen.webp",
+          "width": 160,
+          "height": 274,
+          "bytes": 17816
+        },
+        "standard": {
+          "path": "cards/noir/standard/pentacles-queen.webp",
+          "width": 400,
+          "height": 686,
+          "bytes": 90088
+        },
+        "detailed": {
+          "path": "cards/noir/detailed/pentacles-queen.webp",
+          "width": 800,
+          "height": 1372,
+          "bytes": 258536
+        }
+      }
+    }
+  },
+  "pentacles-king": {
+    "id": "pentacles-king",
+    "name": "King of Pentacles",
+    "artist": "Pamela Colman Smith",
+    "originalPublication": 1909,
+    "license": "Public domain",
+    "attribution": "Pamela Colman Smith",
+    "credit": "Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:King_of_Pentacles_(Rider-Waite_Smith_tarot_deck).png",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/a/a5/King_of_Pentacles_%28Rider-Waite_Smith_tarot_deck%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/King_of_Pentacles_%28Rider-Waite_Smith_tarot_deck%29.png/960px-King_of_Pentacles_%28Rider-Waite_Smith_tarot_deck%29.png",
+    "collection": "https://commons.wikimedia.org/wiki/Category%3ARider-Waite-Smith_tarot_deck_(Geldard)",
+    "sha256": "a19ec2337ab5067f171a0c1a766f861d8e58069de068421361fe96481c6fd632",
+    "variants": {
+      "classic": {
+        "thumbnails": {
+          "path": "cards/classic/thumbnails/pentacles-king.webp",
+          "width": 160,
+          "height": 274,
+          "bytes": 17106
+        },
+        "standard": {
+          "path": "cards/classic/standard/pentacles-king.webp",
+          "width": 400,
+          "height": 686,
+          "bytes": 84202
+        },
+        "detailed": {
+          "path": "cards/classic/detailed/pentacles-king.webp",
+          "width": 800,
+          "height": 1372,
+          "bytes": 235026
+        }
+      },
+      "noir": {
+        "thumbnails": {
+          "path": "cards/noir/thumbnails/pentacles-king.webp",
+          "width": 160,
+          "height": 274,
+          "bytes": 15420
+        },
+        "standard": {
+          "path": "cards/noir/standard/pentacles-king.webp",
+          "width": 400,
+          "height": 686,
+          "bytes": 75314
+        },
+        "detailed": {
+          "path": "cards/noir/detailed/pentacles-king.webp",
+          "width": 800,
+          "height": 1372,
+          "bytes": 207806
+        }
+      }
+    }
+  }
+}

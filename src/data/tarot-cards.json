@@ -1,0 +1,2186 @@
+[
+  {
+    "id": "00-the-fool",
+    "name": "The Fool",
+    "rank": "0",
+    "order": 0,
+    "arcana": "major",
+    "suit": null,
+    "illustration": "00-the-fool.webp",
+    "uprightKeywords": [
+      "beginnings",
+      "trust"
+    ],
+    "reversedKeywords": [
+      "impulsiveness",
+      "hesitation"
+    ],
+    "description": "A traveler and a white dog approach the edge of a cliff.",
+    "upright": "A modest leap into unfamiliar territory can teach you what planning alone cannot.",
+    "reversed": "Check which risks you are neglecting and which you are magnifying to justify standing still.",
+    "relationships": "Give a new connection room to unfold before deciding its future.",
+    "career": "Run a small experiment before committing to a new path.",
+    "growth": "Practice being a beginner without judging the result.",
+    "symbolism": "The white rose suggests openness and the cliff marks the edge of experience.",
+    "reflection": [
+      "What could begin with one small leap?",
+      "Where would a pause make the leap wiser?"
+    ]
+  },
+  {
+    "id": "01-the-magician",
+    "name": "The Magician",
+    "rank": "I",
+    "order": 1,
+    "arcana": "major",
+    "suit": null,
+    "illustration": "01-the-magician.webp",
+    "uprightKeywords": [
+      "resourcefulness",
+      "agency"
+    ],
+    "reversedKeywords": [
+      "misdirection",
+      "unused skill"
+    ],
+    "description": "A figure lifts a wand above a table bearing the four suit objects.",
+    "upright": "You already have several of the tools you need. Decide what to make with them.",
+    "reversed": "Look for a gap between what you can do and what you are promising.",
+    "relationships": "Tell the other person what you want in plain terms.",
+    "career": "Turn one existing skill into a concrete deliverable.",
+    "growth": "Choose a purpose worthy of your attention.",
+    "symbolism": "The raised and lowered hands connect intention with action.",
+    "reflection": [
+      "Which tool at hand is ready to use?",
+      "Where does skill become performance?"
+    ]
+  },
+  {
+    "id": "02-the-high-priestess",
+    "name": "The High Priestess",
+    "rank": "II",
+    "order": 2,
+    "arcana": "major",
+    "suit": null,
+    "illustration": "02-the-high-priestess.webp",
+    "uprightKeywords": [
+      "intuition",
+      "mystery"
+    ],
+    "reversedKeywords": [
+      "secrecy",
+      "inner noise"
+    ],
+    "description": "The priestess sits between contrasting pillars before a patterned veil.",
+    "upright": "Give a quiet impression enough time to become clear.",
+    "reversed": "Separate a subtle observation from an anxious story you keep retelling.",
+    "relationships": "Notice what silence communicates before assuming you know its cause.",
+    "career": "Gather the context that people rarely put in a report.",
+    "growth": "Make room to hear a feeling before trying to explain it.",
+    "symbolism": "The pillars frame opposites, while the hidden scroll suggests knowledge revealed in its own time.",
+    "reflection": [
+      "What becomes audible when you stop reaching for an answer?",
+      "Which assumption sounds like intuition because you repeat it?"
+    ]
+  },
+  {
+    "id": "03-the-empress",
+    "name": "The Empress",
+    "rank": "III",
+    "order": 3,
+    "arcana": "major",
+    "suit": null,
+    "illustration": "03-the-empress.webp",
+    "uprightKeywords": [
+      "nurture",
+      "abundance"
+    ],
+    "reversedKeywords": [
+      "depletion",
+      "overgiving"
+    ],
+    "description": "The Empress rests among wheat and trees, beside a shield marked with Venus.",
+    "upright": "Tend the conditions that let something valuable grow at its own pace.",
+    "reversed": "Care that constantly drains its source eventually becomes unsustainable.",
+    "relationships": "Check whether care moves in both directions.",
+    "career": "Give a developing project the time and resources it actually needs.",
+    "growth": "Treat rest and pleasure as part of a sustainable practice.",
+    "symbolism": "Wheat figures sustained growth, while Venus links pleasure and creation.",
+    "reflection": [
+      "What is already growing under your care?",
+      "Who or what replenishes the person doing the tending?"
+    ]
+  },
+  {
+    "id": "04-the-emperor",
+    "name": "The Emperor",
+    "rank": "IV",
+    "order": 4,
+    "arcana": "major",
+    "suit": null,
+    "illustration": "04-the-emperor.webp",
+    "uprightKeywords": [
+      "structure",
+      "stewardship"
+    ],
+    "reversedKeywords": [
+      "rigidity",
+      "control"
+    ],
+    "description": "The Emperor sits on a ram-headed stone throne against bare mountains.",
+    "upright": "A clear agreement or boundary can make a situation easier to inhabit.",
+    "reversed": "Notice when a rule has outlived the problem it originally solved.",
+    "relationships": "Make responsibilities explicit without dictating how others meet them.",
+    "career": "Clarify who owns a decision and how it will be made.",
+    "growth": "Build routines that support you without punishing every deviation.",
+    "symbolism": "Stone and mountains give order weight, while the ram suggests assertive power.",
+    "reflection": [
+      "What would a dependable structure make possible?",
+      "Where are you confusing authority with control?"
+    ]
+  },
+  {
+    "id": "05-the-hierophant",
+    "name": "The Hierophant",
+    "rank": "V",
+    "order": 5,
+    "arcana": "major",
+    "suit": null,
+    "illustration": "05-the-hierophant.webp",
+    "uprightKeywords": [
+      "tradition",
+      "mentorship"
+    ],
+    "reversedKeywords": [
+      "conformity",
+      "questioning"
+    ],
+    "description": "A robed teacher raises a hand above two attendants and crossed keys.",
+    "upright": "Learn from a durable practice or a teacher who can explain its purpose.",
+    "reversed": "Examine which inherited expectations still deserve your agreement.",
+    "relationships": "Talk about shared traditions and what each of you wants to keep.",
+    "career": "Seek guidance from someone who can show their reasoning.",
+    "growth": "Choose the parts of an inherited practice that express your values.",
+    "symbolism": "The keys imply access handed down through teaching and initiation.",
+    "reflection": [
+      "What knowledge deserves to be passed on?",
+      "Which rule would you choose again today?"
+    ]
+  },
+  {
+    "id": "06-the-lovers",
+    "name": "The Lovers",
+    "rank": "VI",
+    "order": 6,
+    "arcana": "major",
+    "suit": null,
+    "illustration": "06-the-lovers.webp",
+    "uprightKeywords": [
+      "alignment",
+      "connection"
+    ],
+    "reversedKeywords": [
+      "discord",
+      "conflicted values"
+    ],
+    "description": "An angel looks down on two figures and two trees beneath a bright sun.",
+    "upright": "Bring a decision into line with the values you want it to express.",
+    "reversed": "A divided commitment deserves a candid look before you promise more.",
+    "relationships": "Name the values you need a relationship to honor.",
+    "career": "Compare the work on offer with the commitments you want to live by.",
+    "growth": "Pay attention to choices that leave you feeling divided.",
+    "symbolism": "The paired figures and trees place intimacy alongside choice and consequence.",
+    "reflection": [
+      "Which choice makes your values visible?",
+      "Where have you agreed to something you cannot genuinely endorse?"
+    ]
+  },
+  {
+    "id": "07-the-chariot",
+    "name": "The Chariot",
+    "rank": "VII",
+    "order": 7,
+    "arcana": "major",
+    "suit": null,
+    "illustration": "07-the-chariot.webp",
+    "uprightKeywords": [
+      "direction",
+      "resolve"
+    ],
+    "reversedKeywords": [
+      "drift",
+      "overcontrol"
+    ],
+    "description": "A crowned driver faces a black sphinx and a white sphinx.",
+    "upright": "Move forward by giving competing impulses a single workable direction.",
+    "reversed": "Pushing harder can increase friction when your efforts point in different directions.",
+    "relationships": "Agree on a destination before arguing about the route.",
+    "career": "Put a clear objective ahead of activity for its own sake.",
+    "growth": "Use a small routine to turn determination into momentum.",
+    "symbolism": "The opposing sphinxes suggest competing instincts held to a shared course.",
+    "reflection": [
+      "What would bring your efforts into alignment?",
+      "Where would changing course help more than increasing force?"
+    ]
+  },
+  {
+    "id": "08-strength",
+    "name": "Strength",
+    "rank": "VIII",
+    "order": 8,
+    "arcana": "major",
+    "suit": null,
+    "illustration": "08-strength.webp",
+    "uprightKeywords": [
+      "patience",
+      "courage"
+    ],
+    "reversedKeywords": [
+      "self-doubt",
+      "force"
+    ],
+    "description": "A woman gently holds a lion beneath an infinity sign.",
+    "upright": "Stay present with a strong feeling without surrendering your judgment to it.",
+    "reversed": "Harshness often signals that a gentler kind of courage is overdue.",
+    "relationships": "Stay honest and calm through a difficult exchange.",
+    "career": "Handle resistance deliberately instead of escalating the tone.",
+    "growth": "Offer yourself the patience you would extend to someone learning.",
+    "symbolism": "The lion embodies instinct and the light touch suggests steady restraint.",
+    "reflection": [
+      "What can you face more gently?",
+      "Where has self-criticism been passing for discipline?"
+    ]
+  },
+  {
+    "id": "09-the-hermit",
+    "name": "The Hermit",
+    "rank": "IX",
+    "order": 9,
+    "arcana": "major",
+    "suit": null,
+    "illustration": "09-the-hermit.webp",
+    "uprightKeywords": [
+      "solitude",
+      "discernment"
+    ],
+    "reversedKeywords": [
+      "isolation",
+      "withdrawal"
+    ],
+    "description": "A cloaked figure on a height holds a staff and a lantern.",
+    "upright": "A period of deliberate solitude can sharpen your sense of direction.",
+    "reversed": "Distance becomes isolation when you stop letting trusted people find you.",
+    "relationships": "Ask for time alone and say when you will reconnect.",
+    "career": "Step away from chatter long enough to examine the work itself.",
+    "growth": "Notice which questions come up when you are free of an audience.",
+    "symbolism": "The lantern lights a short distance, enough for the next step.",
+    "reflection": [
+      "What does the lantern illuminate nearest to you?",
+      "Which trusted perspective would help you return?"
+    ]
+  },
+  {
+    "id": "10-wheel-of-fortune",
+    "name": "Wheel of Fortune",
+    "rank": "X",
+    "order": 10,
+    "arcana": "major",
+    "suit": null,
+    "illustration": "10-wheel-of-fortune.webp",
+    "uprightKeywords": [
+      "cycles",
+      "change"
+    ],
+    "reversedKeywords": [
+      "resistance",
+      "setbacks"
+    ],
+    "description": "A lettered wheel turns among winged creatures, a sphinx, and a serpent.",
+    "upright": "Work with the part of a changing situation you can influence.",
+    "reversed": "A setback can reveal where you have been expecting a cycle to hold still.",
+    "relationships": "Let a relationship adapt to changed circumstances.",
+    "career": "Identify which outside factors have changed and revise the plan.",
+    "growth": "Look for patterns that recur under different names.",
+    "symbolism": "The wheel sets changing fortunes against watchful figures at its corners.",
+    "reflection": [
+      "Where is the cycle offering an opening?",
+      "What are you hoping will stay fixed after it has already shifted?"
+    ]
+  },
+  {
+    "id": "11-justice",
+    "name": "Justice",
+    "rank": "XI",
+    "order": 11,
+    "arcana": "major",
+    "suit": null,
+    "illustration": "11-justice.webp",
+    "uprightKeywords": [
+      "fairness",
+      "accountability"
+    ],
+    "reversedKeywords": [
+      "bias",
+      "avoidance"
+    ],
+    "description": "Justice holds an upright sword and a balanced scale between pillars.",
+    "upright": "Weigh the available facts and take responsibility for the choice they support.",
+    "reversed": "Look at whose account you are excluding or which consequence you are avoiding.",
+    "relationships": "Hear both accounts of a conflict before deciding what repair requires.",
+    "career": "Make the criteria for a decision clear to those it affects.",
+    "growth": "Distinguish guilt from practical responsibility.",
+    "symbolism": "The scale measures evidence and the sword gives judgment a consequence.",
+    "reflection": [
+      "What would a fair accounting require?",
+      "What evidence could change your mind?"
+    ]
+  },
+  {
+    "id": "12-the-hanged-man",
+    "name": "The Hanged Man",
+    "rank": "XII",
+    "order": 12,
+    "arcana": "major",
+    "suit": null,
+    "illustration": "12-the-hanged-man.webp",
+    "uprightKeywords": [
+      "suspension",
+      "perspective"
+    ],
+    "reversedKeywords": [
+      "delay",
+      "martyrdom"
+    ],
+    "description": "A haloed figure hangs by one foot from a living crossbeam.",
+    "upright": "An intentional pause can reveal choices hidden by the urge to act.",
+    "reversed": "Consider whether waiting has become a way to avoid a decision.",
+    "relationships": "Look at an old disagreement from the other person's position.",
+    "career": "Test the assumptions behind a stalled project during the pause.",
+    "growth": "Tell the difference between yielding and abandoning your needs.",
+    "symbolism": "The inverted posture turns a seeming constraint into another vantage point.",
+    "reflection": [
+      "What changes when you turn the problem around?",
+      "What would tell you it is time to move again?"
+    ]
+  },
+  {
+    "id": "13-death",
+    "name": "Death",
+    "rank": "XIII",
+    "order": 13,
+    "arcana": "major",
+    "suit": null,
+    "illustration": "13-death.webp",
+    "uprightKeywords": [
+      "endings",
+      "release"
+    ],
+    "reversedKeywords": [
+      "clinging",
+      "unfinished change"
+    ],
+    "description": "A skeleton carrying a white-rose banner rides past figures toward a rising sun.",
+    "upright": "Give an ending proper attention so that its unfinished business does not follow you.",
+    "reversed": "A transition can stall when you preserve the outward form of something already over.",
+    "relationships": "Discuss what needs a farewell and what can be renewed.",
+    "career": "Close a project or role cleanly before filling the space it leaves.",
+    "growth": "Let a former identity matter without asking it to govern the present.",
+    "symbolism": "The rising sun pairs a visible ending with continuity beyond it.",
+    "reflection": [
+      "What is ready to be put down?",
+      "What would make this ending feel acknowledged?"
+    ]
+  },
+  {
+    "id": "14-temperance",
+    "name": "Temperance",
+    "rank": "XIV",
+    "order": 14,
+    "arcana": "major",
+    "suit": null,
+    "illustration": "14-temperance.webp",
+    "uprightKeywords": [
+      "balance",
+      "integration"
+    ],
+    "reversedKeywords": [
+      "excess",
+      "friction"
+    ],
+    "description": "A winged figure pours liquid between two cups with one foot in water.",
+    "upright": "Blend differing needs through small adjustments that you can sustain.",
+    "reversed": "An extreme routine may be making the sense of imbalance worse.",
+    "relationships": "Find a pace both people can maintain.",
+    "career": "Integrate competing work demands through deliberate sequencing.",
+    "growth": "Choose a practice that can survive an ordinary week.",
+    "symbolism": "The alternating vessels and meeting of land and water illustrate proportion.",
+    "reflection": [
+      "What needs a little more or a little less?",
+      "Which extreme is disguising itself as a solution?"
+    ]
+  },
+  {
+    "id": "15-the-devil",
+    "name": "The Devil",
+    "rank": "XV",
+    "order": 15,
+    "arcana": "major",
+    "suit": null,
+    "illustration": "15-the-devil.webp",
+    "uprightKeywords": [
+      "attachment",
+      "appetite"
+    ],
+    "reversedKeywords": [
+      "release",
+      "denial"
+    ],
+    "description": "A horned figure looms above two people loosely chained to a pedestal.",
+    "upright": "Name the bargain behind a habit or attachment and assess what it costs you.",
+    "reversed": "You may be able to loosen a constraint once you stop minimizing its pull.",
+    "relationships": "Examine where desire, obligation, and freedom are tangled together.",
+    "career": "Notice which incentive keeps you in a pattern you dislike.",
+    "growth": "Find a concrete point where you can practice choice.",
+    "symbolism": "The loose chains suggest that coercion and habit can persist together.",
+    "reflection": [
+      "What do you receive in exchange for staying attached?",
+      "Which chain is looser than you have assumed?"
+    ]
+  },
+  {
+    "id": "16-the-tower",
+    "name": "The Tower",
+    "rank": "XVI",
+    "order": 16,
+    "arcana": "major",
+    "suit": null,
+    "illustration": "16-the-tower.webp",
+    "uprightKeywords": [
+      "upheaval",
+      "revelation"
+    ],
+    "reversedKeywords": [
+      "fragility",
+      "resisted change"
+    ],
+    "description": "Lightning strikes a crown-topped tower as two figures fall.",
+    "upright": "A disruption can reveal the fragile assumptions that the old structure concealed.",
+    "reversed": "Take recurring cracks seriously before investing in the same unstable arrangement.",
+    "relationships": "Address what the conflict exposed before trying to restore normality.",
+    "career": "Identify the failure that the disruption made impossible to ignore.",
+    "growth": "Work out which beliefs can hold up under new evidence.",
+    "symbolism": "The displaced crown suggests the failure of an apparently permanent order.",
+    "reflection": [
+      "What truth has the disruption made visible?",
+      "What repair would still matter after the immediate shock passes?"
+    ]
+  },
+  {
+    "id": "17-the-star",
+    "name": "The Star",
+    "rank": "XVII",
+    "order": 17,
+    "arcana": "major",
+    "suit": null,
+    "illustration": "17-the-star.webp",
+    "uprightKeywords": [
+      "hope",
+      "renewal"
+    ],
+    "reversedKeywords": [
+      "discouragement",
+      "depletion"
+    ],
+    "description": "Under eight stars a kneeling figure pours water into a pool and onto land.",
+    "upright": "A small, credible reason for hope can help you build again.",
+    "reversed": "Discouragement may indicate a need for care before another demand for optimism.",
+    "relationships": "Renew trust through a small act you can repeat.",
+    "career": "Take on one achievable piece of a recovering project.",
+    "growth": "Reconnect with a practice that restores you without demanding proof.",
+    "symbolism": "The two streams suggest renewal that nourishes inner and outer life together.",
+    "reflection": [
+      "What is quietly returning to life?",
+      "What needs replenishing before hope can feel credible?"
+    ]
+  },
+  {
+    "id": "18-the-moon",
+    "name": "The Moon",
+    "rank": "XVIII",
+    "order": 18,
+    "arcana": "major",
+    "suit": null,
+    "illustration": "18-the-moon.webp",
+    "uprightKeywords": [
+      "ambiguity",
+      "imagination"
+    ],
+    "reversedKeywords": [
+      "confusion",
+      "emerging clarity"
+    ],
+    "description": "A dog and wolf call toward the moon as a creature emerges from a pool.",
+    "upright": "Stay curious about an uncertain perception before treating it as fact.",
+    "reversed": "A confusion may be lifting, though some assumptions still need checking.",
+    "relationships": "Ask a direct question where guessing has taken over.",
+    "career": "Verify what you can before acting in an ambiguous situation.",
+    "growth": "Give dreams and fears a hearing without taking every image literally.",
+    "symbolism": "The winding path between towers suggests passage through partial knowledge.",
+    "reflection": [
+      "What can remain unresolved for now?",
+      "What fact would bring the picture into focus?"
+    ]
+  },
+  {
+    "id": "19-the-sun",
+    "name": "The Sun",
+    "rank": "XIX",
+    "order": 19,
+    "arcana": "major",
+    "suit": null,
+    "illustration": "19-the-sun.webp",
+    "uprightKeywords": [
+      "clarity",
+      "joy"
+    ],
+    "reversedKeywords": [
+      "muted joy",
+      "overexposure"
+    ],
+    "description": "A child rides a white horse below a brilliant sun and sunflowers.",
+    "upright": "Enjoy what is clear and good enough to share openly.",
+    "reversed": "Joy can become muted when you feel obliged to look cheerful or visible.",
+    "relationships": "Let a simple pleasure carry some of the connection.",
+    "career": "Show the work clearly and give contributors their due.",
+    "growth": "Notice which pursuits leave you feeling more alive.",
+    "symbolism": "The open banner and bright face suggest warmth and visibility.",
+    "reflection": [
+      "What has become easy to see in daylight?",
+      "Where would less performance leave more room for joy?"
+    ]
+  },
+  {
+    "id": "20-judgement",
+    "name": "Judgement",
+    "rank": "XX",
+    "order": 20,
+    "arcana": "major",
+    "suit": null,
+    "illustration": "20-judgement.webp",
+    "uprightKeywords": [
+      "reckoning",
+      "calling"
+    ],
+    "reversedKeywords": [
+      "self-judgment",
+      "avoidance"
+    ],
+    "description": "A trumpet sounds above figures rising from open coffins.",
+    "upright": "Take stock of the past and choose how you want to answer for it now.",
+    "reversed": "Persistent self-judgment can keep you rehearsing a verdict instead of making a change.",
+    "relationships": "Say what you have learned from an old mistake.",
+    "career": "Review what your prior work says about your next commitment.",
+    "growth": "Separate honest accountability from a fixed opinion of yourself.",
+    "symbolism": "The rising figures suggest a response to something that can finally be heard.",
+    "reflection": [
+      "What are you ready to give a real response to?",
+      "What action would help you stop replaying the verdict?"
+    ]
+  },
+  {
+    "id": "21-the-world",
+    "name": "The World",
+    "rank": "XXI",
+    "order": 21,
+    "arcana": "major",
+    "suit": null,
+    "illustration": "21-the-world.webp",
+    "uprightKeywords": [
+      "completion",
+      "belonging"
+    ],
+    "reversedKeywords": [
+      "unfinished work",
+      "loose ends"
+    ],
+    "description": "A dancer framed by a wreath holds two wands, with four beings at the corners.",
+    "upright": "Mark a completion and take time to recognize the different pieces that made it possible.",
+    "reversed": "Find the specific loose end that keeps an otherwise finished cycle open.",
+    "relationships": "Acknowledge how far a shared effort has come.",
+    "career": "Close the last loop and record what you learned.",
+    "growth": "Celebrate a milestone without immediately replacing it with a new goal.",
+    "symbolism": "The wreath brings a finished cycle into a single frame.",
+    "reflection": [
+      "How would you recognize that this chapter is complete?",
+      "What small act of closure is still missing?"
+    ]
+  },
+  {
+    "id": "wands-ace",
+    "name": "Ace of Wands",
+    "rank": "Ace",
+    "order": 1,
+    "arcana": "minor",
+    "suit": "wands",
+    "illustration": "wands-ace.webp",
+    "uprightKeywords": [
+      "initiative",
+      "inspiration"
+    ],
+    "reversedKeywords": [
+      "false starts",
+      "low energy"
+    ],
+    "description": "A hand from a cloud holds a sprouting wand.",
+    "upright": "Follow an initial spark with a small action that gives it substance.",
+    "reversed": "A good idea may need rest, a clearer purpose, or a better time to start.",
+    "relationships": "Offer an invitation that leaves room for a genuine answer.",
+    "career": "Make a quick sketch or test of the idea while it is fresh.",
+    "growth": "Notice what gives you energy before deciding what you ought to want.",
+    "symbolism": "New growth on cut wood makes potential visible.",
+    "reflection": [
+      "What impulse deserves an hour of attention?",
+      "What condition would let the spark catch?"
+    ]
+  },
+  {
+    "id": "wands-02",
+    "name": "Two of Wands",
+    "rank": "II",
+    "order": 2,
+    "arcana": "minor",
+    "suit": "wands",
+    "illustration": "wands-02.webp",
+    "uprightKeywords": [
+      "planning",
+      "possibility"
+    ],
+    "reversedKeywords": [
+      "indecision",
+      "limited view"
+    ],
+    "description": "A figure surveys a landscape with a globe between two wands.",
+    "upright": "Compare the familiar option with a wider possibility before you commit.",
+    "reversed": "Planning can become a substitute for choosing when you keep asking for certainty.",
+    "relationships": "Talk through the futures each person can actually imagine.",
+    "career": "Compare the cost of staying put with the cost of exploration.",
+    "growth": "Name which option you would explore without an audience.",
+    "symbolism": "The globe suggests the scale of a future still held in the hand.",
+    "reflection": [
+      "Which horizon is worth investigating?",
+      "What information would actually settle the choice?"
+    ]
+  },
+  {
+    "id": "wands-03",
+    "name": "Three of Wands",
+    "rank": "III",
+    "order": 3,
+    "arcana": "minor",
+    "suit": "wands",
+    "illustration": "wands-03.webp",
+    "uprightKeywords": [
+      "expansion",
+      "foresight"
+    ],
+    "reversedKeywords": [
+      "delays",
+      "narrow reach"
+    ],
+    "description": "A cloaked figure watches ships from between three planted wands.",
+    "upright": "Stay attentive to the consequences of work you have already set in motion.",
+    "reversed": "Reconsider the route or timetable when expansion meets friction.",
+    "relationships": "Give a shared plan room to develop beyond the first conversation.",
+    "career": "Follow up on work that has passed to collaborators.",
+    "growth": "Practice waiting attentively after taking an important step.",
+    "symbolism": "The departing ships show that an initiative now extends beyond its maker.",
+    "reflection": [
+      "What has already left the shore?",
+      "Where should you adjust your expectations?"
+    ]
+  },
+  {
+    "id": "wands-04",
+    "name": "Four of Wands",
+    "rank": "IV",
+    "order": 4,
+    "arcana": "minor",
+    "suit": "wands",
+    "illustration": "wands-04.webp",
+    "uprightKeywords": [
+      "homecoming",
+      "celebration"
+    ],
+    "reversedKeywords": [
+      "instability",
+      "private joy"
+    ],
+    "description": "Four wands hold a garland above figures near a distant home.",
+    "upright": "Recognize the people and places that make an achievement feel shared.",
+    "reversed": "If a milestone feels unsettled, define the sort of welcome you actually need.",
+    "relationships": "Make a shared ritual that feels like home to both people.",
+    "career": "Mark a finished milestone with the people who got it there.",
+    "growth": "Allow yourself a modest celebration in a form you enjoy.",
+    "symbolism": "The garland marks a threshold broad enough for others to cross.",
+    "reflection": [
+      "Who would you invite through the garland?",
+      "What would make a celebration feel more honest?"
+    ]
+  },
+  {
+    "id": "wands-05",
+    "name": "Five of Wands",
+    "rank": "V",
+    "order": 5,
+    "arcana": "minor",
+    "suit": "wands",
+    "illustration": "wands-05.webp",
+    "uprightKeywords": [
+      "competition",
+      "friction"
+    ],
+    "reversedKeywords": [
+      "avoidance",
+      "scatter"
+    ],
+    "description": "Five figures hold raised wands that cross at different angles.",
+    "upright": "Let a disagreement reveal which goals or methods need clarification.",
+    "reversed": "Unspoken rivalry or a scattered effort can waste more energy than a clear disagreement.",
+    "relationships": "Find the specific point of conflict beneath the noise.",
+    "career": "Agree on what success means before encouraging healthy competition.",
+    "growth": "Notice how you behave when your place feels contested.",
+    "symbolism": "The crossed wands capture effort without common direction.",
+    "reflection": [
+      "What can this disagreement help clarify?",
+      "What conflict has become hard to name?"
+    ]
+  },
+  {
+    "id": "wands-06",
+    "name": "Six of Wands",
+    "rank": "VI",
+    "order": 6,
+    "arcana": "minor",
+    "suit": "wands",
+    "illustration": "wands-06.webp",
+    "uprightKeywords": [
+      "recognition",
+      "progress"
+    ],
+    "reversedKeywords": [
+      "approval-seeking",
+      "private success"
+    ],
+    "description": "A rider with a laurel wreath passes a group carrying wands.",
+    "upright": "Accept recognition and remember the support behind it.",
+    "reversed": "A victory may feel hollow if it exists chiefly in someone else's approval.",
+    "relationships": "Name the part of a shared success that each person contributed.",
+    "career": "Document the result without confusing visibility with value.",
+    "growth": "Define an achievement that would still matter in private.",
+    "symbolism": "Public laurels make achievement visible while putting it in others' hands.",
+    "reflection": [
+      "What achievement can you accept plainly?",
+      "Whose recognition have you been waiting for?"
+    ]
+  },
+  {
+    "id": "wands-07",
+    "name": "Seven of Wands",
+    "rank": "VII",
+    "order": 7,
+    "arcana": "minor",
+    "suit": "wands",
+    "illustration": "wands-07.webp",
+    "uprightKeywords": [
+      "conviction",
+      "defense"
+    ],
+    "reversedKeywords": [
+      "exhaustion",
+      "defensiveness"
+    ],
+    "description": "A figure on higher ground faces six raised wands.",
+    "upright": "Hold a position that matters with as much firmness as the situation requires.",
+    "reversed": "Standing guard over every boundary can consume the energy needed for the important ones.",
+    "relationships": "Distinguish a boundary from a reflex to push back.",
+    "career": "Decide which decisions deserve defending and which can be delegated.",
+    "growth": "Save some strength for pursuits beyond protecting your place.",
+    "symbolism": "The uneven ground shows how advantage and pressure can coexist.",
+    "reflection": [
+      "What is worth holding your ground for?",
+      "Which defense could stand down?"
+    ]
+  },
+  {
+    "id": "wands-08",
+    "name": "Eight of Wands",
+    "rank": "VIII",
+    "order": 8,
+    "arcana": "minor",
+    "suit": "wands",
+    "illustration": "wands-08.webp",
+    "uprightKeywords": [
+      "momentum",
+      "arrival"
+    ],
+    "reversedKeywords": [
+      "rushing",
+      "miscommunication"
+    ],
+    "description": "Eight wands fly diagonally over an open landscape.",
+    "upright": "Act while a clear opening is available and keep communication simple.",
+    "reversed": "Fast movement creates crossed messages when nobody checks where the effort is headed.",
+    "relationships": "Confirm plans and expectations before taking silence for agreement.",
+    "career": "Make ownership obvious before a rush of activity.",
+    "growth": "Notice what pace lets you remain present when things accelerate.",
+    "symbolism": "Their parallel paths suggest rapid movement with a common direction.",
+    "reflection": [
+      "Where can events move with less friction?",
+      "What needs checking before you speed up?"
+    ]
+  },
+  {
+    "id": "wands-09",
+    "name": "Nine of Wands",
+    "rank": "IX",
+    "order": 9,
+    "arcana": "minor",
+    "suit": "wands",
+    "illustration": "wands-09.webp",
+    "uprightKeywords": [
+      "perseverance",
+      "vigilance"
+    ],
+    "reversedKeywords": [
+      "weariness",
+      "suspicion"
+    ],
+    "description": "A bandaged figure guards a line of standing wands.",
+    "upright": "Protect what the effort has earned and give yourself credit for staying with it.",
+    "reversed": "An old injury can keep you scanning for danger after the conditions change.",
+    "relationships": "Talk about a past hurt without making the current person answer for it.",
+    "career": "Protect remaining capacity as a project nears its finish.",
+    "growth": "Check whether vigilance still matches the present situation.",
+    "symbolism": "The bandage marks past injury, while the fence holds the current line.",
+    "reflection": [
+      "What has helped you keep going?",
+      "What would make it possible to lower your guard?"
+    ]
+  },
+  {
+    "id": "wands-10",
+    "name": "Ten of Wands",
+    "rank": "X",
+    "order": 10,
+    "arcana": "minor",
+    "suit": "wands",
+    "illustration": "wands-10.webp",
+    "uprightKeywords": [
+      "responsibility",
+      "burden"
+    ],
+    "reversedKeywords": [
+      "overload",
+      "delegation"
+    ],
+    "description": "A bent figure carries ten wands toward a settlement.",
+    "upright": "Review the weight of the commitments you have accumulated.",
+    "reversed": "Put down or share obligations that cannot all be carried well.",
+    "relationships": "Make unseen effort visible before resentment becomes routine.",
+    "career": "Redistribute tasks that are bottlenecked around one person.",
+    "growth": "Ask whether every load you carry belongs to you.",
+    "symbolism": "The load obscures the destination even as the carrier approaches it.",
+    "reflection": [
+      "What can you set down first?",
+      "Who could take one part of the load?"
+    ]
+  },
+  {
+    "id": "wands-page",
+    "name": "Page of Wands",
+    "rank": "Page",
+    "order": 11,
+    "arcana": "minor",
+    "suit": "wands",
+    "illustration": "wands-page.webp",
+    "uprightKeywords": [
+      "curiosity",
+      "discovery"
+    ],
+    "reversedKeywords": [
+      "restlessness",
+      "unfocused energy"
+    ],
+    "description": "A young figure studies a wand in a wide desert.",
+    "upright": "Explore an interest while it is still free to change shape.",
+    "reversed": "Many fresh starts can hide a reluctance to stay long enough to learn.",
+    "relationships": "Approach difference with a question instead of a conclusion.",
+    "career": "Try a short exploration with a defined stopping point.",
+    "growth": "Follow the activity you keep returning to for its own sake.",
+    "symbolism": "The bare setting amplifies interest in a single lively object.",
+    "reflection": [
+      "What would you like to learn by trying?",
+      "Which interest could you stay with a little longer?"
+    ]
+  },
+  {
+    "id": "wands-knight",
+    "name": "Knight of Wands",
+    "rank": "Knight",
+    "order": 12,
+    "arcana": "minor",
+    "suit": "wands",
+    "illustration": "wands-knight.webp",
+    "uprightKeywords": [
+      "adventure",
+      "drive"
+    ],
+    "reversedKeywords": [
+      "haste",
+      "volatility"
+    ],
+    "description": "An armored rider lifts a wand as a horse rears.",
+    "upright": "Use enthusiasm to cross the threshold into action.",
+    "reversed": "An exciting departure can create unnecessary damage when it outruns care.",
+    "relationships": "Consider whether the intensity you offer is matched by reliability.",
+    "career": "Channel urgency into a focused sprint with a review at the end.",
+    "growth": "Practice keeping a promise after the excitement ebbs.",
+    "symbolism": "The spirited horse embodies momentum that takes skill to direct.",
+    "reflection": [
+      "Where would bold movement help?",
+      "Who or what needs time to catch up?"
+    ]
+  },
+  {
+    "id": "wands-queen",
+    "name": "Queen of Wands",
+    "rank": "Queen",
+    "order": 13,
+    "arcana": "minor",
+    "suit": "wands",
+    "illustration": "wands-queen.webp",
+    "uprightKeywords": [
+      "confidence",
+      "warmth"
+    ],
+    "reversedKeywords": [
+      "self-doubt",
+      "comparison"
+    ],
+    "description": "A queen holds a sunflower with a black cat at her feet.",
+    "upright": "Claim space for a gift you can share without apology.",
+    "reversed": "Comparison can dim the warmth that made your contribution distinctive.",
+    "relationships": "Bring genuine enthusiasm without taking responsibility for everyone’s mood.",
+    "career": "Lead with the skill you know you can offer well.",
+    "growth": "Make room for confidence as a practiced behavior.",
+    "symbolism": "The sunflower faces outward while the cat suggests a private familiar presence.",
+    "reflection": [
+      "Where does your warmth have an effect?",
+      "What could you offer without comparing it?"
+    ]
+  },
+  {
+    "id": "wands-king",
+    "name": "King of Wands",
+    "rank": "King",
+    "order": 14,
+    "arcana": "minor",
+    "suit": "wands",
+    "illustration": "wands-king.webp",
+    "uprightKeywords": [
+      "vision",
+      "leadership"
+    ],
+    "reversedKeywords": [
+      "domineering",
+      "overreach"
+    ],
+    "description": "A king holds a sprouting wand from a throne decorated with salamanders.",
+    "upright": "Use your influence to direct energy toward a purpose others can understand.",
+    "reversed": "A vision loses support when it becomes an order without regard for capacity.",
+    "relationships": "Share direction while leaving room for the other person’s agency.",
+    "career": "Explain the vision and give the team authority over execution.",
+    "growth": "Ask which ambitions you can steward without consuming the people nearby.",
+    "symbolism": "Fire imagery links leadership with initiative and an obligation to tend it.",
+    "reflection": [
+      "What direction can you make clear for others?",
+      "Where have ambition and authority outrun consent?"
+    ]
+  },
+  {
+    "id": "cups-ace",
+    "name": "Ace of Cups",
+    "rank": "Ace",
+    "order": 1,
+    "arcana": "minor",
+    "suit": "cups",
+    "illustration": "cups-ace.webp",
+    "uprightKeywords": [
+      "openness",
+      "feeling"
+    ],
+    "reversedKeywords": [
+      "blocked emotion",
+      "withdrawal"
+    ],
+    "description": "A dove descends toward a cup with streams spilling into a pool.",
+    "upright": "Give a new feeling enough space to tell you what matters.",
+    "reversed": "An emotion held tightly still needs a safe route into expression.",
+    "relationships": "Offer care in a form the other person can receive.",
+    "career": "Make space for a creative impulse before requiring a result.",
+    "growth": "Name a feeling before deciding what to do about it.",
+    "symbolism": "Overflow presents feeling as something that can be received and expressed.",
+    "reflection": [
+      "What are you ready to receive?",
+      "What would make feeling safe enough to express?"
+    ]
+  },
+  {
+    "id": "cups-02",
+    "name": "Two of Cups",
+    "rank": "II",
+    "order": 2,
+    "arcana": "minor",
+    "suit": "cups",
+    "illustration": "cups-02.webp",
+    "uprightKeywords": [
+      "reciprocity",
+      "partnership"
+    ],
+    "reversedKeywords": [
+      "imbalance",
+      "misalignment"
+    ],
+    "description": "Two figures raise cups beneath a winged lion and entwined staff.",
+    "upright": "Look for an agreement both people can enter freely.",
+    "reversed": "Pay attention where the exchange depends on one person doing the reaching.",
+    "relationships": "Ask what each person wants to give and receive.",
+    "career": "Make duties and credit explicit in a partnership.",
+    "growth": "Notice where mutual respect changes the way you act.",
+    "symbolism": "Paired vessels emphasize exchange and mutual recognition.",
+    "reflection": [
+      "What is freely given on both sides?",
+      "Where is reciprocity missing?"
+    ]
+  },
+  {
+    "id": "cups-03",
+    "name": "Three of Cups",
+    "rank": "III",
+    "order": 3,
+    "arcana": "minor",
+    "suit": "cups",
+    "illustration": "cups-03.webp",
+    "uprightKeywords": [
+      "friendship",
+      "communal joy"
+    ],
+    "reversedKeywords": [
+      "exclusion",
+      "overindulgence"
+    ],
+    "description": "Three figures lift cups above ripened produce.",
+    "upright": "Let companionship help you mark what has gone well.",
+    "reversed": "A social ritual may need smaller doses or more generous boundaries.",
+    "relationships": "Make time for friends outside the demands of a single relationship.",
+    "career": "Recognize effort through a shared moment rather than a ranking.",
+    "growth": "Notice which groups leave you more at ease with yourself.",
+    "symbolism": "The harvest makes shared pleasure part of the work that came before it.",
+    "reflection": [
+      "With whom can you share the harvest?",
+      "Who is being left out of the circle?"
+    ]
+  },
+  {
+    "id": "cups-04",
+    "name": "Four of Cups",
+    "rank": "IV",
+    "order": 4,
+    "arcana": "minor",
+    "suit": "cups",
+    "illustration": "cups-04.webp",
+    "uprightKeywords": [
+      "apathy",
+      "contemplation"
+    ],
+    "reversedKeywords": [
+      "re-engagement",
+      "restlessness"
+    ],
+    "description": "A seated figure looks away from three cups as a fourth is offered.",
+    "upright": "Take a pause long enough to distinguish disinterest from exhaustion.",
+    "reversed": "A new interest may be arriving, though impatience can make it hard to recognize.",
+    "relationships": "Check whether you are ignoring a welcome gesture out of habit.",
+    "career": "Revisit a neglected opportunity after some distance.",
+    "growth": "Notice which offers you dismiss before examining them.",
+    "symbolism": "The turned body asks whether stillness is discernment or disengagement.",
+    "reflection": [
+      "What is the pause telling you?",
+      "Which offer might deserve a second look?"
+    ]
+  },
+  {
+    "id": "cups-05",
+    "name": "Five of Cups",
+    "rank": "V",
+    "order": 5,
+    "arcana": "minor",
+    "suit": "cups",
+    "illustration": "cups-05.webp",
+    "uprightKeywords": [
+      "grief",
+      "disappointment"
+    ],
+    "reversedKeywords": [
+      "acceptance",
+      "incomplete mourning"
+    ],
+    "description": "A cloaked figure looks at spilled cups with two still standing behind.",
+    "upright": "Acknowledge what was lost before demanding a hopeful perspective.",
+    "reversed": "Acceptance can include recurrent grief and a gradual return of attention.",
+    "relationships": "Let disappointment be named before trying to repair the bond.",
+    "career": "Record what failed and what resources remain available.",
+    "growth": "Make space for loss without treating it as your whole story.",
+    "symbolism": "The upright cups coexist with the loss, while a bridge suggests a route onward.",
+    "reflection": [
+      "What loss deserves your attention today?",
+      "Which standing cup can you see now?"
+    ]
+  },
+  {
+    "id": "cups-06",
+    "name": "Six of Cups",
+    "rank": "VI",
+    "order": 6,
+    "arcana": "minor",
+    "suit": "cups",
+    "illustration": "cups-06.webp",
+    "uprightKeywords": [
+      "memory",
+      "kindness"
+    ],
+    "reversedKeywords": [
+      "nostalgia",
+      "outgrowing"
+    ],
+    "description": "A larger figure offers a cup of flowers to a smaller figure.",
+    "upright": "Recover a kindness or small pleasure that belonged to another time.",
+    "reversed": "A cherished memory can crowd out present needs if you require life to repeat it.",
+    "relationships": "Revisit a good shared memory and ask what it means today.",
+    "career": "Use an old skill or connection in a current context.",
+    "growth": "Keep what nourishes you from a former stage of life.",
+    "symbolism": "Flowers in familiar vessels suggest the generosity and comforts of remembered life.",
+    "reflection": [
+      "What small kindness has stayed with you?",
+      "Where are you asking the present to resemble the past?"
+    ]
+  },
+  {
+    "id": "cups-07",
+    "name": "Seven of Cups",
+    "rank": "VII",
+    "order": 7,
+    "arcana": "minor",
+    "suit": "cups",
+    "illustration": "cups-07.webp",
+    "uprightKeywords": [
+      "possibility",
+      "imagination"
+    ],
+    "reversedKeywords": [
+      "overwhelm",
+      "discernment"
+    ],
+    "description": "Seven cups in clouds display treasures, creatures, and a veiled form.",
+    "upright": "Imagine widely, then check which possibility could be pursued in real conditions.",
+    "reversed": "Too many possibilities can disguise fear of an ordinary commitment.",
+    "relationships": "Ask what you know about a person separately from what you imagine.",
+    "career": "Narrow a large field of options with a few concrete criteria.",
+    "growth": "Notice which fantasy points to a real unmet need.",
+    "symbolism": "The mixed contents pair desire with uncertainty about what each offer contains.",
+    "reflection": [
+      "Which possibility remains attractive once you examine its cost?",
+      "What would make one option tangible?"
+    ]
+  },
+  {
+    "id": "cups-08",
+    "name": "Eight of Cups",
+    "rank": "VIII",
+    "order": 8,
+    "arcana": "minor",
+    "suit": "cups",
+    "illustration": "cups-08.webp",
+    "uprightKeywords": [
+      "departure",
+      "search"
+    ],
+    "reversedKeywords": [
+      "avoidance",
+      "lingering"
+    ],
+    "description": "A traveler leaves stacked cups under a moon and climbs toward hills.",
+    "upright": "You can leave something meaningful when it no longer sustains the life you are building.",
+    "reversed": "Check whether staying reflects real attachment or a fear of the journey.",
+    "relationships": "Say what a connection still means even if it has to change.",
+    "career": "Work out what you are moving toward before leaving a role.",
+    "growth": "Notice what you would miss and what you would be relieved to leave.",
+    "symbolism": "The cups remain intact, suggesting a departure made for reasons beyond obvious failure.",
+    "reflection": [
+      "What could you leave with gratitude?",
+      "What has kept you at the edge of departure?"
+    ]
+  },
+  {
+    "id": "cups-09",
+    "name": "Nine of Cups",
+    "rank": "IX",
+    "order": 9,
+    "arcana": "minor",
+    "suit": "cups",
+    "illustration": "cups-09.webp",
+    "uprightKeywords": [
+      "contentment",
+      "satisfaction"
+    ],
+    "reversedKeywords": [
+      "hollowness",
+      "excess"
+    ],
+    "description": "A seated figure rests before an arc of nine displayed cups.",
+    "upright": "Take pleasure in what you have deliberately made or earned.",
+    "reversed": "Acquiring more may fail to reach the particular need you feel.",
+    "relationships": "Enjoy time together without making it evidence of the relationship’s success.",
+    "career": "Notice which goals feel satisfying after the milestone passes.",
+    "growth": "Define enough in terms you can recognize.",
+    "symbolism": "The display raises the question of enjoyment and visible proof of success.",
+    "reflection": [
+      "What is already sufficient for pleasure?",
+      "Which desire remains after you get what you requested?"
+    ]
+  },
+  {
+    "id": "cups-10",
+    "name": "Ten of Cups",
+    "rank": "X",
+    "order": 10,
+    "arcana": "minor",
+    "suit": "cups",
+    "illustration": "cups-10.webp",
+    "uprightKeywords": [
+      "belonging",
+      "shared fulfillment"
+    ],
+    "reversedKeywords": [
+      "discord",
+      "idealization"
+    ],
+    "description": "A household greets a rainbow of cups above a green landscape.",
+    "upright": "Attend to the ordinary agreements that make a sense of belonging possible.",
+    "reversed": "An image of harmony can conceal needs people have learned to keep quiet.",
+    "relationships": "Let family or chosen family define care in their own terms.",
+    "career": "Build forms of teamwork that allow honest disagreement.",
+    "growth": "Question which ideal of happiness you inherited.",
+    "symbolism": "The rainbow and open arms picture an ideal of shared belonging.",
+    "reflection": [
+      "What helps you feel a real sense of home?",
+      "What gets hidden to maintain the picture?"
+    ]
+  },
+  {
+    "id": "cups-page",
+    "name": "Page of Cups",
+    "rank": "Page",
+    "order": 11,
+    "arcana": "minor",
+    "suit": "cups",
+    "illustration": "cups-page.webp",
+    "uprightKeywords": [
+      "wonder",
+      "emotional news"
+    ],
+    "reversedKeywords": [
+      "oversensitivity",
+      "creative block"
+    ],
+    "description": "A fish rises from a cup held by a figure beside water.",
+    "upright": "Welcome a feeling or idea that arrives in an unfamiliar form.",
+    "reversed": "Protect an early creative impulse from harsh judgment and unworkable expectations.",
+    "relationships": "Share a feeling in a simple form before it becomes a speech.",
+    "career": "Write down the unexpected idea and test one part of it.",
+    "growth": "Make room for playful observation in a serious life.",
+    "symbolism": "The unlikely fish figures an unexpected message from the imagination.",
+    "reflection": [
+      "What surprising feeling wants an audience?",
+      "Where can an unfinished idea develop privately?"
+    ]
+  },
+  {
+    "id": "cups-knight",
+    "name": "Knight of Cups",
+    "rank": "Knight",
+    "order": 12,
+    "arcana": "minor",
+    "suit": "cups",
+    "illustration": "cups-knight.webp",
+    "uprightKeywords": [
+      "invitation",
+      "idealism"
+    ],
+    "reversedKeywords": [
+      "moodiness",
+      "unreliable promises"
+    ],
+    "description": "A knight carries a cup on a pale horse near a stream.",
+    "upright": "Express an aspiration in an offer you can follow through on.",
+    "reversed": "Check whether a charming promise can hold up in ordinary circumstances.",
+    "relationships": "Look for attention that continues beyond the gesture.",
+    "career": "Match an imaginative proposal with resources and timing.",
+    "growth": "Let feeling guide a step without making every mood a command.",
+    "symbolism": "The careful rider makes an offer of feeling, beauty, or imagination.",
+    "reflection": [
+      "What can you offer with genuine feeling?",
+      "Which promise needs practical support?"
+    ]
+  },
+  {
+    "id": "cups-queen",
+    "name": "Queen of Cups",
+    "rank": "Queen",
+    "order": 13,
+    "arcana": "minor",
+    "suit": "cups",
+    "illustration": "cups-queen.webp",
+    "uprightKeywords": [
+      "empathy",
+      "receptivity"
+    ],
+    "reversedKeywords": [
+      "emotional overload",
+      "poor boundaries"
+    ],
+    "description": "A queen studies a closed ornate cup on a throne beside water.",
+    "upright": "Listen with care while keeping enough space to know what you feel yourself.",
+    "reversed": "Emotional sensitivity can become exhausting when every feeling seems yours to solve.",
+    "relationships": "Offer understanding without taking over another person’s choices.",
+    "career": "Make time for listening and define how long you can give it.",
+    "growth": "Separate a feeling you notice from a task you must do.",
+    "symbolism": "The covered vessel suggests empathy held within a private boundary.",
+    "reflection": [
+      "Whose feelings can you hear with your own boundaries intact?",
+      "What would make care less draining?"
+    ]
+  },
+  {
+    "id": "cups-king",
+    "name": "King of Cups",
+    "rank": "King",
+    "order": 14,
+    "arcana": "minor",
+    "suit": "cups",
+    "illustration": "cups-king.webp",
+    "uprightKeywords": [
+      "emotional steadiness",
+      "compassion"
+    ],
+    "reversedKeywords": [
+      "suppression",
+      "manipulation"
+    ],
+    "description": "A king holds a cup and scepter on a throne amid moving water.",
+    "upright": "Stay receptive to emotion while acting with clear judgment.",
+    "reversed": "Control can turn into suppression or become a way to steer others indirectly.",
+    "relationships": "Use steady language to describe the feeling underneath a conflict.",
+    "career": "Keep calm enough to address the emotional stakes of a decision.",
+    "growth": "Find an honest expression for a feeling you usually manage quietly.",
+    "symbolism": "The unmoving seat and waves suggest steadiness in the middle of feeling.",
+    "reflection": [
+      "How can you stay steady and still feel what is happening?",
+      "What have you been trying to control through silence?"
+    ]
+  },
+  {
+    "id": "swords-ace",
+    "name": "Ace of Swords",
+    "rank": "Ace",
+    "order": 1,
+    "arcana": "minor",
+    "suit": "swords",
+    "illustration": "swords-ace.webp",
+    "uprightKeywords": [
+      "clarity",
+      "breakthrough"
+    ],
+    "reversedKeywords": [
+      "confusion",
+      "misjudgment"
+    ],
+    "description": "A hand holds a crowned sword above mountains.",
+    "upright": "Define the issue precisely enough to make a sound choice.",
+    "reversed": "An incomplete or overly sharp conclusion can cause avoidable damage.",
+    "relationships": "Say one true thing kindly and plainly.",
+    "career": "Write the decision in a single sentence and check its assumptions.",
+    "growth": "Notice which words make a difficult thought clearer.",
+    "symbolism": "The sword cuts a clear line through the image, with a crown marking the stakes of thought.",
+    "reflection": [
+      "What truth helps cut through the noise?",
+      "What could you be concluding too soon?"
+    ]
+  },
+  {
+    "id": "swords-02",
+    "name": "Two of Swords",
+    "rank": "II",
+    "order": 2,
+    "arcana": "minor",
+    "suit": "swords",
+    "illustration": "swords-02.webp",
+    "uprightKeywords": [
+      "stalemate",
+      "deliberation"
+    ],
+    "reversedKeywords": [
+      "indecision",
+      "information overload"
+    ],
+    "description": "A blindfolded figure crosses two swords before still water.",
+    "upright": "Hold competing claims long enough to see why each matters.",
+    "reversed": "Waiting may have stopped protecting you and started extending the trouble.",
+    "relationships": "Identify the choice neither person wants to name.",
+    "career": "Separate missing information from discomfort with choosing.",
+    "growth": "Notice what you protect by keeping a decision unresolved.",
+    "symbolism": "The blindfold suggests deliberate exclusion of information or a limit to perception.",
+    "reflection": [
+      "Which two truths are you holding at once?",
+      "What would settle the smallest part of the stalemate?"
+    ]
+  },
+  {
+    "id": "swords-03",
+    "name": "Three of Swords",
+    "rank": "III",
+    "order": 3,
+    "arcana": "minor",
+    "suit": "swords",
+    "illustration": "swords-03.webp",
+    "uprightKeywords": [
+      "heartache",
+      "truth through pain"
+    ],
+    "reversedKeywords": [
+      "recovery",
+      "lingering hurt"
+    ],
+    "description": "Three swords pierce a heart in falling rain.",
+    "upright": "Name a hurt plainly enough to understand what it needs.",
+    "reversed": "Recovery can begin before you feel entirely free of the injury.",
+    "relationships": "Tell the other person what hurt using a specific example.",
+    "career": "Acknowledge a painful setback before proposing a solution.",
+    "growth": "Let the feeling have language before interpreting its lesson.",
+    "symbolism": "The bare heart makes emotional pain visible without an explanatory scene.",
+    "reflection": [
+      "What would honest recognition of this hurt sound like?",
+      "What sign of recovery might you be overlooking?"
+    ]
+  },
+  {
+    "id": "swords-04",
+    "name": "Four of Swords",
+    "rank": "IV",
+    "order": 4,
+    "arcana": "minor",
+    "suit": "swords",
+    "illustration": "swords-04.webp",
+    "uprightKeywords": [
+      "rest",
+      "recovery"
+    ],
+    "reversedKeywords": [
+      "burnout",
+      "restlessness"
+    ],
+    "description": "A recumbent figure rests beneath swords in a quiet chapel.",
+    "upright": "Withdraw from demand for long enough to recover perspective.",
+    "reversed": "A restless return to activity may postpone a deeper recovery.",
+    "relationships": "Agree on a period of space and a clear time to check in.",
+    "career": "Build actual downtime into the work schedule.",
+    "growth": "Notice what comes back when you are adequately rested.",
+    "symbolism": "The effigy and stained glass place a period of stillness within the larger story.",
+    "reflection": [
+      "What needs to be left quiet?",
+      "What keeps you from taking the rest you need?"
+    ]
+  },
+  {
+    "id": "swords-05",
+    "name": "Five of Swords",
+    "rank": "V",
+    "order": 5,
+    "arcana": "minor",
+    "suit": "swords",
+    "illustration": "swords-05.webp",
+    "uprightKeywords": [
+      "conflict",
+      "hollow victory"
+    ],
+    "reversedKeywords": [
+      "repair",
+      "resentment"
+    ],
+    "description": "A figure gathers swords while two others turn away.",
+    "upright": "Ask whether prevailing has damaged an agreement worth keeping.",
+    "reversed": "A grievance can linger after an argument has formally ended.",
+    "relationships": "Choose repair over proving the final point again.",
+    "career": "Review who bears the cost of a disputed decision.",
+    "growth": "Notice what you need to win in order to feel safe.",
+    "symbolism": "The abandoned blades measure a win against what it cost the participants.",
+    "reflection": [
+      "What would count as a worthwhile outcome for everyone?",
+      "What remains unresolved after the argument ends?"
+    ]
+  },
+  {
+    "id": "swords-06",
+    "name": "Six of Swords",
+    "rank": "VI",
+    "order": 6,
+    "arcana": "minor",
+    "suit": "swords",
+    "illustration": "swords-06.webp",
+    "uprightKeywords": [
+      "transition",
+      "passage"
+    ],
+    "reversedKeywords": [
+      "baggage",
+      "resistance"
+    ],
+    "description": "A boat carries two seated passengers and six upright swords.",
+    "upright": "Accept that crossing into a calmer period can still mean bringing some of the past along.",
+    "reversed": "Look at what you keep bringing into circumstances that have changed.",
+    "relationships": "Find a gentler way to have a familiar conversation.",
+    "career": "Move necessary records and lessons into a new role carefully.",
+    "growth": "Let the journey be gradual without reading that as failure.",
+    "symbolism": "The boat moves through water while carrying the old blades with it.",
+    "reflection": [
+      "What is already changing even if the shore feels distant?",
+      "What can travel with you without steering the boat?"
+    ]
+  },
+  {
+    "id": "swords-07",
+    "name": "Seven of Swords",
+    "rank": "VII",
+    "order": 7,
+    "arcana": "minor",
+    "suit": "swords",
+    "illustration": "swords-07.webp",
+    "uprightKeywords": [
+      "strategy",
+      "discretion"
+    ],
+    "reversedKeywords": [
+      "disclosure",
+      "self-deception"
+    ],
+    "description": "A figure carries away five swords with two left standing behind.",
+    "upright": "Use discretion deliberately and weigh who needs to know your plans.",
+    "reversed": "When secrecy becomes habit, you can start hiding information from yourself.",
+    "relationships": "Distinguish private space from keeping a material fact from someone.",
+    "career": "Choose a strategy you can defend if it becomes visible.",
+    "growth": "Notice where an explanation feels too convenient.",
+    "symbolism": "The backwards glance draws attention to what is concealed and what remains.",
+    "reflection": [
+      "What deserves discretion and why?",
+      "What has the effort to conceal cost you?"
+    ]
+  },
+  {
+    "id": "swords-08",
+    "name": "Eight of Swords",
+    "rank": "VIII",
+    "order": 8,
+    "arcana": "minor",
+    "suit": "swords",
+    "illustration": "swords-08.webp",
+    "uprightKeywords": [
+      "restriction",
+      "perspective"
+    ],
+    "reversedKeywords": [
+      "release",
+      "internal limits"
+    ],
+    "description": "A bound and blindfolded figure stands among eight swords.",
+    "upright": "Distinguish the limits you can verify from those that are hard to see around.",
+    "reversed": "A learned restriction may loosen through a small test of freedom.",
+    "relationships": "Talk about a limit you have been treating as unchangeable.",
+    "career": "Map the actual constraints before accepting a bottleneck.",
+    "growth": "Try one choice that a restrictive story says is impossible.",
+    "symbolism": "The gaps between the swords hint at possibilities the central figure cannot see.",
+    "reflection": [
+      "Which barrier could you examine from another angle?",
+      "Where is there a gap between the swords?"
+    ]
+  },
+  {
+    "id": "swords-09",
+    "name": "Nine of Swords",
+    "rank": "IX",
+    "order": 9,
+    "arcana": "minor",
+    "suit": "swords",
+    "illustration": "swords-09.webp",
+    "uprightKeywords": [
+      "worry",
+      "rumination"
+    ],
+    "reversedKeywords": [
+      "relief",
+      "hidden anxiety"
+    ],
+    "description": "A person sits up covering their face beneath nine dark swords.",
+    "upright": "Give anxious thoughts a specific time, name, and next step.",
+    "reversed": "Keeping worry private can make it harder to recognize which part is easing.",
+    "relationships": "Tell a trusted person about a worry without asking them to solve it.",
+    "career": "Write down the actual tasks beneath imagined outcomes.",
+    "growth": "Notice how worry changes in daylight or after rest.",
+    "symbolism": "The nighttime swords figure worries that multiply in solitude.",
+    "reflection": [
+      "Which concern has become larger in isolation?",
+      "What worry would be easier to carry in company?"
+    ]
+  },
+  {
+    "id": "swords-10",
+    "name": "Ten of Swords",
+    "rank": "X",
+    "order": 10,
+    "arcana": "minor",
+    "suit": "swords",
+    "illustration": "swords-10.webp",
+    "uprightKeywords": [
+      "finality",
+      "exhaustion"
+    ],
+    "reversedKeywords": [
+      "recovery",
+      "resistance to closure"
+    ],
+    "description": "A figure lies beneath ten swords while a pale horizon brightens.",
+    "upright": "Acknowledge when a course is spent and give the recovery room to begin.",
+    "reversed": "A final setback can remain active through repeated attempts to reverse it.",
+    "relationships": "Accept the limits of what one last conversation can repair.",
+    "career": "Close work that has exceeded its useful life.",
+    "growth": "Recognize a survival response that has become a habit.",
+    "symbolism": "The bright horizon makes space for a sequence after an unequivocal ending.",
+    "reflection": [
+      "What is truly finished here?",
+      "What signs of recovery are already visible?"
+    ]
+  },
+  {
+    "id": "swords-page",
+    "name": "Page of Swords",
+    "rank": "Page",
+    "order": 11,
+    "arcana": "minor",
+    "suit": "swords",
+    "illustration": "swords-page.webp",
+    "uprightKeywords": [
+      "inquiry",
+      "alertness"
+    ],
+    "reversedKeywords": [
+      "gossip",
+      "scattered inquiry"
+    ],
+    "description": "A young figure lifts a sword against a wind-stirred sky.",
+    "upright": "Approach a question with energy and a willingness to revise your answer.",
+    "reversed": "Curiosity loses its value when every rumor becomes a lead.",
+    "relationships": "Ask for the meaning of a remark before repeating it.",
+    "career": "Collect evidence before circulating a hunch.",
+    "growth": "Practice being curious without needing to be first to know.",
+    "symbolism": "The raised blade and moving clouds suggest an active, testing mind.",
+    "reflection": [
+      "What question would make you a better observer?",
+      "Which lead could you leave alone?"
+    ]
+  },
+  {
+    "id": "swords-knight",
+    "name": "Knight of Swords",
+    "rank": "Knight",
+    "order": 12,
+    "arcana": "minor",
+    "suit": "swords",
+    "illustration": "swords-knight.webp",
+    "uprightKeywords": [
+      "directness",
+      "swift action"
+    ],
+    "reversedKeywords": [
+      "recklessness",
+      "argument"
+    ],
+    "description": "An armored knight charges with sword extended into a gale.",
+    "upright": "Act decisively when the evidence and timing are sufficiently clear.",
+    "reversed": "A fast argument can outrun the facts and the people affected.",
+    "relationships": "Say what needs saying with enough time to hear the reply.",
+    "career": "Test the decision against one dissenting view before advancing.",
+    "growth": "Notice the feeling behind the urge to win quickly.",
+    "symbolism": "The tilted movement links intellectual conviction with the risk of haste.",
+    "reflection": [
+      "What action is ready to take?",
+      "Where would ten extra minutes change your approach?"
+    ]
+  },
+  {
+    "id": "swords-queen",
+    "name": "Queen of Swords",
+    "rank": "Queen",
+    "order": 13,
+    "arcana": "minor",
+    "suit": "swords",
+    "illustration": "swords-queen.webp",
+    "uprightKeywords": [
+      "discernment",
+      "candor"
+    ],
+    "reversedKeywords": [
+      "bitterness",
+      "coldness"
+    ],
+    "description": "A queen holds a sword upright and extends an open hand.",
+    "upright": "Set a clear boundary and stay open to evidence that might refine it.",
+    "reversed": "Truth delivered mainly to wound can lose its practical purpose.",
+    "relationships": "Say what you need without turning past disappointments into accusations.",
+    "career": "Separate frank feedback from impatience with the person receiving it.",
+    "growth": "Let a difficult experience sharpen judgment without closing you off.",
+    "symbolism": "The sword and open palm pair clarity with willingness to receive.",
+    "reflection": [
+      "What would directness and care sound like in the same sentence?",
+      "What is your sharpness protecting?"
+    ]
+  },
+  {
+    "id": "swords-king",
+    "name": "King of Swords",
+    "rank": "King",
+    "order": 14,
+    "arcana": "minor",
+    "suit": "swords",
+    "illustration": "swords-king.webp",
+    "uprightKeywords": [
+      "judgment",
+      "principle"
+    ],
+    "reversedKeywords": [
+      "abuse of authority",
+      "inflexibility"
+    ],
+    "description": "A king faces forward with an upright sword and a decorated throne.",
+    "upright": "Make a reasoned choice that you can explain and apply consistently.",
+    "reversed": "A technically correct rule can still be applied without judgment.",
+    "relationships": "Use agreed principles to resolve a conflict, with room for context.",
+    "career": "Show your decision criteria before enforcing them.",
+    "growth": "Ask whether a standard expresses your values or just your preferences.",
+    "symbolism": "The frontal figure gives judgment an explicit public responsibility.",
+    "reflection": [
+      "Which principle makes the decision easier to explain?",
+      "Whose circumstances does the rule overlook?"
+    ]
+  },
+  {
+    "id": "pentacles-ace",
+    "name": "Ace of Pentacles",
+    "rank": "Ace",
+    "order": 1,
+    "arcana": "minor",
+    "suit": "pentacles",
+    "illustration": "pentacles-ace.webp",
+    "uprightKeywords": [
+      "opportunity",
+      "material beginnings"
+    ],
+    "reversedKeywords": [
+      "missed opening",
+      "poor foundations"
+    ],
+    "description": "A hand holds a pentacle above a garden gate.",
+    "upright": "Take a practical first step toward something you can build or sustain.",
+    "reversed": "An attractive opportunity needs a stable base of time, skill, or resources.",
+    "relationships": "Make a small offer of practical support you can keep.",
+    "career": "Test the resources that a promising project will actually require.",
+    "growth": "Begin with a modest habit anchored in your surroundings.",
+    "symbolism": "The gate suggests a concrete opening from potential into the material world.",
+    "reflection": [
+      "What opportunity could you give practical form?",
+      "What condition should be in place before you start?"
+    ]
+  },
+  {
+    "id": "pentacles-02",
+    "name": "Two of Pentacles",
+    "rank": "II",
+    "order": 2,
+    "arcana": "minor",
+    "suit": "pentacles",
+    "illustration": "pentacles-02.webp",
+    "uprightKeywords": [
+      "adaptability",
+      "priorities"
+    ],
+    "reversedKeywords": [
+      "overcommitment",
+      "imbalance"
+    ],
+    "description": "A figure juggles pentacles in a loop while ships rise and fall.",
+    "upright": "Adjust how you divide your time as conditions shift.",
+    "reversed": "Things can remain in motion while becoming unsustainable for the person carrying them.",
+    "relationships": "Agree on which commitments can be flexible this week.",
+    "career": "Review the tasks you are keeping afloat by switching constantly.",
+    "growth": "Define what enough looks like on a difficult day.",
+    "symbolism": "The looping band and waves show continual adjustment rather than still balance.",
+    "reflection": [
+      "Which responsibility can move without falling?",
+      "What needs to come out of the rotation?"
+    ]
+  },
+  {
+    "id": "pentacles-03",
+    "name": "Three of Pentacles",
+    "rank": "III",
+    "order": 3,
+    "arcana": "minor",
+    "suit": "pentacles",
+    "illustration": "pentacles-03.webp",
+    "uprightKeywords": [
+      "collaboration",
+      "craft"
+    ],
+    "reversedKeywords": [
+      "poor coordination",
+      "uneven standards"
+    ],
+    "description": "A craftsperson meets two figures beneath carved pentacles in a stone arch.",
+    "upright": "Invite different kinds of expertise into a work that benefits from them.",
+    "reversed": "A collaborative effort needs clearer roles or a shared standard of quality.",
+    "relationships": "Divide a practical task according to your actual strengths.",
+    "career": "Review the work together at an early milestone.",
+    "growth": "Learn to invite feedback while a skill is still developing.",
+    "symbolism": "The drawing and finished detail show expertise meeting a shared plan.",
+    "reflection": [
+      "Whose expertise would improve this work?",
+      "Where are people working from different plans?"
+    ]
+  },
+  {
+    "id": "pentacles-04",
+    "name": "Four of Pentacles",
+    "rank": "IV",
+    "order": 4,
+    "arcana": "minor",
+    "suit": "pentacles",
+    "illustration": "pentacles-04.webp",
+    "uprightKeywords": [
+      "security",
+      "conservation"
+    ],
+    "reversedKeywords": [
+      "scarcity",
+      "grasping"
+    ],
+    "description": "A seated figure grips a pentacle with others at the head and feet.",
+    "upright": "Set aside enough to feel secure and make considered choices.",
+    "reversed": "Protecting resources can become reflexive after the immediate risk has passed.",
+    "relationships": "Discuss what stability means to each of you before pooling effort.",
+    "career": "Review which budget or process guardrails still earn their cost.",
+    "growth": "Identify one thing you could share without undermining your security.",
+    "symbolism": "The coins form both protection and a barrier against movement.",
+    "reflection": [
+      "What would enough security allow you to do?",
+      "What are you protecting after the danger has passed?"
+    ]
+  },
+  {
+    "id": "pentacles-05",
+    "name": "Five of Pentacles",
+    "rank": "V",
+    "order": 5,
+    "arcana": "minor",
+    "suit": "pentacles",
+    "illustration": "pentacles-05.webp",
+    "uprightKeywords": [
+      "hardship",
+      "exclusion"
+    ],
+    "reversedKeywords": [
+      "support",
+      "recovery"
+    ],
+    "description": "Two figures walk through snow below a lit pentacle window.",
+    "upright": "Recognize the concrete cost of hardship and look for accessible support.",
+    "reversed": "An opening for support may be modest or easy to overlook when you expect exclusion.",
+    "relationships": "Name a practical need that someone close could help meet.",
+    "career": "Look for assistance built into a process you may not have used yet.",
+    "growth": "Practice receiving help without translating it into shame.",
+    "symbolism": "The lit window and cold street place possible aid alongside hardship.",
+    "reflection": [
+      "Where might support already exist?",
+      "Which small improvement would matter immediately?"
+    ]
+  },
+  {
+    "id": "pentacles-06",
+    "name": "Six of Pentacles",
+    "rank": "VI",
+    "order": 6,
+    "arcana": "minor",
+    "suit": "pentacles",
+    "illustration": "pentacles-06.webp",
+    "uprightKeywords": [
+      "generosity",
+      "exchange"
+    ],
+    "reversedKeywords": [
+      "unequal exchange",
+      "strings attached"
+    ],
+    "description": "A standing figure distributes coins while holding scales above two kneeling people.",
+    "upright": "Give and receive in ways that preserve dignity and clarify expectations.",
+    "reversed": "Help can restrict freedom when it depends on hidden obligations.",
+    "relationships": "Talk openly about what a favor does and does not imply.",
+    "career": "Clarify terms and recognition in an uneven working arrangement.",
+    "growth": "Notice when generosity becomes a way to avoid asking for your own needs.",
+    "symbolism": "The scale asks how giving is measured and who sets its terms.",
+    "reflection": [
+      "What kind of exchange feels fair to both sides?",
+      "What are the unwritten terms of this help?"
+    ]
+  },
+  {
+    "id": "pentacles-07",
+    "name": "Seven of Pentacles",
+    "rank": "VII",
+    "order": 7,
+    "arcana": "minor",
+    "suit": "pentacles",
+    "illustration": "pentacles-07.webp",
+    "uprightKeywords": [
+      "assessment",
+      "patience"
+    ],
+    "reversedKeywords": [
+      "impatience",
+      "poor returns"
+    ],
+    "description": "A figure leans on a tool while inspecting a vine of pentacles.",
+    "upright": "Pause to judge what your investment has actually produced.",
+    "reversed": "Time spent already is a poor reason to continue work that cannot serve its purpose.",
+    "relationships": "Review what a recurring shared effort is changing over time.",
+    "career": "Check results before making the next investment of time or money.",
+    "growth": "Choose a useful measure of progress for a slow practice.",
+    "symbolism": "The resting worker studies growth between periods of effort.",
+    "reflection": [
+      "What has grown since you began tending it?",
+      "Which investment is overdue for a fresh judgment?"
+    ]
+  },
+  {
+    "id": "pentacles-08",
+    "name": "Eight of Pentacles",
+    "rank": "VIII",
+    "order": 8,
+    "arcana": "minor",
+    "suit": "pentacles",
+    "illustration": "pentacles-08.webp",
+    "uprightKeywords": [
+      "practice",
+      "attention"
+    ],
+    "reversedKeywords": [
+      "perfectionism",
+      "mechanical work"
+    ],
+    "description": "A seated worker engraves a pentacle beside others on display.",
+    "upright": "Improve through careful repetition and specific feedback.",
+    "reversed": "Refining details can become a way to avoid finishing or learning something new.",
+    "relationships": "Develop a small habit that makes care visible.",
+    "career": "Choose one aspect of the craft to practice deliberately.",
+    "growth": "Notice which repetitions increase your understanding.",
+    "symbolism": "Repeated medallions show skilled attention accumulating through practice.",
+    "reflection": [
+      "What improves with one more careful attempt?",
+      "Where has precision stopped serving the work?"
+    ]
+  },
+  {
+    "id": "pentacles-09",
+    "name": "Nine of Pentacles",
+    "rank": "IX",
+    "order": 9,
+    "arcana": "minor",
+    "suit": "pentacles",
+    "illustration": "pentacles-09.webp",
+    "uprightKeywords": [
+      "independence",
+      "enjoyment"
+    ],
+    "reversedKeywords": [
+      "overwork",
+      "conditional worth"
+    ],
+    "description": "A figure in a rich garden holds a hooded bird.",
+    "upright": "Enjoy the autonomy and ease your sustained effort has made possible.",
+    "reversed": "When worth depends on productivity, even a fruitful garden can feel like an obligation.",
+    "relationships": "Make room for the separate pleasures that nourish each person.",
+    "career": "Use the freedom a completed project has earned.",
+    "growth": "Practice enjoying a result before seeking another measure of success.",
+    "symbolism": "The tended garden and trained bird pair independence with sustained discipline.",
+    "reflection": [
+      "What can you enjoy on your own terms?",
+      "What would rest look like without first earning it?"
+    ]
+  },
+  {
+    "id": "pentacles-10",
+    "name": "Ten of Pentacles",
+    "rank": "X",
+    "order": 10,
+    "arcana": "minor",
+    "suit": "pentacles",
+    "illustration": "pentacles-10.webp",
+    "uprightKeywords": [
+      "legacy",
+      "continuity"
+    ],
+    "reversedKeywords": [
+      "inherited burdens",
+      "instability"
+    ],
+    "description": "Generations gather below an arch patterned with ten pentacles.",
+    "upright": "Ask what your choices make available to the people who come after you.",
+    "reversed": "Inherited stability may come with needs or duties that deserve review.",
+    "relationships": "Talk about the values and obligations each person learned at home.",
+    "career": "Document knowledge others will need when a role changes hands.",
+    "growth": "Choose which inheritance you want to pass on.",
+    "symbolism": "Kinship, architecture, and coins depict resources distributed across time.",
+    "reflection": [
+      "What will remain available to others after your work?",
+      "What inherited obligation requires renegotiation?"
+    ]
+  },
+  {
+    "id": "pentacles-page",
+    "name": "Page of Pentacles",
+    "rank": "Page",
+    "order": 11,
+    "arcana": "minor",
+    "suit": "pentacles",
+    "illustration": "pentacles-page.webp",
+    "uprightKeywords": [
+      "study",
+      "new skill"
+    ],
+    "reversedKeywords": [
+      "procrastination",
+      "lack of application"
+    ],
+    "description": "A young figure lifts a pentacle above a wide cultivated landscape.",
+    "upright": "Treat a new skill as a practice with steady, visible milestones.",
+    "reversed": "Curiosity alone may not turn into progress without a place and time to apply it.",
+    "relationships": "Learn one practical thing that helps you care more attentively.",
+    "career": "Block a short regular period to develop a specific skill.",
+    "growth": "Make a record of what practice is teaching you.",
+    "symbolism": "Focused attention connects an idea of value to the ground for future work.",
+    "reflection": [
+      "What can you learn through a modest first project?",
+      "What helps a good intention become a habit?"
+    ]
+  },
+  {
+    "id": "pentacles-knight",
+    "name": "Knight of Pentacles",
+    "rank": "Knight",
+    "order": 12,
+    "arcana": "minor",
+    "suit": "pentacles",
+    "illustration": "pentacles-knight.webp",
+    "uprightKeywords": [
+      "reliability",
+      "steady work"
+    ],
+    "reversedKeywords": [
+      "stagnation",
+      "drudgery"
+    ],
+    "description": "A knight holds a pentacle while a dark horse stands beside ploughed fields.",
+    "upright": "Keep showing up for work whose value accumulates slowly.",
+    "reversed": "Reliability can turn into inertia when the routine no longer serves its purpose.",
+    "relationships": "Make care dependable through a small act you can repeat.",
+    "career": "Protect steady progress by keeping the scope workable.",
+    "growth": "Find where a routine supports freedom and where it limits it.",
+    "symbolism": "The still horse and worked earth suggest care, readiness, and deliberate pace.",
+    "reflection": [
+      "Which commitment rewards quiet consistency?",
+      "Which ordinary routine needs to change?"
+    ]
+  },
+  {
+    "id": "pentacles-queen",
+    "name": "Queen of Pentacles",
+    "rank": "Queen",
+    "order": 13,
+    "arcana": "minor",
+    "suit": "pentacles",
+    "illustration": "pentacles-queen.webp",
+    "uprightKeywords": [
+      "practical care",
+      "resourcefulness"
+    ],
+    "reversedKeywords": [
+      "neglect",
+      "uneven care"
+    ],
+    "description": "A queen holds a pentacle in a garden with a rabbit nearby.",
+    "upright": "Use the resources you can reach to make daily life more hospitable.",
+    "reversed": "Practical care becomes uneven when the person providing it has no time to recover.",
+    "relationships": "Ask who keeps ordinary life comfortable and how the effort can be shared.",
+    "career": "Make the working conditions a visible part of the result you want.",
+    "growth": "Give your own physical surroundings some sustained care.",
+    "symbolism": "The attentive figure and fertile setting connect material care with living needs.",
+    "reflection": [
+      "What practical act would improve the day?",
+      "Which need has fallen outside your usual care?"
+    ]
+  },
+  {
+    "id": "pentacles-king",
+    "name": "King of Pentacles",
+    "rank": "King",
+    "order": 14,
+    "arcana": "minor",
+    "suit": "pentacles",
+    "illustration": "pentacles-king.webp",
+    "uprightKeywords": [
+      "stewardship",
+      "stability"
+    ],
+    "reversedKeywords": [
+      "material fixation",
+      "mismanagement"
+    ],
+    "description": "A king holds a pentacle amid vines, bulls, and a distant estate.",
+    "upright": "Put stable resources to use with the next generation or next cycle in view.",
+    "reversed": "Resources get mismanaged when their value becomes a measure of personal worth.",
+    "relationships": "Talk about what financial or material stability makes possible for the connection.",
+    "career": "Measure the useful outcomes your resources support over time.",
+    "growth": "Separate the comfort of having from the responsibility of tending.",
+    "symbolism": "Cultivated abundance makes long-term responsibility visible.",
+    "reflection": [
+      "What can you steward well over time?",
+      "Where has accumulation replaced a purpose?"
+    ]
+  }
+]
