@@ -6,7 +6,13 @@ ARCANA ships as a static site. Card readings and journal entries run in the visi
 
 Use Node.js 22 LTS. From a clean checkout, run `npm ci`, `npm audit`, `npm run lint`, `npm test`, `npm run art:validate`, and `npm run build`. The build includes TypeScript checking and generates the service worker. Preview the resulting `dist/` locally with `npm run preview`. Test that build with `ARCANA_URL=http://127.0.0.1:4173/`, `ARCANA_OFFLINE=1`, and `npm run test:browser`. Set the two environment variables in your shell before running the browser suite. Local preview applies the project’s headers and missing-page response so the production checks can run before hosting is connected.
 
-The **Verify ARCANA** GitHub Actions workflow runs these checks on pull requests and pushes to `main`. Its repository access is read-only.
+The **Verify ARCANA** GitHub Actions workflow runs these checks on pull requests and pushes to `develop` and `main`. Its repository access is read-only.
+
+## Preview changes before release
+
+Use `develop` for ongoing changes. Push changes there and check **Verify ARCANA** in GitHub Actions. Cloudflare Pages serves the latest successful build at the [development preview](https://develop.arcana-8a9.pages.dev/). Journals on the preview belong to that address and browser.
+
+When the checks pass and the preview is ready, open a pull request from `develop` into `main`. Merging triggers the production build for `arcana.yosores.tech`. [Cloudflare Pages branch previews](https://developers.cloudflare.com/pages/configuration/preview-deployments/#preview-aliases)
 
 ## Cloudflare Pages
 
