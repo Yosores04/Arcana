@@ -1,6 +1,6 @@
 import { useEffect, useId, useRef } from 'react'
 
-export type SymbolName = 'eye' | 'star' | 'moon' | 'sun' | 'diamond' | 'cards' | 'book' | 'arrow' | 'chevron' | 'close' | 'menu' | 'download'
+export type SymbolName = 'eye' | 'star' | 'moon' | 'sun' | 'diamond' | 'cards' | 'book' | 'arrow' | 'chevron' | 'close' | 'menu' | 'download' | 'calendar'
 
 export function Symbol({ name, size = 24 }: { name: SymbolName; size?: number }) {
   const symbols: Record<SymbolName, React.ReactNode> = {
@@ -16,6 +16,7 @@ export function Symbol({ name, size = 24 }: { name: SymbolName; size?: number })
     close: <path d="m5 5 14 14M5 19 19 5"/>,
     menu: <path d="M3 6h18M3 12h18M3 18h18"/>,
     download: <path d="M12 2v14m-5-5 5 5 5-5M3 17v5h18v-5"/>,
+    calendar: <><rect x="3" y="5" width="18" height="16"/><path d="M3 10h18M8 3v4m8-4v4m-4 6 2.5 2.5L12 18l-2.5-2.5Z"/></>,
   }
   return <svg aria-hidden="true" viewBox="0 0 24 24" width={size} height={size} fill="none" stroke="currentColor" strokeWidth="1.1" strokeLinecap="round" strokeLinejoin="round">{symbols[name]}</svg>
 }

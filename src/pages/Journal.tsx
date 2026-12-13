@@ -1,4 +1,5 @@
 import { useRef, useState } from 'react'
+import { ReadingDatePicker } from '../components/journal/ReadingDatePicker'
 import { ReadingDetails } from '../components/reading/ReadingDetails'
 import { ReadingSummary } from '../components/reading/ReadingSummary'
 import { Symbol } from '../components/ornaments/Symbols'
@@ -6,23 +7,19 @@ import { categories, findSpread } from '../data/spreads'
 import { suggestFocus } from '../engine/focus'
 import { interpret } from '../engine/interpretation'
 import { reflectionLimit } from '../engine/reading'
+import { localDateKey } from '../lib/calendar'
 import { useJournal } from '../lib/journal'
 import type { Edition, JournalEntry } from '../types/tarot'
 import '../styles/archive.css'
 import '../styles/reading.css'
 
 const formattedDate = (date: string) => new Intl.DateTimeFormat(undefined, { dateStyle: 'long' }).format(new Date(date))
-const localDate = (date: string) => {
-  const value = new Date(date)
-  return [value.getFullYear(), String(value.getMonth() + 1).padStart(2, '0'), String(value.getDate()).padStart(2, '0')].join('-')
-}
-
 function exportJournal(entries: JournalEntry[]) {
   const blob = new Blob([JSON.stringify({ version: 1, readings: entries }, null, 2)], { type: 'application/json' })
   const url = URL.createObjectURL(blob)
   const link = document.createElement('a')
   link.href = url
-  link.download = 'arcana-journal-' + localDate(new Date().toISOString()) + '.json'
+  link.download = 'arcana-journal-' + localDateKey(new Date()) + '.json'
   document.body.append(link)
   link.click()
   link.remove()
@@ -80,7 +77,9 @@ export default function Journal({ edition }: { edition: Edition }) {
   const [date, setDate] = useState('')
   const [sort, setSort] = useState('newest')
   const [chosen, setChosen] = useState('')
-  const matching = entries.filter((entry) => (category === 'all' || entry.category === category) && (!date || localDate(entry.date) === date))
+  const topicEntries = entries.filter((entry) => category === 'all' || entry.category === category)
+  const readingDates = new Set(topicEntries.map((entry) => localDateKey(new Date(entry.date))))
+  const matching = topicEntries.filter((entry) => !date || localDateKey(new Date(entry.date)) === date)
     .sort((a, b) => (Date.parse(b.date) - Date.parse(a.date)) * (sort === 'newest' ? 1 : -1))
   const current = matching.find(({ id }) => id === chosen) ?? matching[0]
   return <section className="journal">
@@ -94,7 +93,7 @@ export default function Journal({ edition }: { edition: Edition }) {
     </div> : <div className="journal-layout">
       <aside className="journal-index">
         <div className="field"><label htmlFor="journal-category">Category</label><select id="journal-category" value={category} onChange={(event) => setCategory(event.currentTarget.value)}><option value="all">All categories</option>{Object.entries(categories).map(([id, name]) => <option key={id} value={id}>{name}</option>)}</select></div>
-        <div className="field"><label htmlFor="journal-date">Reading date</label><input id="journal-date" type="date" value={date} onChange={(event) => setDate(event.currentTarget.value)}/></div>
+        <ReadingDatePicker value={date} readingDates={readingDates} onChange={setDate}/>
         <div className="field"><label htmlFor="journal-order">Order</label><select id="journal-order" value={sort} onChange={(event) => setSort(event.currentTarget.value)}><option value="newest">Newest first</option><option value="oldest">Oldest first</option></select></div>
         <nav aria-label="Saved readings">{matching.map((entry) => <button key={entry.id} className="journal-link" type="button" aria-current={entry.id === current?.id ? 'true' : undefined} onClick={() => setChosen(entry.id)}>
           <span className="eyebrow">{formattedDate(entry.date)}</span>
