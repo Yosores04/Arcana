@@ -1,4 +1,5 @@
 import { useRef, useState } from 'react'
+import { JournalSelect } from '../components/journal/JournalSelect'
 import { ReadingDatePicker } from '../components/journal/ReadingDatePicker'
 import { ReadingDetails } from '../components/reading/ReadingDetails'
 import { ReadingSummary } from '../components/reading/ReadingSummary'
@@ -11,9 +12,12 @@ import { localDateKey } from '../lib/calendar'
 import { useJournal } from '../lib/journal'
 import type { Edition, JournalEntry } from '../types/tarot'
 import '../styles/archive.css'
+import '../styles/journal-filters.css'
 import '../styles/reading.css'
 
 const formattedDate = (date: string) => new Intl.DateTimeFormat(undefined, { dateStyle: 'long' }).format(new Date(date))
+const categoryOptions = [['all', 'All categories'], ...Object.entries(categories)] as const
+const orderOptions = [['newest', 'Newest first'], ['oldest', 'Oldest first']] as const
 function exportJournal(entries: JournalEntry[]) {
   const blob = new Blob([JSON.stringify({ version: 1, readings: entries }, null, 2)], { type: 'application/json' })
   const url = URL.createObjectURL(blob)
@@ -92,9 +96,9 @@ export default function Journal({ edition }: { edition: Edition }) {
       <a href="#/reading" className="button primary">Begin Your Reading <Symbol name="arrow" size={17}/></a><span className="folio-corners" aria-hidden="true"/>
     </div> : <div className="journal-layout">
       <aside className="journal-index">
-        <div className="field"><label htmlFor="journal-category">Category</label><select id="journal-category" value={category} onChange={(event) => setCategory(event.currentTarget.value)}><option value="all">All categories</option>{Object.entries(categories).map(([id, name]) => <option key={id} value={id}>{name}</option>)}</select></div>
+        <JournalSelect label="Category" value={category} options={categoryOptions} onChange={setCategory}/>
         <ReadingDatePicker value={date} readingDates={readingDates} onChange={setDate}/>
-        <div className="field"><label htmlFor="journal-order">Order</label><select id="journal-order" value={sort} onChange={(event) => setSort(event.currentTarget.value)}><option value="newest">Newest first</option><option value="oldest">Oldest first</option></select></div>
+        <JournalSelect label="Order" value={sort} options={orderOptions} onChange={setSort}/>
         <nav aria-label="Saved readings">{matching.map((entry) => <button key={entry.id} className="journal-link" type="button" aria-current={entry.id === current?.id ? 'true' : undefined} onClick={() => setChosen(entry.id)}>
           <span className="eyebrow">{formattedDate(entry.date)}</span>
           <strong>{findSpread(entry.spreadId)?.name}</strong>

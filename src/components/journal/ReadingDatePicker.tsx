@@ -71,7 +71,7 @@ export function ReadingDatePicker({ value, readingDates, onChange }: {
     setCursor(date)
   }
 
-  return <div className="field reading-calendar" ref={container}
+  return <div className="field journal-filter-control" ref={container}
     onBlur={(event) => {
       if (event.relatedTarget && !event.currentTarget.contains(event.relatedTarget)) setOpen(false)
     }}
@@ -82,7 +82,7 @@ export function ReadingDatePicker({ value, readingDates, onChange }: {
       }
     }}>
     <label id={id + '-label'} htmlFor={id + '-trigger'}>Reading date</label>
-    <button className="reading-date-trigger" id={id + '-trigger'} type="button" ref={trigger}
+    <button className="journal-filter-trigger" id={id + '-trigger'} type="button" ref={trigger}
       aria-labelledby={id + '-label ' + id + '-value'} aria-haspopup="dialog" aria-expanded={open}
       aria-controls={open ? id + '-popover' : undefined}
       onClick={() => {
@@ -96,7 +96,7 @@ export function ReadingDatePicker({ value, readingDates, onChange }: {
       </span>
       <Symbol name="calendar" size={19}/>
     </button>
-    {open && <div className="reading-calendar-popover" id={id + '-popover'} role="dialog" aria-label="Choose reading date">
+    {open && <div className="journal-filter-popover reading-calendar-popover" id={id + '-popover'} role="dialog" aria-label="Choose reading date">
       <div className="reading-calendar-header">
         <h2 id={id + '-month'} aria-live="polite">{monthLabel.format(cursor)}</h2>
         <div className="reading-calendar-arrows">
