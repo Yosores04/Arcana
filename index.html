@@ -8,10 +8,30 @@
     <link rel="icon" href="./seal.svg" type="image/svg+xml" />
     <link rel="manifest" href="./manifest.webmanifest" />
     <link rel="preload" href="./cards/backs/arcana-back.svg" as="image" />
+    <link rel="stylesheet" href="/fallback.css" />
     <title>ARCANA — The art of looking within</title>
   </head>
   <body>
-    <div id="root"></div>
+    <div id="root">
+      <main class="fallback-document startup-fallback">
+        <section class="fallback-scene">
+          <img src="./seal.svg" alt="" width="48" height="48" />
+          <p class="fallback-code">ARCANA · Page unavailable</p>
+          <h1>ARCANA couldn’t open</h1>
+          <p>Check your connection and reload the page.</p>
+          <div class="fallback-actions"><a href="./">Open ARCANA again</a></div>
+        </section>
+      </main>
+    </div>
+    <noscript>
+      <main class="fallback-document">
+        <section class="fallback-scene">
+          <p class="fallback-code">ARCANA</p>
+          <h1>JavaScript is turned off</h1>
+          <p>Enable JavaScript in your browser to open the deck and journal.</p>
+        </section>
+      </main>
+    </noscript>
     <script type="module" src="/src/main.tsx"></script>
   </body>
 </html>

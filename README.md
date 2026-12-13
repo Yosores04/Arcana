@@ -174,7 +174,7 @@ The application is designed to minimize unnecessary computational overhead witho
 
 ### Prerequisites
 
-- Node.js 20.17 or later
+- Node.js 22 LTS (22.13 or later)
 - npm
 - A modern web browser
 
@@ -195,6 +195,8 @@ Start the development server:
 Open the local URL provided by Vite.
 
 See the [development guide](docs/DEVELOPMENT.md) for the architecture, artwork tooling, and verification commands.
+
+Cloudflare Pages setup, live security checks, and release recovery are covered in the [deployment guide](docs/DEPLOYMENT.md).
 
 ### Production Build
 

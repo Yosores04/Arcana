@@ -1,0 +1,38 @@
+name: Verify ARCANA
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        with:
+          node-version-file: .node-version
+          package-manager-cache: false
+      - run: npm ci
+      - run: npm audit
+      - run: npm run lint
+      - run: npm test
+      - run: npm run art:validate
+      - run: npm run build
+      - run: npx playwright install --with-deps chromium
+      - name: Verify production browser workflows
+        env:
+          ARCANA_URL: http://127.0.0.1:4173/
+          ARCANA_OFFLINE: '1'
+        run: |
+          ./node_modules/.bin/vite preview --host 127.0.0.1 --strictPort > preview.log 2>&1 &
+          trap 'kill $!' EXIT
+          curl --retry 10 --retry-connrefused --silent --show-error --fail "$ARCANA_URL" --output /dev/null
+          npm run test:browser

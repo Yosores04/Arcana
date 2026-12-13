@@ -7,8 +7,9 @@ const url = process.env.ARCANA_URL ?? 'http://127.0.0.1:5173/'
 const screenshots = process.env.ARCANA_SCREENSHOTS
 const browserOptions = { executablePath: process.env.ARCANA_BROWSER }
 const desktopOptions = { viewport: { width: 1440, height: 900 }, acceptDownloads: true }
+const production = process.env.ARCANA_OFFLINE === '1'
 const browser = await chromium.launch(browserOptions)
-const installedContext = process.env.ARCANA_OFFLINE === '1'
+const installedContext = production
   ? await chromium.launchPersistentContext('', { ...browserOptions, ...desktopOptions }) : undefined
 const errors = []
 
@@ -17,6 +18,17 @@ async function open(options, existingContext) {
   const page = await context.newPage()
   page.on('pageerror', (error) => errors.push(error.message))
   page.on('response', (response) => { if (response.status() >= 400) errors.push(response.status() + ' ' + response.url()) })
+  if (production) {
+    page.on('console', (message) => {
+      if (message.type() === 'error' && message.text().includes('Content Security Policy')) errors.push(message.text())
+    })
+    page.on('request', (request) => {
+      const resource = new URL(request.url())
+      if (['http:', 'https:'].includes(resource.protocol) && resource.origin !== new URL(url).origin) {
+        errors.push('Unexpected external request to ' + resource.origin)
+      }
+    })
+  }
   await page.goto(url)
   return page
 }
@@ -48,6 +60,66 @@ async function audit(page, name) {
   assert.deepEqual(result.violations.map(({ id, nodes }) => ({ id, elements: nodes.map(({ target, failureSummary }) => [target, failureSummary]) })), [], name)
   const viewportFits = await page.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth)
   assert(viewportFits, name + ' fits the viewport')
+}
+
+async function verifyRecovery() {
+  const context = await browser.newContext({ ...desktopOptions, serviceWorkers: 'block' })
+  try {
+    const page = await context.newPage()
+    const response = await page.goto(new URL('missing/page', url).href)
+    assert.equal(response.status(), 404)
+    assert.equal(response.headers()['x-content-type-options'], 'nosniff')
+    assert.equal(response.headers()['x-frame-options'], 'DENY')
+    assert.equal(response.headers()['referrer-policy'], 'no-referrer')
+    assert.match(response.headers()['strict-transport-security'], /max-age=\d+/)
+    assert.match(response.headers()['permissions-policy'], /camera=\(\)/)
+    assert.match(response.headers()['content-security-policy'], /default-src 'none'/)
+    assert.match(response.headers()['content-security-policy'], /frame-ancestors 'none'/)
+    assert.equal(await page.locator('.fallback-scene').evaluate((element) => getComputedStyle(element).display), 'grid')
+    await heading(page, 'Page not found').waitFor()
+    await audit(page, 'Missing URL')
+    await screen(page, 'not-found')
+    await page.getByRole('link', { name: 'Explore the deck' }).click()
+    await heading(page, 'The Deck').waitFor()
+    await page.goto(new URL('#/unknown', url).href)
+    await heading(page, 'Page not found').waitFor()
+    await page.goto(new URL('#/deck/missing-card', url).href)
+    await heading(page, 'Card not found').waitFor()
+    await page.getByRole('link', { name: 'Return home' }).click()
+    await heading(page, 'ARCANA').waitFor()
+
+    const home = await context.request.get(url)
+    assert.match(home.headers()['content-security-policy'], /script-src 'self'/)
+    assert.match(home.headers()['cache-control'], /no-cache/)
+    const worker = await context.request.get(new URL('sw.js', url).href)
+    assert.match(worker.headers()['cache-control'], /no-cache/)
+
+    const asset = new URL('assets/missing-build-chunk.js', url)
+    assert.equal((await context.request.get(asset.href)).status(), 404)
+    const deckChunk = '**/assets/Deck-*.js'
+    await page.route(deckChunk, (route) => route.abort('failed'))
+    await page.goto(new URL('?recovery-check=1#/deck', url).href)
+    await heading(page, 'This page couldn’t open').waitFor()
+    await audit(page, 'Failed route load')
+    await page.unroute(deckChunk)
+    await button(page, 'Reload page').click()
+    await heading(page, 'The Deck').waitFor()
+
+    await page.route('**/assets/index-*.js', (route) => route.abort('failed'))
+    await page.goto(new URL('?bootstrap-check=1', url).href)
+    await heading(page, 'ARCANA couldn’t open').waitFor({ timeout: 10_000 })
+  } finally {
+    await context.close()
+  }
+
+  const scriptless = await browser.newContext({ javaScriptEnabled: false })
+  try {
+    const page = await scriptless.newPage()
+    await page.goto(url)
+    await heading(page, 'JavaScript is turned off').waitFor()
+  } finally {
+    await scriptless.close()
+  }
 }
 
 try {
@@ -192,14 +264,24 @@ try {
   assert.equal(exported.readings[0].focus, 'readiness')
   assert.equal(exported.readings[0].intention, intention)
   assert.equal(new Set(exported.readings[0].cards.map(({ cardId }) => cardId)).size, 3)
-  if (process.env.ARCANA_OFFLINE === '1') {
+  if (production) {
     await desktop.waitForFunction(() => navigator.serviceWorker.controller !== null)
     const devtools = await desktop.context().newCDPSession(desktop)
     const { installabilityErrors: installErrors } = await devtools.send('Page.getInstallabilityErrors')
     assert.deepEqual(installErrors, [], 'Chrome recognizes ARCANA as installable')
+    const offlinePage = await desktop.context().newPage()
+    assert.equal((await offlinePage.goto(new URL('missing/online', url).href)).status(), 404)
+    await heading(offlinePage, 'Page not found').waitFor()
     await desktop.context().setOffline(true)
     await desktop.reload()
     await desktop.getByText('A revised note.').waitFor()
+    const offlineResponse = await offlinePage.goto(new URL('missing/offline', url).href)
+    assert.equal(offlineResponse.status(), 503)
+    assert(offlineResponse.fromServiceWorker(), 'The installed app supplies connection recovery')
+    await heading(offlinePage, 'This page is unavailable').waitFor()
+    await offlinePage.getByRole('link', { name: 'Open ARCANA' }).click()
+    await heading(offlinePage, 'ARCANA').waitFor()
+    await offlinePage.close()
     await desktop.context().setOffline(false)
   }
   await button(desktop, 'Delete reading').click()
@@ -287,6 +369,10 @@ try {
   }
   assert.deepEqual(errors, [])
   console.log('Verified desktop and mobile workflows, accessibility, journal persistence and export, and all 78 archive cards.')
+  if (production) {
+    await verifyRecovery()
+    console.log('Verified production headers, missing pages and assets, offline recovery, and failed route loading.')
+  }
 } finally {
   await installedContext?.close()
   await browser.close()

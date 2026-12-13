@@ -6,5 +6,12 @@ export default ts.config(
   { ignores: ['dist/**', 'public/**', '.work/**', '.artwork/**', '.npm-cache/**', '.browser/**'] },
   { ...js.configs.recommended, files: ['src/**/*.{ts,tsx}'] },
   ...ts.configs.recommended,
-  { files: ['src/**/*.{ts,tsx}'], plugins: { 'react-hooks': hooks }, rules: hooks.configs.recommended.rules },
+  {
+    files: ['src/**/*.{ts,tsx}'],
+    plugins: { 'react-hooks': hooks },
+    rules: {
+      'react-hooks/rules-of-hooks': 'error',
+      'react-hooks/exhaustive-deps': 'warn',
+    },
+  },
 )

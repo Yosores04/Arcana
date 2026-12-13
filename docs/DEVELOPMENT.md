@@ -6,7 +6,7 @@ Tarot readings are symbolic prompts for reflection and entertainment. ARCANA gen
 
 ## Run locally
 
-Install Node.js 20.17 or later, preferably a current LTS release, and run the following from the project directory.
+Install Node.js 22 LTS (22.13 or later) and run the following from the project directory.
 
 ```bash
 npm ci
@@ -20,7 +20,7 @@ npm run build
 npm run preview
 ```
 
-Deploy the contents of `dist/` to a static HTTPS host. Hash-based routes support direct links to the reading, archive, journal, and individual cards on hosts without rewrite configuration. Service workers require HTTPS or localhost. Install from the browser or from About when an install prompt is available.
+Deploy the contents of `dist/` to a static HTTPS host. Hash-based routes support direct links to the reading, archive, journal, and individual cards on hosts without rewrite configuration. Service workers require HTTPS or localhost. Install from the browser or from About when an install prompt is available. [Launch and hosting guide](DEPLOYMENT.md)
 
 ## Features
 
@@ -98,9 +98,9 @@ npm run art:validate
 npm run build
 ```
 
-The engine suite covers deck composition, Fisher–Yates permutations, all six spreads, orientations, invalid actions, undo, contextual interpretation, and recovery from damaged journal records.
+The unit suite covers deck composition, Fisher–Yates permutations, all six spreads, orientations, invalid actions, undo, contextual interpretation, recovery from damaged journal records, and route parsing.
 
-For browser verification, run `npx playwright install chromium`, start the Vite server, and run `npm run test:browser`. You can set `ARCANA_BROWSER` to a local Chromium executable instead. Set `ARCANA_URL` to test a different server and `ARCANA_OFFLINE=1` to include the production service worker check. The workflow covers desktop and mobile reading ceremonies, deck filtering and editions, keyboard navigation, journal persistence and export, and axe accessibility audits.
+For browser verification, run `npx playwright install chromium`, start the Vite server, and run `npm run test:browser`. You can set `ARCANA_BROWSER` to a local Chromium executable instead. Set `ARCANA_URL` to test a different server and `ARCANA_OFFLINE=1` to include the production service worker and hosting checks. The workflow covers desktop and mobile reading ceremonies, deck filtering and editions, keyboard navigation, journal persistence and export, and axe accessibility audits.
 
 ## Limitations and roadmap
 
