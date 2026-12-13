@@ -2,17 +2,19 @@ import { useEffect, useState } from 'react'
 import type { Edition } from '../types/tarot'
 
 const editionKey = 'arcana.edition.v1'
+export const defaultEdition: Edition = 'classic'
 
 export function useEdition() {
   const [edition, setEdition] = useState<Edition>(() => {
-    try { return localStorage.getItem(editionKey) === 'classic' ? 'classic' : 'noir' }
-    catch { return 'noir' }
+    try { return localStorage.getItem(editionKey) === 'noir' ? 'noir' : defaultEdition }
+    catch { return defaultEdition }
   })
-  useEffect(() => {
-    try { localStorage.setItem(editionKey, edition) }
+  function chooseEdition(next: Edition) {
+    setEdition(next)
+    try { localStorage.setItem(editionKey, next) }
     catch { /* The current appearance still works for this visit. */ }
-  }, [edition])
-  return [edition, setEdition] as const
+  }
+  return [edition, chooseEdition] as const
 }
 
 export function useReducedMotion() {

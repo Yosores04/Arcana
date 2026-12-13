@@ -17,10 +17,10 @@ export function Header({ route, edition, onEdition }: { route: string; edition: 
       {links.map(([id, label]) => <a key={id} href={id === 'home' ? '#/' : '#/' + id} onClick={() => setOpen(false)} aria-current={route === id ? 'page' : undefined}>{label}</a>)}
     </nav>
     <details className="edition-menu">
-      <summary aria-label={'Deck edition, ' + edition}><Symbol name="moon" size={15}/><span>{edition}</span><Symbol name="chevron" size={12}/></summary>
+      <summary aria-label={'Deck edition, ' + edition}><Symbol name={edition === 'classic' ? 'sun' : 'moon'} size={15}/><span>{edition}</span><Symbol name="chevron" size={12}/></summary>
       <fieldset>
         <legend>Deck edition</legend>
-        {(['noir', 'classic'] as const).map((option) => <label key={option}><input type="radio" name="edition" checked={edition === option} onChange={(event) => {
+        {(['classic', 'noir'] as const).map((option) => <label key={option}><input type="radio" name="edition" checked={edition === option} onChange={(event) => {
           onEdition(option)
           const menu = event.currentTarget.closest('details')
           if (menu) {

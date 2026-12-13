@@ -1,5 +1,6 @@
 import { useState } from 'react'
 import { backPath, illustrationPath } from '../../lib/assets'
+import { defaultEdition } from '../../lib/preferences'
 import type { Edition, Orientation, TarotCard as TarotCardData } from '../../types/tarot'
 import { Symbol } from '../ornaments/Symbols'
 
@@ -45,7 +46,7 @@ interface CardProps {
   className?: string
 }
 
-export function TarotCard({ card, edition = 'noir', orientation = 'upright', faceDown = false, size = 'standard', eager, onReady, imageSizes, priority, selected, label, onClick, disabled, className = '' }: CardProps) {
+export function TarotCard({ card, edition = defaultEdition, orientation = 'upright', faceDown = false, size = 'standard', eager, onReady, imageSizes, priority, selected, label, onClick, disabled, className = '' }: CardProps) {
   const classes = 'tarot-card ' + className + (faceDown ? ' is-face-down' : '') + (selected ? ' is-selected' : '') + (!card ? ' back-only' : '')
   const content = <span className="card-turn">
     <span className="card-back" aria-hidden="true"><img src={backPath} alt="" draggable={false}/></span>

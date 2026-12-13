@@ -26,7 +26,7 @@ Deploy the contents of `dist/` to a static HTTPS host. Hash-based routes support
 
 - Six spreads from a single-card Daily Reflection to the ten-card Celtic Cross.
 - An optional intention and reading focus, randomized shuffle, face-down selection with undo, individual reveals, and position-aware interpretation.
-- All 78 Rider–Waite–Smith cards with Noir and Classic visual editions. Switching artwork preserves card identities and orientations.
+- All 78 Rider–Waite–Smith cards with Classic as the default and Noir available in the edition menu. The reader’s saved edition takes priority.
 - A searchable illustrated archive with arcana and suit filters, card symbolism, and upright and reversed readings.
 - A local journal with saved spreads, editable reflections, date and category filters, deletion, and JSON export.
 - Responsive layouts, keyboard access, and reduced-motion support.
