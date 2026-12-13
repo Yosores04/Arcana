@@ -1,8 +1,10 @@
 import { useRef, useState } from 'react'
 import { ReadingDetails } from '../components/reading/ReadingDetails'
-import { Divider, Symbol } from '../components/ornaments/Symbols'
+import { ReadingSummary } from '../components/reading/ReadingSummary'
+import { Symbol } from '../components/ornaments/Symbols'
 import { categories, findSpread } from '../data/spreads'
-import { combine, interpret } from '../engine/interpretation'
+import { suggestFocus } from '../engine/focus'
+import { interpret } from '../engine/interpretation'
 import { reflectionLimit } from '../engine/reading'
 import { useJournal } from '../lib/journal'
 import type { Edition, JournalEntry } from '../types/tarot'
@@ -40,17 +42,16 @@ function Entry({ entry, edition, onSave, onDelete }: {
   const dialog = useRef<HTMLDialogElement>(null)
   const spread = findSpread(entry.spreadId)
   if (!spread) return null
-  const reading = interpret(entry.cards, spread, entry.category)
+  const lens = { intention: entry.intention, category: entry.category, focus: entry.focus ?? suggestFocus(entry.intention) }
+  const reading = interpret(entry.cards, spread, lens)
   return <section className="journal-entry">
     <div className="entry-heading">
       <div><p className="eyebrow">{formattedDate(entry.date)} · {categories[entry.category]}</p><h2>{spread.name}</h2></div>
       <button className="text-button" type="button" onClick={() => dialog.current?.showModal()}>Delete reading</button>
     </div>
-    {entry.intention && <p className="entry-intention">“{entry.intention}”</p>}
+    <ReadingSummary reading={reading} lens={lens}/>
     <ReadingDetails reading={reading} active={active} edition={edition} onNavigate={setActive}/>
     <div className="entry-reflection panel">
-      <h3>The cards together</h3>{combine(reading, entry.category).map((text) => <p key={text}>{text}</p>)}
-      <Divider/>
       <h3>Journal entry</h3>
       {editing ? <form onSubmit={(event) => {
         event.preventDefault()

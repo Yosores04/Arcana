@@ -3,7 +3,8 @@ import { spreads } from '../data/spreads'
 import { decodeJournal } from '../lib/journal'
 import type { ReadingSession } from '../types/tarot'
 import { cardIndex, cards, randomizedDeck, shuffle } from './deck'
-import { combine, interpret } from './interpretation'
+import { suggestFocus } from './focus'
+import { interpret, synthesize } from './interpretation'
 import { createEntry, drawnCards, intentionLimit, readingReducer } from './reading'
 
 const date = '2026-12-13T00:00:00.000Z'
@@ -70,7 +71,7 @@ describe('reading state', () => {
     expect(session.stage).toBe('reflection')
     expect(result).toHaveLength(spread.positions.length)
     expect(new Set(result.map(({ cardId }) => cardId)).size).toBe(result.length)
-    expect(interpret(result, spread, session.category).map(({ position }) => position)).toEqual(spread.positions)
+    expect(interpret(result, spread, session).map(({ position }) => position)).toEqual(spread.positions)
   })
 
   it('rejects impossible stages and shuffles with cards missing or repeated', () => {
@@ -107,17 +108,58 @@ describe('reading state', () => {
 })
 
 describe('interpretations and journal validation', () => {
+  it.each([
+    ['Why am I afraid to move?', 'feeling'],
+    ['How do I know if I’m ready to move?', 'readiness'],
+    ['Why am I hesitating to change jobs?', 'decision'],
+    ['How can I get better at my current job?', 'action'],
+    ['Why do I keep choosing the same kind of work?', 'pattern'],
+    ['Will my ex come back?', 'uncertainty'],
+    ['Will my ex come back? Should I move?', 'open'],
+    ['There are pictures on my desk', 'open'],
+    ['', 'open'],
+  ])('suggests %s → %s', (question, focus) => {
+    expect(suggestFocus(question)).toBe(focus)
+  })
+
   it('honors the card orientation, spread position, and category', () => {
     const draw = { cardId: '18-the-moon', orientation: 'reversed' } as const
     const card = cardIndex.get(draw.cardId)!
-    const reading = interpret([draw, { cardId: '19-the-sun', orientation: 'upright' }], spreads[1], 'career')
+    const lens = { intention: 'Why am I hesitating to change jobs?', focus: 'decision', category: 'career' } as const
+    const reading = interpret([draw, { cardId: '19-the-sun', orientation: 'upright' }], spreads[1], lens)
     expect(reading[0].meaning).toEqual(card.reversed)
     expect(reading[0].keywords).toEqual(card.reversedKeywords)
-    expect(reading[0].context).toContain(spreads[1].positions[0].prompt)
+    expect(reading[0].positionNote).toContain('earlier influence')
+    expect(reading[0].positionNote).toContain(card.reversedKeywords[0])
     expect(reading[0].context).toContain(card.career)
     expect(reading[0].question).toEqual(card.reflection[1])
     expect(reading[1].meaning).toEqual(cardIndex.get('19-the-sun')?.upright)
-    expect(combine(reading, 'career').join(' ')).toContain('your work')
+    expect(synthesize(reading, lens)?.nextStep).toContain('next role')
+  })
+
+  it('gives the same draw a different takeaway and next step for different questions', () => {
+    const draw = [{ cardId: '18-the-moon', orientation: 'upright' }] as const
+    const read = (intention: string) => {
+      const lens = { intention, focus: suggestFocus(intention), category: 'general' } as const
+      return synthesize(interpret([...draw], spreads[0], lens), lens)!
+    }
+    const fear = read('Why am I afraid to move?')
+    const ready = read('How do I know if I’m ready to move?')
+    expect(fear.insight).toContain('feeling')
+    expect(ready.insight).toContain('readiness')
+    expect(fear.nextStep).toContain('fear losing in the move')
+    expect(ready.nextStep).toContain('unknown about the move')
+    expect(fear).not.toEqual(ready)
+  })
+
+  it('preserves manual focus choices and accepts saved readings from the prior version', () => {
+    const initial = start()
+    const framed = readingReducer(initial, { type: 'intention', intention: 'Will my ex come back?', category: 'relationships', focus: 'feeling' })
+    expect(framed?.focus).toBe('feeling')
+    const { focus, ...legacy } = createEntry(complete(), '', date)!
+    expect(focus).toBeDefined()
+    expect(decodeJournal(JSON.stringify([legacy])).entries).toEqual([legacy])
+    expect(decodeJournal(JSON.stringify([{ ...legacy, focus: 'invalid' }])).issue).toBe('damaged')
   })
 
   it('saves completed entry data and filters damaged history without losing valid entries', () => {

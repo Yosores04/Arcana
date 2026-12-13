@@ -1,6 +1,7 @@
 import { useEffect, useState } from 'react'
 import { findSpread } from '../data/spreads'
 import { validDraw } from '../engine/deck'
+import { validFocus } from '../engine/focus'
 import { intentionLimit, reflectionLimit, validCategory } from '../engine/reading'
 import type { JournalEntry } from '../types/tarot'
 
@@ -16,6 +17,7 @@ export function validJournalEntry(value: unknown): value is JournalEntry {
     && typeof entry.id === 'string' && entry.id.length > 0 && entry.id.length < 100
     && typeof entry.date === 'string' && !Number.isNaN(Date.parse(entry.date))
     && validCategory(entry.category)
+    && (entry.focus === undefined || validFocus(entry.focus))
     && typeof entry.intention === 'string' && entry.intention.length <= intentionLimit
     && typeof entry.reflection === 'string' && entry.reflection.length <= reflectionLimit)
 }

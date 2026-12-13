@@ -1,6 +1,7 @@
 import { categories, findSpread } from '../data/spreads'
-import type { Category, DrawnCard, JournalEntry, ReadingSession, Spread } from '../types/tarot'
+import type { Category, DrawnCard, JournalEntry, ReadingFocus, ReadingSession, Spread } from '../types/tarot'
 import { cards, validDraw } from './deck'
+import { suggestFocus, validFocus } from './focus'
 
 export const intentionLimit = 280
 export const reflectionLimit = 4000
@@ -8,7 +9,7 @@ export const validCategory = (value: unknown): value is Category => typeof value
 
 export type ReadingAction =
   | { type: 'begin'; spread: Spread; id: string; date: string }
-  | { type: 'intention'; intention: string; category: Category }
+  | { type: 'intention'; intention: string; category: Category; focus?: ReadingFocus }
   | { type: 'shuffled'; deck: DrawnCard[] }
   | { type: 'toggle'; index: number }
   | { type: 'confirm' }
@@ -25,7 +26,7 @@ export function readingReducer(state: ReadingSession | null, action: ReadingActi
     if (state || !spread || !action.id || Number.isNaN(Date.parse(action.date))) return state
     return {
       id: action.id, startedAt: action.date, spreadId: spread.id, category: spread.category,
-      stage: 'intention', intention: '', deck: [], selected: [], revealed: 0, active: 0,
+      stage: 'intention', intention: '', focus: 'open', deck: [], selected: [], revealed: 0, active: 0,
     }
   }
   if (!state) return state
@@ -33,9 +34,12 @@ export function readingReducer(state: ReadingSession | null, action: ReadingActi
   if (!spread) return state
   const count = spread.positions.length
   switch (action.type) {
-    case 'intention':
-      return state.stage === 'intention' && validCategory(action.category) && typeof action.intention === 'string'
-        ? { ...state, stage: 'shuffle', intention: action.intention.trim().slice(0, intentionLimit), category: action.category } : state
+    case 'intention': {
+      if (state.stage !== 'intention' || !validCategory(action.category) || typeof action.intention !== 'string'
+        || (action.focus !== undefined && !validFocus(action.focus))) return state
+      const intention = action.intention.trim().slice(0, intentionLimit)
+      return { ...state, stage: 'shuffle', intention, category: action.category, focus: action.focus ?? suggestFocus(intention) }
+    }
     case 'shuffled':
       return state.stage === 'shuffle' && action.deck.length === cards.length && action.deck.every(validDraw)
         && new Set(action.deck.map(({ cardId }) => cardId)).size === cards.length
@@ -69,6 +73,6 @@ export function createEntry(session: ReadingSession, reflection: string, date = 
   if (session.stage !== 'reflection') return null
   return {
     id: session.id, date, spreadId: session.spreadId, category: session.category,
-    intention: session.intention, cards: drawnCards(session), reflection: reflection.trim().slice(0, reflectionLimit),
+    intention: session.intention, focus: session.focus, cards: drawnCards(session), reflection: reflection.trim().slice(0, reflectionLimit),
   }
 }

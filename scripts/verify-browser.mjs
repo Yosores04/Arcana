@@ -63,8 +63,12 @@ try {
   await screen(desktop, 'spread-selection')
   await desktop.getByText('Past, Present, Future', { exact: true }).click()
   await button(desktop, 'Begin This Spread').click()
-  await desktop.getByLabel('Your intention (optional)').fill('Where can I make more space?')
-  await desktop.getByLabel('Focus of the reading').selectOption('growth')
+  const intention = 'Why am I hesitating to change jobs?'
+  await desktop.getByLabel('Your intention (optional)').fill(intention)
+  const focus = desktop.getByLabel('How to approach it')
+  assert.equal(await focus.locator('option:checked').textContent(), 'Suggested · Explore a decision')
+  await focus.selectOption('readiness')
+  await desktop.getByLabel('Topic', { exact: true }).selectOption('career')
   await button(desktop, 'Continue to Shuffle').click()
   await button(desktop, 'Shuffle the Deck').dblclick()
   await heading(desktop, 'Draw your cards').waitFor()
@@ -83,6 +87,10 @@ try {
     await button(desktop, index < 2 ? 'Next Card' : 'Read the Spread').click()
   }
   await heading(desktop, 'Read the spread').waitFor()
+  await heading(desktop, '“' + intention + '”').waitFor()
+  await desktop.getByText('Name one condition that would help you feel ready to change jobs', { exact: false }).waitFor()
+  assert.equal(await desktop.locator('.ceremony h1').count(), 1, 'Only the current ceremony stage is displayed')
+  await desktop.getByText('How the cards connect', { exact: true }).click()
   const first = await desktop.locator('.inspection h2').textContent()
   assert.equal(first, lastRevealed, 'The final revealed card carries into interpretation')
   await button(desktop, 'Previous card').press('Enter')
@@ -91,6 +99,8 @@ try {
     return title && title !== name
   }, first)
   assert.notEqual(await desktop.locator('.inspection h2').textContent(), first)
+  await desktop.getByText('Explore the illustration', { exact: true }).click()
+  await desktop.getByRole('link', { name: 'View this card in The Deck' }).waitFor()
   await audit(desktop, 'Card interpretation')
   await screen(desktop, 'interpretation')
   const transitions = await desktop.evaluate(() => document.startViewTransition ? window.arcanaTransitions : null)
@@ -132,7 +142,9 @@ try {
   for await (const part of await download.createReadStream()) parts.push(part)
   const exported = JSON.parse(Buffer.concat(parts).toString())
   assert.equal(exported.readings[0].reflection, 'A revised note.')
-  assert.equal(exported.readings[0].category, 'growth')
+  assert.equal(exported.readings[0].category, 'career')
+  assert.equal(exported.readings[0].focus, 'readiness')
+  assert.equal(exported.readings[0].intention, intention)
   assert.equal(new Set(exported.readings[0].cards.map(({ cardId }) => cardId)).size, 3)
   if (process.env.ARCANA_OFFLINE === '1') {
     await desktop.waitForFunction(() => navigator.serviceWorker.controller !== null)
@@ -158,6 +170,22 @@ try {
   })
   await heading(desktop, 'No saved readings').waitFor()
   assert.equal(new URL(desktop.url()).hash, '#/journal', 'Rapid navigation ends on the latest route')
+  await desktop.evaluate(() => {
+    localStorage.setItem('arcana.journal.v1', JSON.stringify([{
+      id: 'older-reading', date: new Date().toISOString(), spreadId: 'daily', category: 'general',
+      intention: 'Why am I afraid to move?', reflection: '', cards: [{ cardId: '18-the-moon', orientation: 'reversed' }],
+    }]))
+  })
+  await desktop.reload()
+  await desktop.getByText('Name one thing you fear losing in the move', { exact: false }).waitFor()
+  const artworkMarker = button(desktop, 'Look closer: The path')
+  await artworkMarker.focus()
+  await desktop.keyboard.press('Enter')
+  await heading(desktop, 'The path').waitFor()
+  assert.equal(await artworkMarker.getAttribute('aria-pressed'), 'true')
+  assert.equal(await artworkMarker.evaluate((marker) => marker.style.top), '26%', 'Reversed artwork mirrors the annotated coordinates')
+  await audit(desktop, 'Annotated illustration')
+  await screen(desktop, 'artwork-detail')
   console.log('Desktop reading, archive, journal, and accessibility checks passed.')
 
   const mobile = await open({ viewport: { width: 390, height: 844 }, isMobile: true, hasTouch: true, reducedMotion: 'reduce' })

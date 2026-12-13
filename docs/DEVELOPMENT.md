@@ -2,7 +2,7 @@
 
 ARCANA is an interactive tarot atlas, reading ceremony, and private journal. Its frontispiece pairs a procedural astronomical diagram with Pamela Colman Smith’s historical artwork. The interface moves from a dark folio to a parchment card table and back to a detailed, dark reading room.
 
-Tarot readings are symbolic prompts for reflection and entertainment. ARCANA generates them from the deck’s written meanings and spread guides in the browser.
+Tarot readings are symbolic prompts for reflection and entertainment. ARCANA generates them in the browser from the deck’s written meanings, spread guides, and the reader’s chosen approach.
 
 ## Run locally
 

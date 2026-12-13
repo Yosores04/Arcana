@@ -1,21 +1,58 @@
-import { Astrolabe, Divider, Symbol } from '../ornaments/Symbols'
+import { useId, useState } from 'react'
+import { Astrolabe, Symbol } from '../ornaments/Symbols'
 import { TarotCard } from '../cards/TarotCard'
+import { cardDetails } from '../../data/card-details'
 import { changeScene } from '../../lib/motion'
 import type { Edition, Interpretation } from '../../types/tarot'
 
-export function CardDetails({ item }: { item: Interpretation }) {
-  const { draw, card, position, meaning, context, keywords, question } = item
+function CardDetails({ item }: { item: Interpretation }) {
+  const { draw, card, position, meaning, takeaway, context, positionNote, keywords, question } = item
   return <>
     <p className="eyebrow">{position.name} · {draw.orientation}</p>
     <h2 className="card-title">{card.name}</h2>
     <p className="card-meta">{card.rank} <span>◇</span> {card.arcana} Arcana{card.suit ? ' · ' + card.suit : ''}</p>
-    <div className="keyword-strip" aria-label="Keywords">{keywords.map((keyword) => <span key={keyword}>{keyword}</span>)}</div>
-    <p className="card-meaning">{meaning}</p>
-    <h3>In this position</h3><p>{context}</p>
-    <h3>Symbolism</h3><p>{card.symbolism}</p>
-    <Divider/>
-    <blockquote>{question}</blockquote>
+    <p className="card-meaning">{takeaway}</p>
+    <div className="card-deep-reading">
+      <details>
+        <summary>Why this card here?</summary>
+        {meaning !== takeaway && <p>{meaning}</p>}
+        <p>{positionNote} {context}</p>
+        <blockquote>{question}</blockquote>
+      </details>
+      <details>
+        <summary>Explore the illustration</summary>
+        <p>{card.description}</p><p>{card.symbolism}</p>
+        <div className="keyword-strip" aria-label="Keywords">{keywords.map((keyword) => <span key={keyword}>{keyword}</span>)}</div>
+        <a className="text-button" href={'#/deck/' + card.id}>View this card in The Deck</a>
+      </details>
+    </div>
   </>
+}
+
+function IllustratedCard({ item, edition }: { item: Interpretation; edition: Edition }) {
+  const [active, setActive] = useState<number | null>(null)
+  const description = useId()
+  const markers = cardDetails[item.card.id]?.artwork ?? []
+  const detail = active === null ? undefined : markers[active]
+  const reversed = item.draw.orientation === 'reversed'
+  return <div className="inspection-plate">
+    <div className="inspection-art featured-card">
+      <TarotCard card={item.card} orientation={item.draw.orientation} edition={edition} size="detailed" eager/>
+      {markers.map(({ name, x, y }, index) => <button
+        className="artwork-marker" type="button" key={name}
+        aria-label={'Look closer: ' + name} aria-pressed={index === active} aria-controls={description}
+        style={{ left: (reversed ? 100 - x : x) + '%', top: (reversed ? 100 - y : y) + '%' }}
+        onClick={() => setActive((current) => current === index ? null : index)}
+      ><span>{index + 1}</span></button>)}
+    </div>
+    {markers.length > 0 && <div id={description} className="artwork-note" aria-live="polite">
+      {detail ? <>
+        <h3>{detail.name}</h3>
+        <p>{detail.explanation}</p>
+        <p className="artwork-context"><strong>{item.position.name} · {item.draw.orientation}</strong> {item.positionNote} {item.meaning}</p>
+      </> : <p className="muted">Select a number on the card to look closer.</p>}
+    </div>}
+  </div>
 }
 
 export function ReadingDetails({ reading, active, edition, onNavigate }: {
@@ -35,9 +72,7 @@ export function ReadingDetails({ reading, active, edition, onNavigate }: {
         <span><small>{position.name}</small><strong>{card.name}</strong></span>
       </button>)}
     </nav>
-    <div className="inspection-art featured-card" key={current.card.id}>
-      <TarotCard card={current.card} orientation={current.draw.orientation} edition={edition} size="detailed" eager/>
-    </div>
+    <IllustratedCard item={current} edition={edition} key={current.card.id}/>
     <div className="inspection-symbol"><Astrolabe/></div>
     <div className="inspection-copy">
       {reading.length > 1 && <div className="card-pagination">

@@ -2,16 +2,18 @@ import { useEffect, useReducer, useRef, useState } from 'react'
 import { TarotCard } from '../components/cards/TarotCard'
 import { Astrolabe, Symbol } from '../components/ornaments/Symbols'
 import { ReadingDetails } from '../components/reading/ReadingDetails'
+import { ReadingSummary } from '../components/reading/ReadingSummary'
 import { Reveal } from '../components/reading/Reveal'
 import { Selection } from '../components/reading/Selection'
 import { Shuffle } from '../components/reading/Shuffle'
 import { categories, findSpread, spreads } from '../data/spreads'
 import { cardIndex } from '../engine/deck'
-import { combine, interpret } from '../engine/interpretation'
+import { focusLabels, suggestFocus, validFocus } from '../engine/focus'
+import { interpret } from '../engine/interpretation'
 import { createEntry, drawnCards, intentionLimit, readingReducer, reflectionLimit, validCategory } from '../engine/reading'
 import { saveEntry } from '../lib/journal'
 import { changeScene } from '../lib/motion'
-import type { Category, Edition, ReadingSession, Spread } from '../types/tarot'
+import type { Category, Edition, ReadingFocus, ReadingSession, Spread } from '../types/tarot'
 import '../styles/reading.css'
 
 const stages: Record<ReadingSession['stage'], { title: string; step: string; guidance: string }> = {
@@ -48,6 +50,7 @@ export default function Reading({ edition }: { edition: Edition }) {
   const [session, dispatch] = useReducer(readingReducer, null)
   const [intention, setIntention] = useState('')
   const [category, setCategory] = useState<Category>('general')
+  const [chosenFocus, setChosenFocus] = useState<ReadingFocus | null>(null)
   const [reflection, setReflection] = useState('')
   const [saveStatus, setSaveStatus] = useState('')
   const heading = useRef<HTMLHeadingElement>(null)
@@ -71,13 +74,15 @@ export default function Reading({ edition }: { edition: Edition }) {
   if (!session || !spread) return <ChooseSpread edition={edition} onBegin={(selection) => {
     setIntention('')
     setCategory(selection.category)
+    setChosenFocus(null)
     setReflection('')
     setSaveStatus('')
     advance({ type: 'begin', spread: selection, id: crypto.randomUUID(), date: new Date().toISOString() })
   }}/>
 
   const current = stages[session.stage]
-  const result = interpret(drawnCards(session), spread, session.category)
+  const result = interpret(drawnCards(session), spread, session)
+  const suggested = session.stage === 'intention' ? suggestFocus(intention) : 'open'
   const light = session.stage === 'select' || session.stage === 'intention'
   const stageNames = Object.keys(stages)
   return <section className={'ceremony ' + (light ? 'parchment ' : '') + 'stage-' + session.stage}>
@@ -85,18 +90,32 @@ export default function Reading({ edition }: { edition: Edition }) {
       <ol>{Object.entries(stages).map(([key, part], index) => <li key={key} aria-current={key === session.stage ? 'step' : undefined} className={index < stageNames.indexOf(session.stage) ? 'complete' : undefined}><span>{String(index + 1).padStart(2, '0')}</span> {part.step}</li>)}</ol>
       <button className="text-button" type="button" onClick={() => advance({ type: 'reset' })}>Change spread</button>
     </div>
-    <div className="page-heading ceremony-heading" key={stage}>
+    <div className="page-heading ceremony-heading" key={'heading-' + stage}>
       <p className="eyebrow">{spread.name}</p><h1 ref={heading} tabIndex={-1}>{current.title}</h1>
       {current.guidance && <p>{current.guidance}</p>}
-      {session.intention && ['interpret', 'reflection'].includes(session.stage) && <p className="reading-intention">“{session.intention}”</p>}
+      {session.stage === 'reflection' && session.intention && <p className="reading-intention">“{session.intention}”</p>}
     </div>
-    <div className="ceremony-content" key={stage}>
+    <div className="ceremony-content" key={'content-' + stage}>
     {session.stage === 'intention' && <div className="intention-layout">
-      <form className="intention-form" onSubmit={(event) => { event.preventDefault(); advance({ type: 'intention', intention, category }) }}>
+      <form className="intention-form" onSubmit={(event) => {
+        event.preventDefault()
+        advance({ type: 'intention', intention, category, focus: chosenFocus ?? suggested })
+      }}>
         <label className="field"><span>Your intention (optional)</span><textarea placeholder="A question, a concern, or something on your mind…" value={intention} maxLength={intentionLimit} onChange={(event) => setIntention(event.currentTarget.value)}/></label>
-        <div className="field"><label htmlFor="reading-category">Focus of the reading</label><select id="reading-category" value={category} onChange={(event) => {
-          if (validCategory(event.currentTarget.value)) setCategory(event.currentTarget.value)
-        }}>{Object.entries(categories).map(([id, name]) => <option key={id} value={id}>{name}</option>)}</select></div>
+        <div className="intention-fields">
+          <div className="field"><label htmlFor="reading-category">Topic</label><select id="reading-category" value={category} onChange={(event) => {
+            if (validCategory(event.currentTarget.value)) setCategory(event.currentTarget.value)
+          }}>{Object.entries(categories).map(([id, name]) => <option key={id} value={id}>{name}</option>)}</select></div>
+          <div className="field"><label htmlFor="reading-focus">How to approach it</label>
+            <select id="reading-focus" value={chosenFocus ?? 'auto'} onChange={(event) => {
+              const value = event.currentTarget.value
+              setChosenFocus(validFocus(value) ? value : null)
+            }}>
+              <option value="auto">{intention.trim() ? 'Suggested · ' : 'Default · '}{focusLabels[suggested]}</option>
+              {Object.entries(focusLabels).map(([id, name]) => <option key={id} value={id}>{name}</option>)}
+            </select>
+          </div>
+        </div>
         <button className="button primary" type="submit">Continue to Shuffle <Symbol name="arrow" size={17}/></button>
       </form>
       <div className="intention-art"><Astrolabe/><TarotCard faceDown/></div>
@@ -105,14 +124,15 @@ export default function Reading({ edition }: { edition: Edition }) {
     {session.stage === 'select' && <Selection session={session} spread={spread} onToggle={(index) => dispatch({ type: 'toggle', index })} onConfirm={() => advance({ type: 'confirm' })}/>}
     {session.stage === 'reveal' && <Reveal reading={result} revealed={session.revealed} edition={edition} onReveal={() => dispatch({ type: 'reveal' })} onInspect={() => advance({ type: 'inspect' })}/>}
     {session.stage === 'interpret' && <>
+      <ReadingSummary reading={result} lens={session}/>
       <ReadingDetails reading={result} active={session.active} edition={edition} onNavigate={(index) => dispatch({ type: 'navigate', index })}/>
       <div className="reading-actions"><button type="button" className="button primary" onClick={() => advance({ type: 'reflect' })}>Continue to Reflection <Symbol name="arrow" size={17}/></button></div>
     </>}
     {session.stage === 'reflection' && <div className="reflection-layout">
-      <div className="panel reflection-copy"><h2>The cards together</h2>{combine(result, session.category).map((text) => <p key={text}>{text}</p>)}
-        <div className="reflection-cards">{result.map(({ card, draw, position, meaning, question }) => <details key={card.id}>
+      <div className="panel reflection-copy"><h2>Revisit the cards</h2>
+        <div className="reflection-cards">{result.map(({ card, draw, position, takeaway, question }) => <details key={card.id}>
           <summary>{position.name} · {card.name} <small>{draw.orientation}</small></summary>
-          <p>{meaning}</p><blockquote>{question}</blockquote>
+          <p>{takeaway}</p><blockquote>{question}</blockquote>
         </details>)}</div>
         <button className="text-button" type="button" onClick={() => advance({ type: 'inspect' })}>Return to card interpretations</button>
       </div>

@@ -2,6 +2,13 @@ export type Suit = 'wands' | 'cups' | 'swords' | 'pentacles'
 export type Category = 'general' | 'relationships' | 'career' | 'growth'
 export type Orientation = 'upright' | 'reversed'
 export type Edition = 'noir' | 'classic'
+export type ReadingFocus = 'open' | 'decision' | 'feeling' | 'pattern' | 'readiness' | 'action' | 'uncertainty'
+
+export interface ReadingLens {
+  category: Category
+  intention: string
+  focus: ReadingFocus
+}
 
 export interface TarotCard {
   id: string
@@ -42,11 +49,9 @@ export interface DrawnCard {
   orientation: Orientation
 }
 
-export interface ReadingSession {
+export interface ReadingSession extends ReadingLens {
   id: string
   spreadId: string
-  category: Category
-  intention: string
   stage: 'intention' | 'shuffle' | 'select' | 'reveal' | 'interpret' | 'reflection'
   deck: DrawnCard[]
   selected: number[]
@@ -61,7 +66,9 @@ export interface Interpretation {
   position: SpreadPosition
   keywords: string[]
   meaning: string
+  takeaway: string
   context: string
+  positionNote: string
   question: string
 }
 
@@ -71,6 +78,7 @@ export interface JournalEntry {
   spreadId: string
   category: Category
   intention: string
+  focus?: ReadingFocus
   cards: DrawnCard[]
   reflection: string
 }

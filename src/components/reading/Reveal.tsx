@@ -69,7 +69,7 @@ export function Reveal({ reading, revealed, edition, onReveal, onInspect }: {
       <p className="eyebrow">Card {index + 1} of {reading.length} · {item.position.name}</p>
       <div className="reveal-description" ref={description} aria-live="polite">{faceDown ? <h2>Turn the card</h2> : <div className="reveal-caption">
         <h2>{item.card.name}</h2><p className="card-meta">{item.card.rank} · {item.draw.orientation}</p>
-        <p>{item.meaning}</p>
+        <p>{item.takeaway}</p>
       </div>}</div>
       <button type="button" className="button primary" aria-disabled={turning || preparing || undefined} onClick={() => {
         if (lock.current || preparing) return
