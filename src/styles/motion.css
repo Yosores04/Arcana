@@ -61,7 +61,7 @@
   }
 
   @supports not (view-transition-name: folio) {
-    :is(.ceremony-heading, .ceremony-content, .reading-overview, .interpretation-leaf, .inspection-art, .deck-plate) {
+    :is(.ceremony-heading, .ceremony-content, .reading-overview, .interpretation-leaf, .featured-card, .deck-plate) {
       animation: ink-enter var(--medium) var(--enter) both;
     }
   }

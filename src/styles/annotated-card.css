@@ -1,0 +1,9 @@
+.annotated-plate { position: relative; z-index: 1; min-width: 0; }
+.annotated-art { position: relative; box-shadow: 0 15px 30px #0009; }
+.artwork-marker { position: absolute; display: grid; place-items: center; inline-size: 44px; block-size: 44px; transform: translate(-50%, -50%); padding: 0; border: 0; background: transparent; }
+.artwork-marker span { display: grid; place-items: center; inline-size: 26px; block-size: 26px; border: 1px solid #e0c6a2; border-radius: 50%; color: #fff0da; background: #271d1a; box-shadow: 0 0 0 2px #19191955; font: 600 12px var(--meta); }
+.artwork-marker:is(:hover, :focus-visible, [aria-pressed='true']) span { background: var(--burgundy); border-color: #fff0da; }
+.artwork-note { margin-top: 12px; padding: 9px 10px 11px; border-top: 1px solid var(--line); font-size: 18px; scroll-margin-block: 16px; }
+.artwork-note h3 { color: #dec3a2; margin-bottom: 5px; font-size: 23px; }
+.artwork-context { margin-top: 7px; color: var(--muted); }
+.artwork-context strong { display: block; color: #ddc3a1; font-size: 16px; }

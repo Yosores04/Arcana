@@ -39,6 +39,7 @@ React, TypeScript, and Vite handle rendering and route splitting. SVG supplies t
 | --- | --- |
 | `src/types/tarot.ts` | Card, spread, session, interpretation, and journal types |
 | `src/data/tarot-cards.json` | 78 canonical cards with unique meanings, symbols, and questions |
+| `src/data/card-details.ts` | Numbered artwork notes for all 78 cards, with positions in percentages from the upright card’s edges |
 | `src/data/spreads.ts` | Spread definitions, category labels, and position guides |
 | `src/data/tarot-assets.json` | Per-card provenance and the responsive image manifest |
 | `src/engine/` | Randomization, state transitions, and interpretation |
@@ -74,6 +75,8 @@ npm run art:validate
 Acquisition uses individual MediaWiki licensing records. It downloads verified scans in small batches, retries temporary errors, and reuses validated files in the ignored `.artwork/` cache. Processing validates the mapping and writes the manifest and attribution table. Classic retains the source colors. Noir applies grayscale, tonal normalization, and an ivory tint.
 
 For a replacement collection, update the Wikimedia mapping and license rules in `scripts/tarot-art-config.mjs` and `scripts/acquire-tarot-assets.mjs`. Keep the canonical card IDs and regenerate imagery and credits. For licensed local replacements, supply equivalent IDs, variants, and per-file provenance records. Validate the deck before deployment. Each edition uses the same filenames in the `thumbnails/`, `standard/`, and `detailed/` directories at 160, 400, and 800 pixels wide.
+
+If the illustration framing changes, check the numbered points in `src/data/card-details.ts` against the new upright card. The shared annotated card used in readings, journals, and The Deck mirrors these positions when the card is reversed.
 
 ## Visual customization and performance
 

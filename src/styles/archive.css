@@ -23,7 +23,7 @@
 .deck-plate { display: grid; align-items: center; grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); gap: clamp(14px, 3vw, 43px); padding: clamp(15px, 4vw, 55px); min-height: 520px; background: radial-gradient(ellipse at 23% 50%, #3b2b22, #1c1717 62%); }
 .detail-art { position: relative; display: grid; place-items: center; padding: 14px; color: var(--bronze); }
 .detail-art .astrolabe { position: absolute; inset: auto 0; opacity: .9; }
-.detail-art .tarot-card { width: min(69%, 303px); box-shadow: 0 16px 29px #000a; }
+.detail-art .annotated-plate { width: min(69%, 303px); }
 .deck-plate-text { z-index: 1; }
 .deck-plate-text h1 { font: 530 clamp(34px, 5vw, 73px)/1.04 var(--display); letter-spacing: -.04em; margin: 8px 0 10px; }
 .deck-plate-text h2 { font: 600 15px var(--display); color: #d6bb98; margin: 16px 0 5px; }
@@ -78,8 +78,8 @@
   .journal-index nav { grid-template-columns: repeat(auto-fit, minmax(125px, 1fr)); }
   .archive-plates { grid-template-columns: repeat(auto-fill, minmax(85px, 1fr)); }
   .archive-plate > span:last-child { font-size: 17px; }
-  .detail-art { max-width: 370px; justify-self: center; }
-  .detail-art .tarot-card { width: min(70%, 227px); }
+  .detail-art { width: min(100%, 370px); justify-self: center; }
+  .detail-art .annotated-plate { width: min(80%, 227px); }
   .about-art { display: none; }
   .entry-heading { flex-wrap: wrap; }
 }

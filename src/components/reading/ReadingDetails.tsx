@@ -1,7 +1,6 @@
-import { useId, useState } from 'react'
 import { Astrolabe, Symbol } from '../ornaments/Symbols'
+import { AnnotatedCard } from '../cards/AnnotatedCard'
 import { TarotCard } from '../cards/TarotCard'
-import { cardDetails } from '../../data/card-details'
 import { changeScene } from '../../lib/motion'
 import type { Edition, Interpretation } from '../../types/tarot'
 
@@ -29,32 +28,6 @@ function CardDetails({ item }: { item: Interpretation }) {
   </>
 }
 
-function IllustratedCard({ item, edition }: { item: Interpretation; edition: Edition }) {
-  const [active, setActive] = useState<number | null>(null)
-  const description = useId()
-  const markers = cardDetails[item.card.id]?.artwork ?? []
-  const detail = active === null ? undefined : markers[active]
-  const reversed = item.draw.orientation === 'reversed'
-  return <div className="inspection-plate">
-    <div className="inspection-art featured-card">
-      <TarotCard card={item.card} orientation={item.draw.orientation} edition={edition} size="detailed" eager/>
-      {markers.map(({ name, x, y }, index) => <button
-        className="artwork-marker" type="button" key={name}
-        aria-label={'Look closer: ' + name} aria-pressed={index === active} aria-controls={description}
-        style={{ left: (reversed ? 100 - x : x) + '%', top: (reversed ? 100 - y : y) + '%' }}
-        onClick={() => setActive((current) => current === index ? null : index)}
-      ><span>{index + 1}</span></button>)}
-    </div>
-    {markers.length > 0 && <div id={description} className="artwork-note" aria-live="polite">
-      {detail ? <>
-        <h3>{detail.name}</h3>
-        <p>{detail.explanation}</p>
-        <p className="artwork-context"><strong>{item.position.name} · {item.draw.orientation}</strong> {item.positionNote} {item.meaning}</p>
-      </> : <p className="muted">Select a number on the card to look closer.</p>}
-    </div>}
-  </div>
-}
-
 export function ReadingDetails({ reading, active, edition, onNavigate }: {
   reading: Interpretation[]
   active: number
@@ -72,7 +45,8 @@ export function ReadingDetails({ reading, active, edition, onNavigate }: {
         <span><small>{position.name}</small><strong>{card.name}</strong></span>
       </button>)}
     </nav>
-    <IllustratedCard item={current} edition={edition} key={current.card.id}/>
+    <AnnotatedCard card={current.card} edition={edition} orientation={current.draw.orientation} className="inspection-plate" key={current.card.id} featured
+      context={<p className="artwork-context"><strong>{current.position.name} · {current.draw.orientation}</strong>{current.positionNote} {current.meaning}</p>}/>
     <div className="inspection-symbol"><Astrolabe/></div>
     <div className="inspection-copy">
       {reading.length > 1 && <div className="card-pagination">

@@ -1,4 +1,5 @@
 import { useState } from 'react'
+import { AnnotatedCard } from '../components/cards/AnnotatedCard'
 import { TarotCard } from '../components/cards/TarotCard'
 import { Astrolabe, Divider, Symbol } from '../components/ornaments/Symbols'
 import { cardIndex, cards } from '../engine/deck'
@@ -30,7 +31,7 @@ function CardInspection({ card, edition }: { card: Card; edition: Edition }) {
       </div>
     </div>
     <div className="deck-plate folio-frame">
-      <div className="detail-art"><Astrolabe/><TarotCard card={card} edition={edition} orientation={orientation} size="detailed" eager/></div>
+      <div className="detail-art"><Astrolabe/><AnnotatedCard card={card} edition={edition} orientation={orientation}/></div>
       <div className="deck-plate-text">
         <p className="eyebrow">{card.arcana} Arcana{card.suit ? ' · ' + card.suit : ''} · {card.rank}</p>
         <h1>{card.name}</h1><p>{card.description}</p>

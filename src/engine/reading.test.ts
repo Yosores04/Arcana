@@ -1,4 +1,5 @@
 import { describe, expect, it } from 'vitest'
+import { cardDetails } from '../data/card-details'
 import { spreads } from '../data/spreads'
 import { decodeJournal } from '../lib/journal'
 import type { ReadingSession } from '../types/tarot'
@@ -53,6 +54,22 @@ describe('the Rider–Waite–Smith deck', () => {
     }
     expect(permutations.size).toBe(6)
     expect(items).toEqual(['a', 'b', 'c'])
+  })
+
+  it('has a readable artwork annotation within the card frame for every illustrated card', () => {
+    expect(Object.keys(cardDetails).sort()).toEqual([...cardIndex.keys()].sort())
+    for (const card of cards) {
+      const notes = cardDetails[card.id]?.artwork ?? []
+      expect(notes.length).toBeGreaterThan(0)
+      for (const { x, y, name, explanation } of notes) {
+        expect(name.trim().length).toBeGreaterThan(0)
+        expect(explanation.trim().length).toBeGreaterThan(20)
+        expect(x).toBeGreaterThanOrEqual(10)
+        expect(x).toBeLessThanOrEqual(90)
+        expect(y).toBeGreaterThanOrEqual(8)
+        expect(y).toBeLessThanOrEqual(92)
+      }
+    }
   })
 
   it('shuffles the full deck and gives each resulting card an orientation', () => {

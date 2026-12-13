@@ -102,8 +102,7 @@
 .spread-thumb[aria-current] { border-color: #72504a; border-left-color: #b47b75; background: #59343758; }
 .spread-thumb small { color: #c3a788; display: block; font: 9px/1.3 var(--meta); text-transform: uppercase; }
 .spread-thumb strong { display: block; margin-top: 4px; font-size: 17px; line-height: 1; }
-.inspection-plate { position: relative; z-index: 1; width: min(100%, 345px); justify-self: center; }
-.inspection-art { position: relative; box-shadow: 0 15px 30px #0009; }
+.inspection-plate { width: min(100%, 345px); justify-self: center; }
 .inspection-symbol { color: var(--bronze); width: min(27vw, 425px); align-self: center; transform: translateX(-49%); opacity: .58; }
 .inspection-copy { position: relative; min-width: 0; border-left: 1px solid #6a504044; padding-left: clamp(12px, 1.1vw, 19px); }
 .card-title { font: 530 clamp(27px, 3.4vw, 54px)/1.08 var(--display); margin: 9px 0; }
@@ -122,13 +121,6 @@ blockquote { color: #ddc19b; font-style: italic; }
 .card-deep-reading details[open] summary { color: var(--bone); }
 .card-deep-reading details > p, .card-deep-reading blockquote { margin: 5px 0 8px; }
 .card-deep-reading .text-button { font-size: 18px; }
-.artwork-marker { position: absolute; display: grid; place-items: center; inline-size: 44px; block-size: 44px; transform: translate(-50%, -50%); padding: 0; border: 0; background: transparent; }
-.artwork-marker span { display: grid; place-items: center; inline-size: 26px; block-size: 26px; border: 1px solid #e0c6a2; border-radius: 50%; color: #fff0da; background: #271d1a; box-shadow: 0 0 0 2px #19191955; font: 600 12px var(--meta); }
-.artwork-marker:is(:hover, :focus-visible, [aria-pressed='true']) span { background: var(--burgundy); border-color: #fff0da; }
-.artwork-note { margin-top: 12px; padding: 9px 10px 11px; border-top: 1px solid var(--line); font-size: 18px; }
-.artwork-note h3 { color: #dec3a2; margin-bottom: 5px; font-size: 23px; }
-.artwork-context { margin-top: 7px; color: var(--muted); }
-.artwork-context strong { display: block; color: #ddc3a1; font-size: 16px; }
 .reading-summary {
   display: grid;
   grid-template-columns: minmax(0, .9fr) minmax(0, 1.4fr);
